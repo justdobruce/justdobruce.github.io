@@ -681,7 +681,7 @@
         "en": [
           {
             "type": "intro",
-            "text": "Thinking about value, time, and decisions."
+            "text": "Stocks, Crypto"
           },
           {
             "type": "image",
@@ -721,7 +721,7 @@
         "ko": [
           {
             "type": "intro",
-            "text": "가치, 시간, 그리고 의사결정에 대해 생각합니다."
+            "text": "주식, 가상자산"
           },
           {
             "type": "image",
@@ -761,7 +761,7 @@
         "ja": [
           {
             "type": "intro",
-            "text": "価値、時間、そして意思決定について考える。"
+            "text": "株式、仮想資産"
           },
           {
             "type": "image",
