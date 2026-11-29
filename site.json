@@ -1045,9 +1045,9 @@
       "updatedAt": "2026-11-29"
     },
     {
-      "id": "post-a8d4b263-83bd-470e-8b30-d966745090ad",
+      "id": "post-2e83e1a6-fb51-4835-a881-464d1ecd3af6",
       "title": {
-        "en": "",
+        "en": "Bargain Sale Season",
         "ko": "",
         "ja": ""
       },
@@ -1060,14 +1060,19 @@
       "parent": "investing-coming-soon-1",
       "order": 1,
       "published": false,
-      "createdAt": "2026-11-29T14:26:34.679Z",
+      "createdAt": "2026-11-29T14:27:56.386Z",
       "blocks": {
-        "en": [],
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>I think it's time to buy stocks.</p>"
+          }
+        ],
         "ko": [],
         "ja": []
       },
       "draftState": "draft",
-      "updatedAt": "2026-11-29T14:26:34.698Z"
+      "updatedAt": "2026-11-29T14:28:33.679Z"
     }
   ],
   "translationState": {
@@ -1104,8 +1109,42 @@
       },
       "locked": {},
       "hash": "b15671"
+    },
+    "pages/post-2e83e1a6-fb51-4835-a881-464d1ecd3af6/title": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "4983d11",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "4983d11",
+          "error": "번역 미활성화 / Translation is not enabled."
+        }
+      },
+      "locked": {},
+      "hash": "4983d11"
+    },
+    "pages/post-2e83e1a6-fb51-4835-a881-464d1ecd3af6/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "c03ff085",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "c03ff085",
+          "error": "번역 미활성화 / Translation is not enabled."
+        }
+      },
+      "locked": {},
+      "hash": "c03ff085"
     }
   },
   "_draftBase": "44815856a313c0d88d2aed68951455f7417a596f",
-  "_draftSavedAt": "2026-11-29T14:27:09.378Z"
+  "_draftSavedAt": "2026-11-29T14:29:07.206Z"
 }
