@@ -992,6 +992,493 @@
           }
         ]
       }
+    },
+    {
+      "id": "post-1dc54522-ca7f-4202-b32e-bdcca7596e0d",
+      "title": {
+        "en": "Temporary editor verification",
+        "ko": "임시 편집자 확인",
+        "ja": "一時的な編集者の確認"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "explorations",
+      "parent": "physical-ai",
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-11-29T13:47:17.958Z",
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>Welcome to my website! This is a temporary editor test.</p><img src=\"uploads/inline-869cd932-9b4c-45a6-94f7-335cfacf7b1a.png\" alt=\"editor-fixture.png\"><p></p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>내 웹사이트에 오신 것을 환영합니다! 임시 편집기 테스트입니다.</p><img src=\"uploads/inline-869cd932-9b4c-45a6-94f7-335cfacf7b1a.png\" alt=\"편집기-Fixture.png\"><p></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>私のウェブサイトへようこそ！ これは一時的なエディター テストです。</p><img src=\"uploads/inline-869cd932-9b4c-45a6-94f7-335cfacf7b1a.png\" alt=\"editor-fixture.png\"><p></p>"
+          }
+        ]
+      },
+      "draftState": "published",
+      "updatedAt": "2026-11-29T13:47:35.480Z"
     }
-  ]
+  ],
+  "translationState": {
+    "profile/name": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "profile/description": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "profile/location": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "profile/imageAlt": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "categories/explorations/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "categories/explorations/description": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "categories/hobbies/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "categories/hobbies/description": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/about/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/about/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/artificial-intelligence/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/artificial-intelligence/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/artificial-intelligence/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/physical-ai/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/physical-ai/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/physical-ai/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/agentic-ai/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/agentic-ai/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/agentic-ai/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/artificial-general-intelligence/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/artificial-general-intelligence/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/artificial-general-intelligence/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering-coming-soon-1/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering-coming-soon-1/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering-coming-soon-1/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering-coming-soon-2/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering-coming-soon-2/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering-coming-soon-2/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering-coming-soon-3/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering-coming-soon-3/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/bio-engineering-coming-soon-3/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing-coming-soon-1/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing-coming-soon-1/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing-coming-soon-1/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing-coming-soon-2/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing-coming-soon-2/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing-coming-soon-2/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing-coming-soon-3/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing-coming-soon-3/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/quantum-computing-coming-soon-3/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports-coming-soon-1/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports-coming-soon-1/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports-coming-soon-1/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports-coming-soon-2/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports-coming-soon-2/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports-coming-soon-2/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports-coming-soon-3/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports-coming-soon-3/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/sports-coming-soon-3/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing-coming-soon-1/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing-coming-soon-1/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing-coming-soon-1/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing-coming-soon-2/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing-coming-soon-2/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing-coming-soon-2/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing-coming-soon-3/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing-coming-soon-3/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/investing-coming-soon-3/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-1/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-1/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-1/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-2/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-2/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-2/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-3/title": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-3/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-3/blocks": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/post-1dc54522-ca7f-4202-b32e-bdcca7596e0d/title": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "cbc722c6"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "cbc722c6"
+        }
+      },
+      "locked": {},
+      "hash": "cbc722c6"
+    },
+    "pages/post-1dc54522-ca7f-4202-b32e-bdcca7596e0d/summary": {
+      "source": "en",
+      "targets": {},
+      "locked": {}
+    },
+    "pages/post-1dc54522-ca7f-4202-b32e-bdcca7596e0d/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "b5c68b16"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "b5c68b16"
+        }
+      },
+      "locked": {},
+      "hash": "b5c68b16"
+    }
+  }
 }
