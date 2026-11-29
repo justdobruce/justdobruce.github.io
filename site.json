@@ -889,45 +889,6 @@
       "updatedAt": "2026-11-29"
     },
     {
-      "id": "investing-coming-soon-3",
-      "title": {
-        "en": "Risk Management",
-        "ko": "위험 관리",
-        "ja": "リスク管理"
-      },
-      "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
-      },
-      "category": "hobbies",
-      "parent": "investing",
-      "order": 2,
-      "published": false,
-      "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
-          }
-        ],
-        "ko": [
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
-          }
-        ],
-        "ja": [
-          {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
-          }
-        ]
-      },
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
-    },
-    {
       "id": "reading-coming-soon-1",
       "title": {
         "en": "Business & Finance",
@@ -1079,6 +1040,73 @@
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29",
       "draftState": "published"
+    },
+    {
+      "id": "post-99e815e6-4544-4486-b75c-94caf2c31290",
+      "title": {
+        "en": "Overlook Portfolio",
+        "ko": "",
+        "ja": ""
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-1",
+      "order": 2,
+      "published": true,
+      "createdAt": "2026-11-29T14:47:45.467Z",
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>Rebalancing it until you could handle risk</p>"
+          }
+        ],
+        "ko": [],
+        "ja": []
+      },
+      "draftState": "published",
+      "updatedAt": "2026-11-29T14:48:19.762Z",
+      "publishedAt": "2026-11-29T14:48:31.442Z"
     }
-  ]
+  ],
+  "translationState": {
+    "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/title": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "e022b852",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "e022b852",
+          "error": "번역 미활성화 / Translation is not enabled."
+        }
+      },
+      "locked": {},
+      "hash": "e022b852"
+    },
+    "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "39eb041e",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "39eb041e",
+          "error": "번역 미활성화 / Translation is not enabled."
+        }
+      },
+      "locked": {},
+      "hash": "39eb041e"
+    }
+  }
 }
