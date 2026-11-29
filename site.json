@@ -283,19 +283,19 @@
         "en": [
           {
             "type": "richtext",
-            "html": "<p>Stocks, Crypto, Risk Management</p>"
+            "html": "<p>Stocks, Crypto</p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>주식, 암호화, 위험 관리</p>"
+            "html": "<p>주식, 가상자산</p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p>株式、暗号、リスク管理</p>"
+            "html": "<p>株式、仮想資産</p>"
           }
         ]
       },
