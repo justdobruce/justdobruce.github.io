@@ -1017,9 +1017,70 @@
       },
       "draftState": "draft",
       "updatedAt": "2026-11-29T14:11:25.510Z"
+    },
+    {
+      "id": "post-0c46e2c6-e467-4333-9ab3-e1460adf1948",
+      "title": {
+        "en": "Sedol Lee, reading the number of life",
+        "ko": "이세돌, 인생 수읽기",
+        "ja": "Sedol Lee、The Number of Life を読んでいます"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "hobbies",
+      "parent": "reading-coming-soon-2",
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-11-29T14:12:27.353Z",
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": []
+      },
+      "draftState": "published",
+      "updatedAt": "2026-11-29T14:13:28.648Z"
     }
   ],
-  "translationState": {},
-  "_draftBase": "ada49afcc43e40cd38b8ebb6b3977dc7203262b6",
-  "_draftSavedAt": "2026-11-29T14:11:57.615Z"
+  "translationState": {
+    "pages/post-0c46e2c6-e467-4333-9ab3-e1460adf1948/title": {
+      "source": "ko",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "841e8701",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "841e8701"
+        },
+        "en": {
+          "status": "complete",
+          "hash": "841e8701"
+        }
+      },
+      "locked": {},
+      "hash": "841e8701"
+    },
+    "pages/post-0c46e2c6-e467-4333-9ab3-e1460adf1948/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {},
+      "hash": "741638a5"
+    }
+  },
+  "_draftBase": "dded880a6c79cdf98f387a698daff10108763cb5",
+  "_draftSavedAt": "2026-11-29T14:14:52.670Z"
 }
