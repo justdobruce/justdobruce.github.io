@@ -1043,6 +1043,31 @@
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "post-a8d4b263-83bd-470e-8b30-d966745090ad",
+      "title": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-1",
+      "order": 1,
+      "published": false,
+      "createdAt": "2026-11-29T14:26:34.679Z",
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": []
+      },
+      "draftState": "draft",
+      "updatedAt": "2026-11-29T14:26:34.698Z"
     }
   ],
   "translationState": {
@@ -1062,8 +1087,25 @@
       },
       "locked": {},
       "hash": "3367310b"
+    },
+    "pages/about/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "b15671",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "b15671",
+          "error": "번역 미활성화 / Translation is not enabled."
+        }
+      },
+      "locked": {},
+      "hash": "b15671"
     }
   },
-  "_draftBase": "3a447026cf5f3632a499400144a4667b8b92578c",
-  "_draftSavedAt": "2026-11-29T14:23:21.050Z"
+  "_draftBase": "44815856a313c0d88d2aed68951455f7417a596f",
+  "_draftSavedAt": "2026-11-29T14:27:09.378Z"
 }
