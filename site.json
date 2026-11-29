@@ -256,11 +256,11 @@
       }
     },
     {
-      "id": "bio-robotics",
+      "id": "bio-engineering",
       "title": {
         "en": "Bio-Engineering",
-        "ko": "바이오 로보틱스",
-        "ja": "バイオロボティクス"
+        "ko": "바이오 엔지니어링",
+        "ja": "バイオエンジニアリング"
       },
       "summary": {
         "en": "Placeholder — notes coming soon.",
