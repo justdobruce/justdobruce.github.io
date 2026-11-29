@@ -52,3 +52,6 @@ Sports 아래 Football, F1, Golf처럼 하위 페이지가 있는 경우 버튼 
 사이트는 GitHub Pages 무료 호스팅을 유지합니다. Worker는 Free만 사용하며 결제수단·유료 상품·유료 API·데이터베이스를 추가하지 않습니다. 무료 요청량이나 GitHub 제한에 도달하면 편집을 중단하고 오류를 표시합니다. 자동으로 유료 전환하지 않으며 기존 공개 홈페이지는 계속 정적 파일로 제공됩니다. 무료는 무제한을 의미하지 않으며 외부 서비스의 미래 정책을 영구 보장할 수 없습니다.
 
 공식 안내: [Cloudflare Workers 무료 요금](https://developers.cloudflare.com/workers/platform/pricing/), [무료 한도](https://developers.cloudflare.com/workers/platform/limits/), [GitHub App 사용자 인증](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-user-access-token-for-a-github-app).
+
+
+최근 추가: [홈페이지에서 글 쓰기 안내](EDITOR-GUIDE.md). 새 시각적 편집기, 별도 브랜치 자동 임시저장, 기기 내 번역을 사용합니다. 번역에는 지원되는 데스크톱 Chrome과 언어별 최초 활성화가 필요합니다.

@@ -42,3 +42,6 @@ GitHub Settings → Pages → Deploy from a branch → `main` → `/(root)`. HTT
 Worker는 별도로 배포합니다. 서버 코드를 바꾼 뒤에는 Cloudflare에도 같은 버전을 배포해야 합니다. GitHub의 Worker 소스 수정만으로 Cloudflare 서버가 자동 배포되는 구성은 아닙니다. 일상적인 글·사진 수정은 홈페이지의 게시하기로 자동 반영됩니다.
 
 서버·콘텐츠 로직 검사는 Node.js로 `node editor-server/worker.test.mjs`를 실행합니다. 이전 `cms-check.mjs`는 구형 콘텐츠 구조를 기준으로 하므로 현재 검증용으로 사용하지 않습니다.
+
+
+최근 추가: [홈페이지에서 글 쓰기 안내](EDITOR-GUIDE.md). 새 시각적 편집기, 별도 브랜치 자동 임시저장, 기기 내 번역을 사용합니다. 번역에는 지원되는 데스크톱 Chrome과 언어별 최초 활성화가 필요합니다.

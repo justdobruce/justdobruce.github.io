@@ -51,6 +51,17 @@
 - editor-server/worker.mjs performs GitHub App login, numeric owner identity and admin/write permission checks on every protected request.
 - GitHub credentials stay in Worker secret bindings; browser session bearer stays in memory only. Never persist it in browser storage or URLs.
 - Publish site.json and new uploads atomically using a commit whose only parent is the observed main head and a non-forced ref update. Reject conflicts without changing main.
-- Restrict API writes to site.json and newly generated uploads/inline-* image/PDF paths. Never add arbitrary repository write endpoints.
+- Restrict API writes to site.json and newly generated uploads/inline-* image/PDF paths, on main (publication) or editor-drafts (autosave) only. Never add arbitrary repository write endpoints.
+
+## Rich editor and translation maintenance
+- editor-studio.js is the authenticated post manager/composer. TipTap MIT, DOMPurify and KaTeX are locally bundled in vendor; sources, pinned dependencies and build script are in inline-tools in the maintenance workspace.
+- Rich text is a `richtext` block with canonical `html`, defined in .pages.yml. Always sanitize visitor rendering and preview. Never execute stored HTML or allow arbitrary iframes/scripts.
+- site.json on main is published content; the same schema on editor-drafts is the persistent draft, marked with _draftBase and _draftSavedAt. Draft saves must never update main or trigger Pages publication.
+- Check both main base and observed draft head before draft writes. Non-forced reference updates preserve concurrent drafts. Publishing a resumed draft copies only referenced validated upload blobs into main.
+- Browser sessions stay in memory. No test authentication bypass, tokens or credentials may be shipped. qa-studio.html is local-only and must never be published.
+- translation.js uses the owner's on-device Chrome Translator API only. No paid translation endpoint, billing setup, proxy scraping, cloud inference or automatic paid fallback may be added.
+- Keep stable content IDs, per-field translationState, source fingerprints, manual language locks and shared media URLs. Preserve code/math/glossary terms. Failed translations must preserve last good text and remain visibly retryable.
+- Browser support and language-pack activation are real limitations; do not promise mobile/background-server translation or claim mocked translator tests prove actual model quality.
+- Keep Pages CMS rich-text HTML compatibility and unknown metadata. Rebuild vendor bundles after dependency/source changes, preserve open-source licenses, and test sanitization, draft isolation, permissions, conflicts and three-language routing.
 - Free quota exhaustion must fail closed for editing while leaving the existing public Pages website available.
 - Setting a Worker URL or publishing static editor files alone does not complete authentication. Validate the real GitHub App integration before claiming the editor is live.

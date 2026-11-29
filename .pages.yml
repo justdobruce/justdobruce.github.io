@@ -188,6 +188,20 @@
               "label": "관리용 메모 (화면에 표시 안 됨)"
             }
           ]
+        },
+        {
+          "name": "richtext",
+          "label": "서식 있는 본문 / Rich text",
+          "fields": [
+            {
+              "name": "html",
+              "label": "본문 (HTML 보존)",
+              "type": "rich-text",
+              "options": {
+                "format": "html"
+              }
+            }
+          ]
         }
       ]
     }
@@ -392,8 +406,63 @@
                   "component": "blocks"
                 }
               ]
+            },
+            {
+              "name": "createdAt",
+              "label": "작성일 (ISO)",
+              "type": "date"
+            },
+            {
+              "name": "updatedAt",
+              "label": "수정일 (ISO)",
+              "type": "date"
+            },
+            {
+              "name": "draftState",
+              "label": "편집 상태",
+              "type": "select",
+              "options": {
+                "values": [
+                  "draft",
+                  "published"
+                ]
+              }
             }
           ]
+        },
+        {
+          "name": "translationGlossary",
+          "label": "번역에서 보존할 전문용어",
+          "type": "string",
+          "list": true
+        },
+        {
+          "name": "ui",
+          "label": "메뉴 문구",
+          "type": "object",
+          "fields": [
+            {
+              "name": "about",
+              "component": "translated",
+              "label": "About me"
+            }
+          ]
+        },
+        {
+          "name": "translationState",
+          "type": "object",
+          "hidden": true,
+          "fields": []
+        },
+        {
+          "name": "_draftBase",
+          "type": "string",
+          "hidden": true
+        },
+        {
+          "name": "_draftSavedAt",
+          "type": "string",
+          "hidden": true
         }
       ]
     }

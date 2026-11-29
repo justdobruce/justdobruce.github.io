@@ -1,0 +1,9 @@
+import {build} from 'esbuild';import {fileURLToPath} from 'node:url';import {mkdir,copyFile,cp,writeFile,readFile} from 'node:fs/promises';
+const out=new URL('./vendor/',import.meta.url);await mkdir(out,{recursive:true});
+for(const [entry,name,format] of [['richtext-source.js','richtext.js','esm'],['render-source.js','rich-render.js','iife']])await build({entryPoints:[fileURLToPath(new URL(entry,import.meta.url))],bundle:true,minify:true,format,target:'es2022',outfile:fileURLToPath(new URL(name,out)),legalComments:'eof'});
+let css=await readFile(new URL('./node_modules/katex/dist/katex.min.css',import.meta.url),'utf8');
+for(const match of [...css.matchAll(/src:url\((fonts\/[^)]+\.woff2)\) format\("woff2"\)[^;]+;/g)]){const bytes=await readFile(new URL('./node_modules/katex/dist/'+match[1],import.meta.url));css=css.replace(match[0],'src:url(data:font/woff2;base64,'+bytes.toString('base64')+') format("woff2");');}
+await writeFile(new URL('katex.min.css',out),css);
+let credits='# Open-source dependencies\n\nLocally bundled; no paid service or CDN subscription.\n\n';
+for(const pkg of ['@tiptap/core','@tiptap/starter-kit','@tiptap/extension-text-style','@tiptap/extension-text-align','@tiptap/extension-image','@tiptap/extension-table','@tiptap/extension-mathematics','@tiptap/extension-highlight','dompurify','katex']){const root=new URL('./node_modules/'+pkg+'/',import.meta.url),info=JSON.parse(await readFile(new URL('package.json',root)));credits+=`## ${pkg} ${info.version}\n\n${info.license}\n\n`;try{credits+=await readFile(new URL('LICENSE',root),'utf8');}catch{try{credits+=await readFile(new URL('LICENSE.txt',root),'utf8');}catch{credits+='See '+info.homepage;}}credits+='\n\n';}
+await writeFile(new URL('LICENSES.txt',out),credits);console.log('Bundled editor and safe visitor renderer.');
