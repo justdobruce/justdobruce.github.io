@@ -132,80 +132,12 @@
           {
             "type": "intro",
             "text": "피지컬 AI, 에이전틱 AI, 범용 인공지능"
-          },
-          {
-            "type": "image",
-            "src": "technology.svg",
-            "alt": "임시 일러스트입니다.",
-            "caption": "임시 일러스트입니다.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "나의 경험",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 실제 경험과 기록은 아직 추가하지 않았습니다."
-          },
-          {
-            "type": "heading",
-            "text": "마음이 끌리는 이유",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 관심을 갖게 된 이유와 탐구할 질문을 담을 공간입니다."
-          },
-          {
-            "type": "heading",
-            "text": "배우고 있는 것들",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "임시 내용: 지식, 자료, 배운 점을 이곳에 추가할 예정입니다."
           }
         ],
         "ja": [
           {
             "type": "intro",
             "text": "フィジカルAI, エージェンティックAI, 汎用人工知能（AGI)"
-          },
-          {
-            "type": "image",
-            "src": "technology.svg",
-            "alt": "仮のイラストです。",
-            "caption": "仮のイラストです。",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "私の経験",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：個人的な経験や記録はまだ追加されていません。"
-          },
-          {
-            "type": "heading",
-            "text": "惹かれる理由",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：関心を持った理由や探究したい問いを追加する場所です。"
-          },
-          {
-            "type": "heading",
-            "text": "学んでいること",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：知識、資料、学びをここに追加していきます。"
           }
         ]
       }
@@ -237,80 +169,12 @@
           {
             "type": "intro",
             "text": "소프트 로보틱스, 뇌-컴퓨터 인터페이스 (BCI), 오가노이드 컴퓨팅"
-          },
-          {
-            "type": "image",
-            "src": "technology.svg",
-            "alt": "임시 일러스트입니다.",
-            "caption": "임시 일러스트입니다.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "나의 경험",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 실제 경험과 기록은 아직 추가하지 않았습니다."
-          },
-          {
-            "type": "heading",
-            "text": "마음이 끌리는 이유",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 관심을 갖게 된 이유와 탐구할 질문을 담을 공간입니다."
-          },
-          {
-            "type": "heading",
-            "text": "배우고 있는 것들",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "임시 내용: 지식, 자료, 배운 점을 이곳에 추가할 예정입니다."
           }
         ],
         "ja": [
           {
             "type": "intro",
             "text": "ソフトロボティクス, ブレイン・コンピュータ・インタフェース (BCI), オルガノイド・コンピューティング"
-          },
-          {
-            "type": "image",
-            "src": "technology.svg",
-            "alt": "仮のイラストです。",
-            "caption": "仮のイラストです。",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "私の経験",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：個人的な経験や記録はまだ追加されていません。"
-          },
-          {
-            "type": "heading",
-            "text": "惹かれる理由",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：関心を持った理由や探究したい問いを追加する場所です。"
-          },
-          {
-            "type": "heading",
-            "text": "学んでいること",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：知識、資料、学びをここに追加していきます。"
           }
         ]
       }
@@ -342,80 +206,12 @@
           {
             "type": "intro",
             "text": "양자 알고리즘, 양자 하드웨어, 양자 시뮬레이"
-          },
-          {
-            "type": "image",
-            "src": "technology.svg",
-            "alt": "임시 일러스트입니다.",
-            "caption": "임시 일러스트입니다.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "나의 경험",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 실제 경험과 기록은 아직 추가하지 않았습니다."
-          },
-          {
-            "type": "heading",
-            "text": "마음이 끌리는 이유",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 관심을 갖게 된 이유와 탐구할 질문을 담을 공간입니다."
-          },
-          {
-            "type": "heading",
-            "text": "배우고 있는 것들",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "임시 내용: 지식, 자료, 배운 점을 이곳에 추가할 예정입니다."
           }
         ],
         "ja": [
           {
             "type": "intro",
             "text": "量子アルゴリズム, 量子ハードウェア, 量子シミュレーション"
-          },
-          {
-            "type": "image",
-            "src": "technology.svg",
-            "alt": "仮のイラストです。",
-            "caption": "仮のイラストです。",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "私の経験",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：個人的な経験や記録はまだ追加されていません。"
-          },
-          {
-            "type": "heading",
-            "text": "惹かれる理由",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：関心を持った理由や探究したい問いを追加する場所です。"
-          },
-          {
-            "type": "heading",
-            "text": "学んでいること",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：知識、資料、学びをここに追加していきます。"
           }
         ]
       }
@@ -447,80 +243,12 @@
           {
             "type": "intro",
             "text": "축구, F1, 골프"
-          },
-          {
-            "type": "image",
-            "src": "hiking.svg",
-            "alt": "임시 일러스트입니다.",
-            "caption": "임시 일러스트입니다.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "나의 경험",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 실제 경험과 기록은 아직 추가하지 않았습니다."
-          },
-          {
-            "type": "heading",
-            "text": "마음이 끌리는 이유",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 관심을 갖게 된 이유와 탐구할 질문을 담을 공간입니다."
-          },
-          {
-            "type": "heading",
-            "text": "배우고 있는 것들",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "임시 내용: 지식, 자료, 배운 점을 이곳에 추가할 예정입니다."
           }
         ],
         "ja": [
           {
             "type": "intro",
             "text": "サッカー、F1、ゴルフ"
-          },
-          {
-            "type": "image",
-            "src": "hiking.svg",
-            "alt": "仮のイラストです。",
-            "caption": "仮のイラストです。",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "私の経験",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：個人的な経験や記録はまだ追加されていません。"
-          },
-          {
-            "type": "heading",
-            "text": "惹かれる理由",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：関心を持った理由や探究したい問いを追加する場所です。"
-          },
-          {
-            "type": "heading",
-            "text": "学んでいること",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "仮の内容：知識、資料、学びをここに追加していきます。"
           }
         ]
       }
@@ -552,80 +280,12 @@
           {
             "type": "intro",
             "text": "주식, 가상자산"
-          },
-          {
-            "type": "image",
-            "src": "investing.svg",
-            "alt": "임시 일러스트: 차곡차곡 자라는 생각들.",
-            "caption": "임시 일러스트: 차곡차곡 자라는 생각들.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "나의 경험",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "아직 채워가는 이야기입니다. 직접 경험한 일과 발견한 것들을 이곳에 기록할 예정입니다."
-          },
-          {
-            "type": "heading",
-            "text": "마음이 끌리는 이유",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "이 분야에 관심을 갖게 된 계기와 궁금한 질문들을 담을 공간입니다."
-          },
-          {
-            "type": "heading",
-            "text": "배우고 있는 것들",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "기록, 유용한 자료, 배운 점을 이곳에 담을 예정입니다."
           }
         ],
         "ja": [
           {
             "type": "intro",
             "text": "株式、暗号資産"
-          },
-          {
-            "type": "image",
-            "src": "investing.svg",
-            "alt": "仮イラスト：少しずつ育つアイデア。",
-            "caption": "仮イラスト：少しずつ育つアイデア。",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "私の経験",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "この物語は、まだこれから。自分の経験や発見をここに記録していきます。"
-          },
-          {
-            "type": "heading",
-            "text": "惹かれる理由",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "この分野に関心を持ったきっかけや、気になっている問いをまとめる場所です。"
-          },
-          {
-            "type": "heading",
-            "text": "学んでいること",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "ノート、役立つ資料、学んだことをここにまとめていきます。"
           }
         ]
       }
@@ -657,80 +317,12 @@
           {
             "type": "intro",
             "text": "경영·금융, 인문학·교양, 과학·공학"
-          },
-          {
-            "type": "image",
-            "src": "reading.svg",
-            "alt": "임시 일러스트: 펼치기를 기다리는 책들.",
-            "caption": "임시 일러스트: 펼치기를 기다리는 책들.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "나의 경험",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "아직 채워가는 이야기입니다. 직접 경험한 일과 발견한 것들을 이곳에 기록할 예정입니다."
-          },
-          {
-            "type": "heading",
-            "text": "마음이 끌리는 이유",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "이 분야에 관심을 갖게 된 계기와 궁금한 질문들을 담을 공간입니다."
-          },
-          {
-            "type": "heading",
-            "text": "배우고 있는 것들",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "기록, 유용한 자료, 배운 점을 이곳에 담을 예정입니다."
           }
         ],
         "ja": [
           {
             "type": "intro",
             "text": "ビジネス・金融、人文・教養、科学・工学"
-          },
-          {
-            "type": "image",
-            "src": "reading.svg",
-            "alt": "仮イラスト：開かれるのを待つ本。",
-            "caption": "仮イラスト：開かれるのを待つ本。",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "私の経験",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "この物語は、まだこれから。自分の経験や発見をここに記録していきます。"
-          },
-          {
-            "type": "heading",
-            "text": "惹かれる理由",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "この分野に関心を持ったきっかけや、気になっている問いをまとめる場所です。"
-          },
-          {
-            "type": "heading",
-            "text": "学んでいること",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "ノート、役立つ資料、学んだことをここにまとめていきます。"
           }
         ]
       }
