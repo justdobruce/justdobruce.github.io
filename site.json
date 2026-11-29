@@ -1007,6 +1007,7 @@
     },
     {
       "id": "post-2e83e1a6-fb51-4835-a881-464d1ecd3af6",
+      "publishedAt": "2026-11-29T14:29:22Z",
       "title": {
         "en": "Bargain Sale Season",
         "ko": "할인 판매 시즌",
@@ -1039,9 +1040,81 @@
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29",
       "draftState": "published"
+    },
+    {
+      "id": "post-99e815e6-4544-4486-b75c-94caf2c31290",
+      "title": {
+        "en": "Review Portfolio",
+        "ko": "포트폴리오 검토",
+        "ja": "ポートフォリオを確認してください"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-1",
+      "order": 2,
+      "published": true,
+      "createdAt": "2026-11-29T14:47:45.467Z",
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>Rebalancing it until you could handle risk</p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>위험을 처리할 수 있을 때까지 균형을 조정합니다</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>リスクを処理できるようになるまで、バランスを取り直してください</p>"
+          }
+        ]
+      },
+      "draftState": "draft",
+      "updatedAt": "2026-11-29T14:50:36.054Z",
+      "publishedAt": "2026-11-29T14:48:31.442Z"
     }
   ],
-  "translationState": {},
-  "_draftBase": "1026c98abcb9a549325e1e057fd8552c5999d434",
-  "_draftSavedAt": "2026-11-29T14:43:55.956Z"
+  "translationState": {
+    "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/title": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "e04a7a31"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "e04a7a31"
+        }
+      },
+      "locked": {},
+      "hash": "e04a7a31"
+    },
+    "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "39eb041e"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "39eb041e"
+        }
+      },
+      "locked": {},
+      "hash": "39eb041e"
+    }
+  },
+  "_draftBase": "9f77437e7a9cc7e6815a6496ef0c0f8f5152a452",
+  "_draftSavedAt": "2026-11-29T14:50:41.308Z"
 }
