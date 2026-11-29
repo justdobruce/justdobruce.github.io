@@ -1238,14 +1238,14 @@
     {
       "id": "quantum-computing-coming-soon-3",
       "title": {
-        "en": "Quantum Error Correction",
-        "ko": "양자 오류 정정",
-        "ja": "量子誤り訂正"
+        "en": "Quantum Simulation",
+        "ko": "양자 시뮬레이션",
+        "ja": "量子シミュレーション"
       },
       "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "en": "Quantum Simulation",
+        "ko": "양자 시뮬레이션",
+        "ja": "量子シミュレーション"
       },
       "category": "explorations",
       "parent": "quantum-computing",
