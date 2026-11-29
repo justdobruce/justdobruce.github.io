@@ -1604,6 +1604,34 @@
           }
         ]
       }
+    },
+    {
+      "id": "editor-check-20261129",
+      "title": {
+        "en": "Editor verification — temporary",
+        "ko": "",
+        "ja": ""
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "explorations",
+      "parent": "physical-ai",
+      "order": 1,
+      "published": false,
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Temporary verification of authenticated publishing. This test page will be removed."
+          }
+        ],
+        "ko": [],
+        "ja": []
+      },
+      "image": ""
     }
   ]
 }
