@@ -1044,9 +1044,9 @@
     {
       "id": "post-99e815e6-4544-4486-b75c-94caf2c31290",
       "title": {
-        "en": "Overlook Portfolio",
-        "ko": "포트폴리오를 간과합니다",
-        "ja": "ポートフォリオを見落とす"
+        "en": "Review Portfolio",
+        "ko": "포트폴리오 검토",
+        "ja": "ポートフォリオを確認してください"
       },
       "summary": {
         "en": "",
@@ -1079,7 +1079,7 @@
         ]
       },
       "draftState": "published",
-      "updatedAt": "2026-11-29T14:48:19.762Z",
+      "updatedAt": "2026-11-29T14:50:36.054Z",
       "publishedAt": "2026-11-29T14:48:31.442Z"
     }
   ],
@@ -1089,15 +1089,15 @@
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "e022b852"
+          "hash": "e04a7a31"
         },
         "ja": {
           "status": "complete",
-          "hash": "e022b852"
+          "hash": "e04a7a31"
         }
       },
       "locked": {},
-      "hash": "e022b852"
+      "hash": "e04a7a31"
     },
     "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/blocks": {
       "source": "en",
