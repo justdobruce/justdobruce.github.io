@@ -992,8 +992,34 @@
           }
         ]
       }
+    },
+    {
+      "id": "post-fe42bf35-b1f8-4bd1-aa6a-9c00ee285dfa",
+      "title": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "hobbies",
+      "parent": "sports-coming-soon-1",
+      "order": 1,
+      "published": false,
+      "createdAt": "2026-11-29T14:11:25.480Z",
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": []
+      },
+      "draftState": "draft",
+      "updatedAt": "2026-11-29T14:11:25.510Z"
     }
   ],
-  "_draftBase": "7f50147421e3811d2e99cdb341d5b861beee62e4",
-  "_draftSavedAt": "2026-11-29T13:51:34.218Z"
+  "translationState": {},
+  "_draftBase": "ada49afcc43e40cd38b8ebb6b3977dc7203262b6",
+  "_draftSavedAt": "2026-11-29T14:11:57.615Z"
 }
