@@ -252,9 +252,9 @@
         "ja": "バイオエンジニアリング"
       },
       "summary": {
-        "en": "Placeholder — notes coming soon.",
-        "ko": "작성 예정 — 내용을 준비 중입니다.",
-        "ja": "仮の内容 — ノートは準備中です。"
+        "en": "Soft Robotics, Brain-Computer Interface (BCI), Organoid Computing",
+        "ko": "소프트 로보틱스, 뇌-컴퓨터 인터페이스 (BCI), 오가노이드 컴퓨팅",
+        "ja": "ソフトロボティクス, ブレイン・コンピュータ・インタフェース (BCI), オルガノイド・コンピューティング"
       },
       "image": "technology.svg",
       "category": "explorations",
