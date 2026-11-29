@@ -80,7 +80,7 @@
           },
           {
             "type": "intro",
-            "text": "Hi, I'm Bruce. Welcome to my website!\nI graduated from SKKU in 2024 with a B.S. in Mechanical Engineering.\nSince graduating, I have been working at KAI as an Engineer.\nOutside of work, I'm naturally curious about a wide range of topics.\nI created this website to share my interests with you.\nFeel free to explore and enjoy your visit!"
+            "text": "Welcome to my website!\nI graduated from SKKU in 2024 with a B.S. in Mechanical Engineering.\nSince graduating, I have been working at KAI as an Engineer.\nOutside of work, I'm naturally curious about a wide range of topics.\nI created this website to share my interests with you.\nFeel free to explore and enjoy your visit!"
           }
         ],
         "ko": [
@@ -1062,6 +1062,23 @@
       },
       "locked": {},
       "hash": "3367310b"
+    },
+    "pages/about/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "54f1026e",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "54f1026e",
+          "error": "번역 미활성화 / Translation is not enabled."
+        }
+      },
+      "locked": {},
+      "hash": "54f1026e"
     }
   }
 }
