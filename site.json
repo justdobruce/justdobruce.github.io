@@ -476,12 +476,7 @@
       "order": 0,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Bio-Inspired Robots"
-          }
-        ],
+        "en": [],
         "ko": [
           {
             "type": "paragraph",
@@ -1236,6 +1231,23 @@
       },
       "locked": {},
       "hash": "49995bce"
+    },
+    "pages/bio-engineering-coming-soon-1/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "741638a5",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "741638a5",
+          "error": "번역 미활성화 / Translation is not enabled."
+        }
+      },
+      "locked": {},
+      "hash": "741638a5"
     }
   }
 }
