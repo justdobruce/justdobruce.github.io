@@ -1107,8 +1107,8 @@
       "id": "post-125a00aa-1cf6-4531-9c8a-7d9782a57b2c",
       "title": {
         "en": "Dexterous Manipulation",
-        "ko": "",
-        "ja": ""
+        "ko": "손재주 조작",
+        "ja": "器用な操作"
       },
       "summary": {
         "en": "",
@@ -1127,8 +1127,18 @@
             "html": "<p>Think about Octopus</p>"
           }
         ],
-        "ko": [],
-        "ja": []
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>문어에 대해 생각해보십시오</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>タコについて考えてみてください</p>"
+          }
+        ]
       },
       "draftState": "published",
       "updatedAt": "2026-11-29T15:27:42.097Z",
@@ -1247,7 +1257,7 @@
         "en": {
           "status": "failed",
           "hash": "49995bce",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "error": "이 원문 언어의 번역을 먼저 활성화하세요 / Enable translation for this source language."
         },
         "ja": {
           "status": "failed",
@@ -1257,7 +1267,7 @@
         "ko": {
           "status": "failed",
           "hash": "49995bce",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "error": "이 원문 언어의 번역을 먼저 활성화하세요 / Enable translation for this source language."
         }
       },
       "locked": {},
@@ -1284,14 +1294,12 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "ca3b6b43",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "ca3b6b43"
         },
         "ja": {
-          "status": "failed",
-          "hash": "ca3b6b43",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "ca3b6b43"
         }
       },
       "locked": {},
@@ -1301,14 +1309,12 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "797c24a2",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "797c24a2"
         },
         "ja": {
-          "status": "failed",
-          "hash": "797c24a2",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "797c24a2"
         }
       },
       "locked": {},
