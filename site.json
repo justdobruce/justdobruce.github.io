@@ -649,8 +649,8 @@
       "blocks": {
         "en": [
           {
-            "type": "paragraph",
-            "text": "Business & Finance, Humanities & Liberal Arts, Science & Engineering"
+            "type": "intro",
+            "text": "Engineering"
           }
         ],
         "ko": [
