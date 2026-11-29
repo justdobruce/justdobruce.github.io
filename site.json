@@ -119,7 +119,7 @@
         "ko": "피지컬 AI, 에이전틱 AI, 범용 인공지능",
         "ja": "フィジカルAI, エージェンティックAI, 汎用人工知能（AGI)"
       },
-      "image": "technology.svg",
+      "image": "/uploads/AI-1.jpg",
       "category": "explorations",
       "order": 0,
       "published": true,
@@ -476,7 +476,6 @@
       "order": 0,
       "published": true,
       "blocks": {
-        "en": [],
         "ko": [
           {
             "type": "paragraph",
@@ -821,11 +820,6 @@
       "parent": "investing",
       "order": 0,
       "published": true,
-      "blocks": {
-        "en": [],
-        "ko": [],
-        "ja": []
-      },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
     },
@@ -987,7 +981,6 @@
     },
     {
       "id": "post-2e83e1a6-fb51-4835-a881-464d1ecd3af6",
-      "publishedAt": "2026-11-29T14:29:22Z",
       "title": {
         "en": "Bargain Sale Season",
         "ko": "할인 판매 시즌",
@@ -1017,6 +1010,7 @@
           }
         ]
       },
+      "publishedAt": "2026-11-29T14:29:22Z",
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29",
       "draftState": "published"
@@ -1028,16 +1022,10 @@
         "ko": "포트폴리오 검토",
         "ja": "ポートフォリオを確認してください"
       },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
-      },
       "category": "hobbies",
       "parent": "investing-coming-soon-1",
       "order": 2,
       "published": true,
-      "createdAt": "2026-11-29T14:47:45.467Z",
       "blocks": {
         "en": [
           {
@@ -1058,9 +1046,10 @@
           }
         ]
       },
-      "draftState": "published",
-      "updatedAt": "2026-11-29T15:16:33.303Z",
-      "publishedAt": "2026-11-29T14:48:31.442Z"
+      "publishedAt": "2026-11-29T14:48:31.442Z",
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "draftState": "published"
     },
     {
       "id": "post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5",
@@ -1069,39 +1058,34 @@
         "ko": "기대",
         "ja": "期待"
       },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
-      },
       "category": "hobbies",
       "parent": "investing-coming-soon-1",
       "order": 3,
       "published": true,
-      "createdAt": "2026-11-29T14:52:17.267Z",
       "blocks": {
         "en": [
           {
             "type": "richtext",
-            "html": "<img src=\"uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"image.png\" class=\"photo-align-center\"><p></p><p style=\"text-align: center\">Nvidia might be a pretty interesting stock in December 2026.</p>"
+            "html": "<img src=\"/uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"image.png\"><p></p><p>Nvidia might be a pretty interesting stock in December 2026.</p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<img src=\"uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"이미지.png\" class=\"photo-align-center\"><p></p><p style=\"text-align: center\">NVIDIA는 2026년 12월에 꽤 흥미로운 주식이 될 것입니다.</p>"
+            "html": "<img src=\"/uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"이미지.png\"><p></p><p>NVIDIA는 2026년 12월에 꽤 흥미로운 주식이 될 것입니다.</p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<img src=\"uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"image.png\" class=\"photo-align-center\"><p></p><p style=\"text-align: center\">NVIDIA は 2026 年 12 月の非常に興味深い株になるかもしれません。</p>"
+            "html": "<img src=\"/uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"image.png\"><p></p><p>NVIDIA は 2026 年 12 月の非常に興味深い株になるかもしれません。</p>"
           }
         ]
       },
-      "draftState": "published",
-      "updatedAt": "2026-11-29T15:15:59.851Z",
-      "publishedAt": "2026-11-29T14:54:01.168Z"
+      "publishedAt": "2026-11-29T14:54:01.168Z",
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "draftState": "published"
     },
     {
       "id": "post-125a00aa-1cf6-4531-9c8a-7d9782a57b2c",
@@ -1110,215 +1094,34 @@
         "ko": "손재주 조작",
         "ja": "器用な操作"
       },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
-      },
       "category": "explorations",
       "parent": "bio-engineering-coming-soon-1",
       "order": 1,
       "published": true,
-      "createdAt": "2026-11-29T15:27:26.538Z",
       "blocks": {
         "en": [
           {
             "type": "richtext",
-            "html": "<p>Think about Octopus</p><div data-video=\"https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle\" class=\"rich-video-placeholder\">▶ https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle</div><p></p>"
+            "html": "<p>Think about Octopus</p><p>▶ https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle</p><p></p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>문어에 대해 생각해보십시오</p><div data-video=\"https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle\" class=\"rich-video-placeholder\">▶ https://youtu.be/ah8u0-fv6k8?si=iwdf7hw1vbyygale</div><p></p>"
+            "html": "<p>문어에 대해 생각해보십시오</p><p>▶ https://youtu.be/ah8u0-fv6k8?si=iwdf7hw1vbyygale</p><p></p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p>タコについて考えてみてください</p><div data-video=\"https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle\" class=\"rich-video-placeholder\">▶ https://youtu.be/ah8u0-fv6k8?si=iwdf7hw1vbyyygale</div><p></p>"
+            "html": "<p>タコについて考えてみてください</p><p>▶ https://youtu.be/ah8u0-fv6k8?si=iwdf7hw1vbyyygale</p><p></p>"
           }
         ]
       },
-      "draftState": "published",
-      "updatedAt": "2026-11-29T15:32:12.498Z",
-      "publishedAt": "2026-11-29T15:27:44.993Z"
+      "publishedAt": "2026-11-29T15:27:44.993Z",
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "draftState": "published"
     }
-  ],
-  "translationState": {
-    "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/title": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "e04a7a31"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "e04a7a31"
-        }
-      },
-      "locked": {},
-      "hash": "e04a7a31"
-    },
-    "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "a6cf2cc1"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "a6cf2cc1"
-        }
-      },
-      "locked": {},
-      "hash": "a6cf2cc1"
-    },
-    "pages/investing-coming-soon-1/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "741638a5"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "741638a5"
-        }
-      },
-      "locked": {},
-      "hash": "741638a5"
-    },
-    "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/title": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "1210c4c0"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "1210c4c0"
-        }
-      },
-      "locked": {},
-      "hash": "1210c4c0"
-    },
-    "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "c535645"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "c535645"
-        }
-      },
-      "locked": {},
-      "hash": "c535645"
-    },
-    "pages/post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a/title": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "d3a93f25"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "d3a93f25"
-        }
-      },
-      "locked": {},
-      "hash": "d3a93f25"
-    },
-    "pages/post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "1a060688"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "1a060688"
-        }
-      },
-      "locked": {},
-      "hash": "1a060688"
-    },
-    "pages/about/blocks": {
-      "source": "ja",
-      "targets": {
-        "en": {
-          "status": "failed",
-          "hash": "49995bce",
-          "error": "이 원문 언어의 번역을 먼저 활성화하세요 / Enable translation for this source language."
-        },
-        "ja": {
-          "status": "failed",
-          "hash": "4b4884",
-          "error": "번역 미활성화 / Translation is not enabled."
-        },
-        "ko": {
-          "status": "failed",
-          "hash": "49995bce",
-          "error": "이 원문 언어의 번역을 먼저 활성화하세요 / Enable translation for this source language."
-        }
-      },
-      "locked": {},
-      "hash": "49995bce"
-    },
-    "pages/bio-engineering-coming-soon-1/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "failed",
-          "hash": "741638a5",
-          "error": "번역 미활성화 / Translation is not enabled."
-        },
-        "ja": {
-          "status": "failed",
-          "hash": "741638a5",
-          "error": "번역 미활성화 / Translation is not enabled."
-        }
-      },
-      "locked": {},
-      "hash": "741638a5"
-    },
-    "pages/post-125a00aa-1cf6-4531-9c8a-7d9782a57b2c/title": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "ca3b6b43"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "ca3b6b43"
-        }
-      },
-      "locked": {},
-      "hash": "ca3b6b43"
-    },
-    "pages/post-125a00aa-1cf6-4531-9c8a-7d9782a57b2c/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "d227fc64"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "d227fc64"
-        }
-      },
-      "locked": {},
-      "hash": "d227fc64"
-    }
-  }
+  ]
 }
