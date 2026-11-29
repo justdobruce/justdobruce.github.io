@@ -408,6 +408,12 @@
               ]
             },
             {
+              "name": "publishedAt",
+              "label": "First publication (ISO 8601)",
+              "type": "string",
+              "hidden": true
+            },
+            {
               "name": "createdAt",
               "label": "작성일 (ISO)",
               "type": "date"

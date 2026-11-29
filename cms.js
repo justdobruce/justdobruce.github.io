@@ -36,7 +36,22 @@
   })();return `<section data-block-index="${index}">${html}</section>`;}).join('');}
   const keywordChildren=p=>sort(site.pages.filter(child=>child.parent===p.id&&child.published!==false));
   const keywordSummary=p=>keywordChildren(p).length?keywordChildren(p).map(child=>t(child.title)).join(lang==='ja'?'、':', '):t(p.summary);
-  function cards(pages){return `<div class="cards topic-cards">${sort(pages).map(p=>`<a class="card" href="${pageUrl(p.id)}">${p.image?`<div class="card-image"><img src="${esc(safe(p.image))}" alt="" loading="lazy"></div>`:''}<div><h3>${esc(t(p.title))}</h3><p>${esc(keywordSummary(p))}</p></div></a>`).join('')}</div>`;}
+  const seoulClock=new Intl.DateTimeFormat('en-US',{
+    timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit',
+    hour:'2-digit',minute:'2-digit',hourCycle:'h12'
+  });
+  function publicationTime(page){
+    if(!page.publishedAt||page.published===false)return '';
+    const instant=new Date(page.publishedAt);
+    if(!Number.isFinite(instant.getTime()))return '';
+    const parts=Object.fromEntries(seoulClock.formatToParts(instant).map(part=>[part.type,part.value]));
+    const date=parts.year+'/'+parts.month+'/'+parts.day;
+    const meridiem={en:{AM:'AM',PM:'PM'},ko:{AM:'오전',PM:'오후'},ja:{AM:'午前',PM:'午後'}}[lang][parts.dayPeriod];
+    const clock=parts.hour+':'+parts.minute;
+    const label={en:'Uploaded on '+date+' '+clock+' '+meridiem,ko:date+' '+meridiem+' '+clock+' 게시',ja:date+' '+meridiem+' '+clock+' 公開'}[lang];
+    return '<time class="post-published" datetime="'+instant.toISOString()+'">'+label+' (KST)</time>';
+  }
+  function cards(pages){return `<div class="cards topic-cards">${sort(pages).map(p=>`<a class="card" href="${pageUrl(p.id)}">${p.image?`<div class="card-image"><img src="${esc(safe(p.image))}" alt="" loading="lazy"></div>`:''}<div><h3>${esc(t(p.title))}</h3>${publicationTime(p)}<p>${esc(keywordSummary(p))}</p></div></a>`).join('')}</div>`;}
   function render(){
     const [raw='',query='']=location.hash.replace(/^#\/?/,'').split('?');
     const params=new URLSearchParams(query);lang=['en','ko','ja'].includes(params.get('lang'))?params.get('lang'):'en';
@@ -53,7 +68,7 @@
     document.getElementById('navigation').innerHTML=`<a href="${url('about')}" class="${page?.id==='about'?'active':''}">${esc(t(site.ui?.about)||l.about)}</a>`+cats.filter(c=>c.nav).map(c=>`<a href="${url(c.id)}" class="${active===c.id?'active':''}">${esc(t(c.title))}</a>`).join('');
     let html='',title=l.missing;
     if(category){title=t(category.title);html=`${category.parent?`<a class="back-link" href="${url(category.parent)}">${l.back}</a>`:''}<h1>${esc(title)}</h1><p class="body-copy">${esc(t(category.description))}</p>${cards(published.filter(p=>p.category===category.id&&!p.parent))}`;const children=cats.filter(c=>c.parent===category.id);if(children.length)html+=`<div class="category-cards">${children.map(c=>`<a class="cms-button" href="${url(c.id)}">${esc(t(c.title))}</a>`).join('')}</div>`;
-    }else if(page){title=t(page.title);const parent=page.parent?site.pages.find(p=>p.id===page.parent):null;html=page.id==='about'?'':`<a class="back-link" href="${parent?pageUrl(parent.id):url(page.category||'about')}">${esc(parent?t(parent.title):t(cats.find(c=>c.id===page.category)?.title)||l.back)}</a><h1>${esc(title)}</h1>`;if(page.published===false)html+=`<p role="status">${l.preview}</p>`;let content=page.blocks?.[lang]?.length?page.blocks[lang]:page.blocks?.en||[];if(keywordChildren(page).length){let replaced=false;content=content.map(block=>{if(block.type==='intro'&&!replaced){replaced=true;return {...block,text:keywordSummary(page)};}return block;});}html+=`<article class="cms-blocks">${blocks(content)}</article>`;const children=sort(published.filter(p=>p.parent===page.id));if(children.length){const buttons=`<div class="cards topic-cards" aria-label="${esc(l.children)}">${children.map(child=>`<a class="cms-button" href="${pageUrl(child.id)}">${esc(t(child.title))}</a>`).join('')}</div>`;const start=html.indexOf('<article class="cms-blocks">');html=html.slice(0,start)+buttons+html.slice(start);}
+    }else if(page){title=t(page.title);const parent=page.parent?site.pages.find(p=>p.id===page.parent):null;html=page.id==='about'?'':`<a class="back-link" href="${parent?pageUrl(parent.id):url(page.category||'about')}">${esc(parent?t(parent.title):t(cats.find(c=>c.id===page.category)?.title)||l.back)}</a><h1>${esc(title)}</h1>${publicationTime(page)}`;if(page.published===false)html+=`<p role="status">${l.preview}</p>`;let content=page.blocks?.[lang]?.length?page.blocks[lang]:page.blocks?.en||[];if(keywordChildren(page).length){let replaced=false;content=content.map(block=>{if(block.type==='intro'&&!replaced){replaced=true;return {...block,text:keywordSummary(page)};}return block;});}html+=`<article class="cms-blocks">${blocks(content)}</article>`;const children=sort(published.filter(p=>p.parent===page.id));if(children.length){const buttons=`<div class="cards topic-cards" aria-label="${esc(l.children)}">${children.map(child=>`<a class="cms-button" href="${pageUrl(child.id)}">${esc(t(child.title))}${publicationTime(child)}</a>`).join('')}</div>`;const start=html.indexOf('<article class="cms-blocks">');html=html.slice(0,start)+buttons+html.slice(start);}
     }else html=`<h1>${l.missing}</h1><a href="${url('about')}">${l.about}</a>`;
     document.title=`${t(p.name)} — ${title} · justdobruce`;document.getElementById('main').innerHTML=html;document.getElementById('footer').innerHTML='<span>justdobruce</span><span>justdobruce@gmail.com</span>';document.dispatchEvent(new CustomEvent('bruce:render'));
   }

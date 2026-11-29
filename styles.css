@@ -17,3 +17,5 @@
 
 /* Modular CMS content */
 .cms-blocks h2{font:27px var(--serif);margin:28px 0 12px}.cms-blocks h3{font:23px var(--serif)}.cms-paragraph{white-space:pre-line}.cms-image{margin:16px 0 28px}.cms-image img{display:block;width:100%;max-height:650px;object-fit:contain;border-radius:5px}.cms-align-left{max-width:85%;margin-right:auto}.cms-align-right{max-width:85%;margin-left:auto}.cms-button{display:inline-block;padding:10px 18px;border:1px solid var(--line);border-radius:5px;background:var(--soft)}.cms-button:hover{color:var(--green)}.cms-divider{border:0;border-top:1px solid var(--line);margin:30px 0}.cms-video{width:100%;aspect-ratio:16/9;border:0;border-radius:5px}.navigation{height:auto;min-height:45px;flex-wrap:wrap}.topic-cards{margin-bottom:30px}
+.post-published{display:block;margin:.35rem 0 .75rem;color:var(--muted);font:normal .81rem/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.cms-button .post-published,.card .post-published{margin:.25rem 0 0}
