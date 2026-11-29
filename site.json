@@ -3,28 +3,24 @@
     "name": {
       "en": "Bruce",
       "ko": "브루스",
-      "ja": "ブルース",
-      "_source": "Bruce"
+      "ja": "ブルース"
     },
     "description": {
       "en": "Cool head, Warm Heart",
       "ko": "냉철한 머리, 따뜻한 마음",
-      "ja": "冷静な頭脳、温かい心",
-      "_source": "Cool head, Warm Heart"
+      "ja": "冷静な頭脳、温かい心"
     },
     "location": {
       "en": "Sacheon, Republic of Korea",
       "ko": "대한민국 사천",
-      "ja": "大韓民国・サチョン",
-      "_source": "Sacheon, Republic of Korea"
+      "ja": "大韓民国・サチョン"
     },
-    "image": "Photo_Bruce.jpg",
     "imageAlt": {
       "en": "Portrait of Bruce",
       "ko": "브루스의 프로필 사진",
-      "ja": "ブルースのプロフィール写真",
-      "_source": "Portrait of Bruce"
+      "ja": "ブルースのプロフィール写真"
     },
+    "image": "Photo_Bruce.jpg",
     "links": {
       "youtube": "https://youtube.com/@judstdobruce?si=rBmw_Y9YiL5Bw_tm",
       "linkedin": "https://www.linkedin.com/in/hyeongyu-choi-0b221622a",
@@ -38,38 +34,32 @@
       "title": {
         "en": "Explorations",
         "ko": "탐구 분야",
-        "ja": "探究分野",
-        "_source": "Explorations"
+        "ja": "探究分野"
       },
       "description": {
         "en": "Fascinating fields and possibilities for the future.",
         "ko": "지적 호기심을 자극하는 분야와 미래의 가능성.",
-        "ja": "知的好奇心を刺激する分野と未来の可能性。",
-        "_source": "Fascinating fields and possibilities for the future."
+        "ja": "知的好奇心を刺激する分野と未来の可能性。"
       },
       "image": "technology.svg",
       "order": 0,
-      "nav": true,
-      "parent": ""
+      "nav": true
     },
     {
       "id": "hobbies",
       "title": {
         "en": "Hobbies",
         "ko": "취미",
-        "ja": "趣味",
-        "_source": "Hobbies"
+        "ja": "趣味"
       },
       "description": {
         "en": "For the joy of it. Current and past pastimes.",
         "ko": "즐거움을 위한 시간. 지금과 지난날의 취미들.",
-        "ja": "楽しむための時間。今とこれまでの趣味。",
-        "_source": "For the joy of it. Current and past pastimes."
+        "ja": "楽しむための時間。今とこれまでの趣味。"
       },
       "image": "ceramics.svg",
       "order": 1,
-      "nav": true,
-      "parent": ""
+      "nav": true
     },
     {
       "id": "lifelong",
@@ -78,35 +68,21 @@
         "ko": "평생의 관심사",
         "ja": "生涯の探求"
       },
-      "description": {
-        "en": "",
-        "ko": "",
-        "ja": ""
-      },
       "image": "investing.svg",
-      "order": 2,
-      "nav": false,
-      "parent": ""
+      "order": 3,
+      "nav": false
     }
   ],
   "pages": [
     {
       "id": "about",
-      "category": "",
-      "parent": "",
-      "order": 0,
-      "published": true,
       "title": {
         "en": "About me",
         "ko": "소개",
         "ja": "私について"
       },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
-      },
-      "image": "",
+      "order": 0,
+      "published": true,
       "blocks": {
         "en": [
           {
@@ -142,23 +118,20 @@
     },
     {
       "id": "artificial-intelligence",
-      "category": "explorations",
-      "parent": "",
-      "order": 0,
-      "published": true,
       "title": {
         "en": "AI",
         "ko": "인공지능 (AI)",
-        "ja": "人工知能（AI）",
-        "_source": "AI"
+        "ja": "人工知能（AI）"
       },
       "summary": {
         "en": "Placeholder — notes coming soon.",
         "ko": "작성 예정 — 내용을 준비 중입니다.",
-        "ja": "仮の内容 — ノートは準備中です。",
-        "_source": "Placeholder — notes coming soon."
+        "ja": "仮の内容 — ノートは準備中です。"
       },
       "image": "technology.svg",
+      "category": "explorations",
+      "order": 0,
+      "published": true,
       "blocks": {
         "en": [
           {
@@ -168,8 +141,8 @@
           {
             "type": "image",
             "src": "technology.svg",
-            "caption": "Placeholder illustration.",
             "alt": "Placeholder illustration.",
+            "caption": "Placeholder illustration.",
             "align": "center"
           },
           {
@@ -208,8 +181,8 @@
           {
             "type": "image",
             "src": "technology.svg",
-            "caption": "임시 일러스트입니다.",
             "alt": "임시 일러스트입니다.",
+            "caption": "임시 일러스트입니다.",
             "align": "center"
           },
           {
@@ -248,8 +221,8 @@
           {
             "type": "image",
             "src": "technology.svg",
-            "caption": "仮のイラストです。",
             "alt": "仮のイラストです。",
+            "caption": "仮のイラストです。",
             "align": "center"
           },
           {
@@ -284,23 +257,20 @@
     },
     {
       "id": "bio-robotics",
-      "category": "explorations",
-      "parent": "",
-      "order": 1,
-      "published": true,
       "title": {
         "en": "Bio-Robotics",
         "ko": "바이오 로보틱스",
-        "ja": "バイオロボティクス",
-        "_source": "Bio-Robotics"
+        "ja": "バイオロボティクス"
       },
       "summary": {
         "en": "Placeholder — notes coming soon.",
         "ko": "작성 예정 — 내용을 준비 중입니다.",
-        "ja": "仮の内容 — ノートは準備中です。",
-        "_source": "Placeholder — notes coming soon."
+        "ja": "仮の内容 — ノートは準備中です。"
       },
       "image": "technology.svg",
+      "category": "explorations",
+      "order": 1,
+      "published": true,
       "blocks": {
         "en": [
           {
@@ -310,8 +280,8 @@
           {
             "type": "image",
             "src": "technology.svg",
-            "caption": "Placeholder illustration.",
             "alt": "Placeholder illustration.",
+            "caption": "Placeholder illustration.",
             "align": "center"
           },
           {
@@ -350,8 +320,8 @@
           {
             "type": "image",
             "src": "technology.svg",
-            "caption": "임시 일러스트입니다.",
             "alt": "임시 일러스트입니다.",
+            "caption": "임시 일러스트입니다.",
             "align": "center"
           },
           {
@@ -390,8 +360,8 @@
           {
             "type": "image",
             "src": "technology.svg",
-            "caption": "仮のイラストです。",
             "alt": "仮のイラストです。",
+            "caption": "仮のイラストです。",
             "align": "center"
           },
           {
@@ -426,23 +396,20 @@
     },
     {
       "id": "quantum-computing",
-      "category": "explorations",
-      "parent": "",
-      "order": 2,
-      "published": true,
       "title": {
         "en": "Quantum Computing",
         "ko": "양자 컴퓨팅",
-        "ja": "量子コンピューティング",
-        "_source": "Quantum Computing"
+        "ja": "量子コンピューティング"
       },
       "summary": {
         "en": "Placeholder — notes coming soon.",
         "ko": "작성 예정 — 내용을 준비 중입니다.",
-        "ja": "仮の内容 — ノートは準備中です。",
-        "_source": "Placeholder — notes coming soon."
+        "ja": "仮の内容 — ノートは準備中です。"
       },
       "image": "technology.svg",
+      "category": "explorations",
+      "order": 2,
+      "published": true,
       "blocks": {
         "en": [
           {
@@ -452,8 +419,8 @@
           {
             "type": "image",
             "src": "technology.svg",
-            "caption": "Placeholder illustration.",
             "alt": "Placeholder illustration.",
+            "caption": "Placeholder illustration.",
             "align": "center"
           },
           {
@@ -492,8 +459,8 @@
           {
             "type": "image",
             "src": "technology.svg",
-            "caption": "임시 일러스트입니다.",
             "alt": "임시 일러스트입니다.",
+            "caption": "임시 일러스트입니다.",
             "align": "center"
           },
           {
@@ -532,8 +499,8 @@
           {
             "type": "image",
             "src": "technology.svg",
-            "caption": "仮のイラストです。",
             "alt": "仮のイラストです。",
+            "caption": "仮のイラストです。",
             "align": "center"
           },
           {
@@ -568,23 +535,20 @@
     },
     {
       "id": "sports",
-      "category": "hobbies",
-      "parent": "",
-      "order": 3,
-      "published": true,
       "title": {
         "en": "Sports",
         "ko": "스포츠",
-        "ja": "スポーツ",
-        "_source": "Sports"
+        "ja": "スポーツ"
       },
       "summary": {
         "en": "Placeholder — notes coming soon.",
         "ko": "작성 예정 — 내용을 준비 중입니다.",
-        "ja": "仮の内容 — ノートは準備中です。",
-        "_source": "Placeholder — notes coming soon."
+        "ja": "仮の内容 — ノートは準備中です。"
       },
       "image": "hiking.svg",
+      "category": "hobbies",
+      "order": 3,
+      "published": true,
       "blocks": {
         "en": [
           {
@@ -594,8 +558,8 @@
           {
             "type": "image",
             "src": "hiking.svg",
-            "caption": "Placeholder illustration.",
             "alt": "Placeholder illustration.",
+            "caption": "Placeholder illustration.",
             "align": "center"
           },
           {
@@ -634,8 +598,8 @@
           {
             "type": "image",
             "src": "hiking.svg",
-            "caption": "임시 일러스트입니다.",
             "alt": "임시 일러스트입니다.",
+            "caption": "임시 일러스트입니다.",
             "align": "center"
           },
           {
@@ -674,8 +638,8 @@
           {
             "type": "image",
             "src": "hiking.svg",
-            "caption": "仮のイラストです。",
             "alt": "仮のイラストです。",
+            "caption": "仮のイラストです。",
             "align": "center"
           },
           {
@@ -710,23 +674,20 @@
     },
     {
       "id": "investing",
-      "category": "hobbies",
-      "parent": "",
-      "order": 4,
-      "published": true,
       "title": {
         "en": "Investing",
         "ko": "투자",
-        "ja": "投資",
-        "_source": "Investing"
+        "ja": "投資"
       },
       "summary": {
         "en": "Thinking about value, time, and decisions.",
         "ko": "가치, 시간, 그리고 의사결정에 대해 생각합니다.",
-        "ja": "価値、時間、そして意思決定について考える。",
-        "_source": "Thinking about value, time, and decisions."
+        "ja": "価値、時間、そして意思決定について考える。"
       },
       "image": "investing.svg",
+      "category": "hobbies",
+      "order": 4,
+      "published": true,
       "blocks": {
         "en": [
           {
@@ -736,8 +697,8 @@
           {
             "type": "image",
             "src": "investing.svg",
-            "caption": "Placeholder illustration: a growing collection of ideas.",
             "alt": "Placeholder illustration: a growing collection of ideas.",
+            "caption": "Placeholder illustration: a growing collection of ideas.",
             "align": "center"
           },
           {
@@ -776,8 +737,8 @@
           {
             "type": "image",
             "src": "investing.svg",
-            "caption": "임시 일러스트: 차곡차곡 자라는 생각들.",
             "alt": "임시 일러스트: 차곡차곡 자라는 생각들.",
+            "caption": "임시 일러스트: 차곡차곡 자라는 생각들.",
             "align": "center"
           },
           {
@@ -816,8 +777,8 @@
           {
             "type": "image",
             "src": "investing.svg",
-            "caption": "仮イラスト：少しずつ育つアイデア。",
             "alt": "仮イラスト：少しずつ育つアイデア。",
+            "caption": "仮イラスト：少しずつ育つアイデア。",
             "align": "center"
           },
           {
@@ -852,23 +813,20 @@
     },
     {
       "id": "reading",
-      "category": "hobbies",
-      "parent": "",
-      "order": 5,
-      "published": true,
       "title": {
         "en": "Reading",
         "ko": "독서",
-        "ja": "読書",
-        "_source": "Reading"
+        "ja": "読書"
       },
       "summary": {
         "en": "A wider world, one page at a time.",
         "ko": "한 페이지씩, 더 넓은 세상으로.",
-        "ja": "一ページずつ、広い世界へ。",
-        "_source": "A wider world, one page at a time."
+        "ja": "一ページずつ、広い世界へ。"
       },
       "image": "reading.svg",
+      "category": "hobbies",
+      "order": 5,
+      "published": true,
       "blocks": {
         "en": [
           {
@@ -878,8 +836,8 @@
           {
             "type": "image",
             "src": "reading.svg",
-            "caption": "Placeholder illustration: books waiting to be opened.",
             "alt": "Placeholder illustration: books waiting to be opened.",
+            "caption": "Placeholder illustration: books waiting to be opened.",
             "align": "center"
           },
           {
@@ -918,8 +876,8 @@
           {
             "type": "image",
             "src": "reading.svg",
-            "caption": "임시 일러스트: 펼치기를 기다리는 책들.",
             "alt": "임시 일러스트: 펼치기를 기다리는 책들.",
+            "caption": "임시 일러스트: 펼치기를 기다리는 책들.",
             "align": "center"
           },
           {
@@ -958,8 +916,8 @@
           {
             "type": "image",
             "src": "reading.svg",
-            "caption": "仮イラスト：開かれるのを待つ本。",
             "alt": "仮イラスト：開かれるのを待つ本。",
+            "caption": "仮イラスト：開かれるのを待つ本。",
             "align": "center"
           },
           {
