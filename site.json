@@ -1047,24 +1047,24 @@
         "en": [
           {
             "type": "richtext",
-            "html": "<p>Rebalancing it until you could handle risk</p>"
+            "html": "<p>Rebalancing it until you could handle risk!</p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>위험을 처리할 수 있을 때까지 균형을 조정합니다</p>"
+            "html": "<p>위험을 처리할 수 있을 때까지 균형을 조정하십시오!</p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p>リスクを処理できるようになるまで、バランスを取り直してください</p>"
+            "html": "<p>リスクを処理できるようになるまで、バランスを取り直してください。</p>"
           }
         ]
       },
       "draftState": "published",
-      "updatedAt": "2026-11-29T14:50:36.054Z",
+      "updatedAt": "2026-11-29T15:16:33.303Z",
       "publishedAt": "2026-11-29T14:48:31.442Z"
     },
     {
@@ -1130,15 +1130,15 @@
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "39eb041e"
+          "hash": "a6cf2cc1"
         },
         "ja": {
           "status": "complete",
-          "hash": "39eb041e"
+          "hash": "a6cf2cc1"
         }
       },
       "locked": {},
-      "hash": "39eb041e"
+      "hash": "a6cf2cc1"
     },
     "pages/investing-coming-soon-1/blocks": {
       "source": "en",
