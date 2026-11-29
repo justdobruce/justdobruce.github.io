@@ -113,9 +113,9 @@
         "ja": "人工知能（AI）"
       },
       "summary": {
-        "en": "Placeholder — notes coming soon.",
-        "ko": "작성 예정 — 내용을 준비 중입니다.",
-        "ja": "仮の内容 — ノートは準備中です。"
+        "en": "Physical AI, Agentic AI, Artificial General Intelligence (AGI)",
+        "ko": "피지컬 AI, 에이전틱 AI, 범용 인공지능",
+        "ja": "フィジカルAI, エージェンティックAI, 汎用人工知能（AGI)"
       },
       "image": "technology.svg",
       "category": "explorations",
@@ -125,7 +125,7 @@
         "en": [
           {
             "type": "intro",
-            "text": "Placeholder — notes coming soon."
+            "text": "Physical AI, Agentic AI, Artificial General Intelligence (AGI)"
           },
           {
             "type": "image",
@@ -165,7 +165,7 @@
         "ko": [
           {
             "type": "intro",
-            "text": "작성 예정 — 내용을 준비 중입니다."
+            "text": "피지컬 AI, 에이전틱 AI, 범용 인공지능"
           },
           {
             "type": "image",
@@ -205,7 +205,7 @@
         "ja": [
           {
             "type": "intro",
-            "text": "仮の内容 — ノートは準備中です。"
+            "text": "フィジカルAI, エージェンティックAI, 汎用人工知能（AGI)"
           },
           {
             "type": "image",
@@ -386,9 +386,9 @@
     {
       "id": "quantum-computing",
       "title": {
-        "en": "Quantum Computing",
-        "ko": "양자 컴퓨팅",
-        "ja": "量子コンピューティング"
+        "en": "Quantum Hardware, Quantum Algorithms, Quantum Simulation",
+        "ko": "양자 하드웨어, 양자 알고리즘, 양자 시뮬레이션",
+        "ja": "量子ハードウェア, 量子アルゴリズム, 量子シミュレーション"
       },
       "summary": {
         "en": "Placeholder — notes coming soon.",
@@ -403,7 +403,7 @@
         "en": [
           {
             "type": "intro",
-            "text": "Placeholder — notes coming soon."
+            "text": "Quantum Hardware, Quantum Algorithms, Quantum Simulation"
           },
           {
             "type": "image",
@@ -443,7 +443,7 @@
         "ko": [
           {
             "type": "intro",
-            "text": "작성 예정 — 내용을 준비 중입니다."
+            "text": "양자 하드웨어, 양자 알고리즘, 양자 시뮬레이션"
           },
           {
             "type": "image",
@@ -483,7 +483,7 @@
         "ja": [
           {
             "type": "intro",
-            "text": "仮の内容 — ノートは準備中です。"
+            "text": "量子ハードウェア, 量子アルゴリズム, 量子シミュレーション"
           },
           {
             "type": "image",
