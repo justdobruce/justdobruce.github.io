@@ -1070,9 +1070,9 @@
     {
       "id": "post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5",
       "title": {
-        "en": "Test",
-        "ko": "테스트",
-        "ja": "テスト"
+        "en": "Expectations",
+        "ko": "기대",
+        "ja": "期待"
       },
       "summary": {
         "en": "",
@@ -1088,24 +1088,24 @@
         "en": [
           {
             "type": "richtext",
-            "html": "<p>HI</p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"301\" height=\"187\"><p></p><p>Bye</p><p></p>"
+            "html": "<img src=\"uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"image.png\" class=\"photo-align-center\"><p></p><p style=\"text-align: center\">Nvidia might be a pretty interesting stock in December 2026.</p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>하이</p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"이미지.png\" width=\"301\" height=\"187\"><p></p><p>안녕</p><p></p>"
+            "html": "<img src=\"uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"이미지.png\" class=\"photo-align-center\"><p></p><p style=\"text-align: center\">NVIDIA는 2026년 12월에 꽤 흥미로운 주식이 될 것입니다.</p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p>こんにちは</p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"301\" height=\"187\"><p></p><p>バイ</p><p></p>"
+            "html": "<img src=\"uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"image.png\" class=\"photo-align-center\"><p></p><p style=\"text-align: center\">NVIDIA は 2026 年 12 月の非常に興味深い株になるかもしれません。</p>"
           }
         ]
       },
       "draftState": "published",
-      "updatedAt": "2026-11-29T15:08:57.629Z",
+      "updatedAt": "2026-11-29T15:15:59.851Z",
       "publishedAt": "2026-11-29T14:54:01.168Z"
     }
   ],
@@ -1160,30 +1160,30 @@
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "7373b285"
+          "hash": "1210c4c0"
         },
         "ja": {
           "status": "complete",
-          "hash": "7373b285"
+          "hash": "1210c4c0"
         }
       },
       "locked": {},
-      "hash": "7373b285"
+      "hash": "1210c4c0"
     },
     "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/blocks": {
       "source": "en",
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "cbdf15b"
+          "hash": "c535645"
         },
         "ja": {
           "status": "complete",
-          "hash": "cbdf15b"
+          "hash": "c535645"
         }
       },
       "locked": {},
-      "hash": "cbdf15b"
+      "hash": "c535645"
     },
     "pages/post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a/title": {
       "source": "en",
