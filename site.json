@@ -1045,8 +1045,8 @@
       "id": "post-99e815e6-4544-4486-b75c-94caf2c31290",
       "title": {
         "en": "Overlook Portfolio",
-        "ko": "",
-        "ja": ""
+        "ko": "포트폴리오를 간과합니다",
+        "ja": "ポートフォリオを見落とす"
       },
       "summary": {
         "en": "",
@@ -1065,8 +1065,18 @@
             "html": "<p>Rebalancing it until you could handle risk</p>"
           }
         ],
-        "ko": [],
-        "ja": []
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>위험을 처리할 수 있을 때까지 균형을 조정합니다</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>リスクを処理できるようになるまで、バランスを取り直してください</p>"
+          }
+        ]
       },
       "draftState": "published",
       "updatedAt": "2026-11-29T14:48:19.762Z",
@@ -1078,14 +1088,12 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "e022b852",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "e022b852"
         },
         "ja": {
-          "status": "failed",
-          "hash": "e022b852",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "e022b852"
         }
       },
       "locked": {},
@@ -1095,14 +1103,12 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "39eb041e",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "39eb041e"
         },
         "ja": {
-          "status": "failed",
-          "hash": "39eb041e",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "39eb041e"
         }
       },
       "locked": {},
