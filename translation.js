@@ -30,19 +30,27 @@ export class TranslationSync{
  async html(html,source,target,terms){const doc=this.document.implementation.createHTMLDocument('');doc.body.innerHTML=html;const visit=async node=>{if(node.nodeType===3){node.textContent=await this.text(node.textContent,source,target,terms);return;}if(node.nodeType!==1||node.matches('pre,code,[data-latex],[data-type="inline-math"],[data-type="block-math"],[translate="no"]'))return;for(const child of [...node.childNodes])await visit(child);for(const attr of ['alt','title'])if(node.hasAttribute(attr))node.setAttribute(attr,await this.text(node.getAttribute(attr),source,target,terms));};await visit(doc.body);return doc.body.innerHTML;}
  async value(value,source,target,terms){if(typeof value==='string')return this.text(value,source,target,terms);if(!Array.isArray(value))return clone(value);const blocks=clone(value);for(const b of blocks){if(b.type==='richtext')b.html=await this.html(b.html||'',source,target,terms);else if(!['code','math'].includes(b.type))for(const key of ['text','caption','alt'])if(typeof b[key]==='string')b[key]=await this.text(b[key],source,target,terms);}return blocks;}
  audit(site){return fields(site).map(f=>{const state=site.translationState?.[f.path];return {path:f.path,...state,stale:Boolean(state?.hash&&state.hash!==fingerprint(f.object[f.key][state.source||'en'])),missing:LANGS.filter(l=>!f.object[f.key][l]?.length)};});}
- async sync(site,{source='en',force=false,manual=false,terms=[]}={}){
+ async sync(site,{source:requested='en',force=false,manual=false,terms=[],pageId}={}){
   site.translationState??={};let complete=0,failed=0,protectedCount=0;
   for(const f of fields(site)){
-   const values=f.object[f.key],prior=this.snapshot.get(f.path),hash=fingerprint(values[source]);
-   const state=site.translationState[f.path]??={source:'en',targets:{},locked:{}};
-   const changed=prior?fingerprint(prior[source])!==hash:Boolean(values[source]?.length);
+   if(pageId&&!f.path.startsWith('pages/'+pageId+'/'))continue;
+   const values=f.object[f.key],prior=this.snapshot.get(f.path);
+   const state=site.translationState[f.path]||{source:'en',targets:{},locked:{}};
+   const changed=prior?fingerprint(prior[requested])!==fingerprint(values[requested]):Boolean(values[requested]?.length);
+   const retry=Object.values(state.targets).some(target=>target.status==='failed');
+   const source=!changed&&retry?state.source:requested;
+   const hash=fingerprint(values[source]);
+   if(!changed&&!force&&!retry&&!(state.source===source&&state.hash&&state.hash!==hash))continue;
+   if(!changed&&!values[source]?.length)continue;
+   site.translationState[f.path]=state;
    if(manual&&changed){state.locked[source]=true;this.snapshot.set(f.path,clone(values));continue;}
-   if(!changed&&!force&&!(state.source===source&&state.hash&&state.hash!==hash)&&!LANGS.some(l=>state.targets[l]?.status==='failed'))continue;
    state.source=source;state.hash=hash;
    for(const target of LANGS.filter(l=>l!==source)){
     if(state.locked[target]){protectedCount++;continue;}
+    if(!changed&&!force&&state.targets[target]?.status==='complete'&&state.targets[target].hash===hash)continue;
+    const targetHash=fingerprint(values[target]);
     state.targets[target]={status:'translating',hash};this.onStatus(f.path,target,'translating');
-    try{if(!this.translate)throw Error('번역 미활성화 / Translation is not enabled.');const result=await this.value(values[source],source,target,terms);if(fingerprint(values[source])!==hash)throw Error('원문이 변경되었습니다. 재시도하세요 / Source changed; retry.');values[target]=result;state.targets[target]={status:'complete',hash};complete++;}
+    try{if(!this.translate)throw Error('번역 미활성화 / Translation is not enabled.');const result=await this.value(values[source],source,target,terms);if(fingerprint(values[source])!==hash)throw Error('원문이 변경되었습니다. 재시도하세요 / Source changed; retry.');if(fingerprint(values[target])!==targetHash){state.locked[target]=true;throw Error('Manual edit preserved.');}values[target]=result;state.targets[target]={status:'complete',hash};complete++;}
     catch(e){state.targets[target]={status:'failed',hash,error:e.message};failed++;}
     this.onStatus(f.path,target,state.targets[target].status);
    }
