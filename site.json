@@ -300,8 +300,7 @@
         ]
       },
       "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29T14:30:48.235Z",
-      "parent": "",
+      "updatedAt": "2026-11-29",
       "draftState": "published"
     },
     {
@@ -1052,16 +1051,10 @@
         "ko": "할인 판매 시즌",
         "ja": "バーゲンセールシーズン"
       },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
-      },
       "category": "hobbies",
       "parent": "investing-coming-soon-1",
       "order": 1,
       "published": true,
-      "createdAt": "2026-11-29T14:27:56.386Z",
       "blocks": {
         "en": [
           {
@@ -1082,85 +1075,9 @@
           }
         ]
       },
-      "draftState": "published",
-      "updatedAt": "2026-11-29T14:28:33.679Z"
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "draftState": "published"
     }
-  ],
-  "translationState": {
-    "pages/investing/summary": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "3367310b"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "3367310b"
-        }
-      },
-      "locked": {},
-      "hash": "3367310b"
-    },
-    "pages/about/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "b15671"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "b15671"
-        }
-      },
-      "locked": {},
-      "hash": "b15671"
-    },
-    "pages/post-2e83e1a6-fb51-4835-a881-464d1ecd3af6/title": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "4983d11"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "4983d11"
-        }
-      },
-      "locked": {},
-      "hash": "4983d11"
-    },
-    "pages/post-2e83e1a6-fb51-4835-a881-464d1ecd3af6/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "c03ff085"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "c03ff085"
-        }
-      },
-      "locked": {},
-      "hash": "c03ff085"
-    },
-    "pages/investing/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "55629c52"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "55629c52"
-        }
-      },
-      "locked": {},
-      "hash": "55629c52"
-    }
-  }
+  ]
 }
