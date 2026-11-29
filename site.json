@@ -1082,30 +1082,72 @@
       "category": "hobbies",
       "parent": "investing-coming-soon-1",
       "order": 3,
-      "published": false,
+      "published": true,
       "createdAt": "2026-11-29T14:52:17.267Z",
       "blocks": {
         "en": [
           {
             "type": "richtext",
-            "html": "<p>HI</p><p></p><img src=\"uploads/inline-38c146b2-c32d-4e66-afe6-b455d44d29b3.png\" alt=\"image.png\"><p></p><p></p><p>dfsdlfjlsdfj</p><p></p>"
+            "html": "<p>HI</p><p></p><p style=\"text-align: left\"></p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"301\" height=\"187\"><p></p><p>Bye</p><p></p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>하이</p><p></p><img src=\"uploads/inline-38c146b2-c32d-4e66-afe6-b455d44d29b3.png\" alt=\"이미지.png\"><p></p><p></p><p>dfsdlfjlsdfj</p><p></p>"
+            "html": "<p>하이</p><p></p><p style=\"text-align: left\"></p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"이미지.png\" width=\"329\" height=\"203\"><p></p><p>안녕</p><p></p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p>こんにちは</p><p></p><img src=\"uploads/inline-38c146b2-c32d-4e66-afe6-b455d44d29b3.png\" alt=\"image.png\"><p></p><p></p><p>DFSDLFJLSDFJ</p><p></p>"
+            "html": "<p>こんにちは</p><p></p><p style=\"text-align: left\"></p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"329\" height=\"203\"><p></p><p>バイ</p><p></p>"
           }
         ]
       },
       "draftState": "draft",
-      "updatedAt": "2026-11-29T14:53:32.825Z"
+      "updatedAt": "2026-11-29T15:06:18.950Z",
+      "publishedAt": "2026-11-29T14:54:01.168Z"
+    },
+    {
+      "id": "post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a",
+      "title": {
+        "en": "b",
+        "ko": "비자형",
+        "ja": "B"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-1",
+      "order": 4,
+      "published": true,
+      "createdAt": "2026-11-29T14:54:17.167Z",
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>b</p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>비자형</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>B</p>"
+          }
+        ]
+      },
+      "draftState": "published",
+      "updatedAt": "2026-11-29T14:54:18.941Z",
+      "publishedAt": "2026-11-29T14:54:20.045Z"
     }
   ],
   "translationState": {
@@ -1174,17 +1216,47 @@
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "9655d9da"
+          "hash": "f3557bda"
         },
         "ja": {
           "status": "complete",
-          "hash": "9655d9da"
+          "hash": "f3557bda"
         }
       },
       "locked": {},
-      "hash": "9655d9da"
+      "hash": "f3557bda"
+    },
+    "pages/post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a/title": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "d3a93f25"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "d3a93f25"
+        }
+      },
+      "locked": {},
+      "hash": "d3a93f25"
+    },
+    "pages/post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "1a060688"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "1a060688"
+        }
+      },
+      "locked": {},
+      "hash": "1a060688"
     }
   },
-  "_draftBase": "89dac35c5356b5fed6da11849cca9ab1ef162578",
-  "_draftSavedAt": "2026-11-29T14:53:53.990Z"
+  "_draftBase": "b03176e2d4937c2fb09d4799ff2659a463bb2b10",
+  "_draftSavedAt": "2026-11-29T15:06:21.561Z"
 }
