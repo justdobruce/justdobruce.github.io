@@ -391,9 +391,9 @@
         "ja": "量子コンピューティング"
       },
       "summary": {
-        "en": "Quantum Hardware, Quantum Algorithms, Quantum Simulation",
-        "ko": "양자 하드웨어, 양자 알고리즘, 양자 시뮬레이션",
-        "ja": "量子ハードウェア, 量子アルゴリズム, 量子シミュレーション"
+        "en": "Quantum Algorithms, Quantum Hardware, Quantum Simulation",
+        "ko": "양자 알고리즘, 양자 하드웨어, 양자 시뮬레이션",
+        "ja": "量子アルゴリズム, 量子ハードウェア, 量子シミュレーション"
       },
       "image": "technology.svg",
       "category": "explorations",
