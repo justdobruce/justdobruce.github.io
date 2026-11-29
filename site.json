@@ -1070,9 +1070,9 @@
     {
       "id": "post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5",
       "title": {
-        "en": "a",
-        "ko": "가정의 제 일",
-        "ja": "不定冠詞"
+        "en": "Expectations",
+        "ko": "테스트",
+        "ja": "テスト"
       },
       "summary": {
         "en": "",
@@ -1088,7 +1088,7 @@
         "en": [
           {
             "type": "richtext",
-            "html": "<p>HI</p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"301\" height=\"187\"><p></p><p>Bye</p><p></p>"
+            "html": "<img src=\"uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"image.png\" class=\"photo-align-center\"><p></p><p>Nvidia might be pretty interesting stock on December, 2026. </p>"
           }
         ],
         "ko": [
@@ -1105,49 +1105,8 @@
         ]
       },
       "draftState": "draft",
-      "updatedAt": "2026-11-29T15:07:22.524Z",
+      "updatedAt": "2026-11-29T15:14:33.233Z",
       "publishedAt": "2026-11-29T14:54:01.168Z"
-    },
-    {
-      "id": "post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a",
-      "title": {
-        "en": "b",
-        "ko": "비자형",
-        "ja": "B"
-      },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
-      },
-      "category": "hobbies",
-      "parent": "investing-coming-soon-1",
-      "order": 4,
-      "published": true,
-      "createdAt": "2026-11-29T14:54:17.167Z",
-      "blocks": {
-        "en": [
-          {
-            "type": "richtext",
-            "html": "<p>b</p>"
-          }
-        ],
-        "ko": [
-          {
-            "type": "richtext",
-            "html": "<p>비자형</p>"
-          }
-        ],
-        "ja": [
-          {
-            "type": "richtext",
-            "html": "<p>B</p>"
-          }
-        ]
-      },
-      "draftState": "published",
-      "updatedAt": "2026-11-29T14:54:18.941Z",
-      "publishedAt": "2026-11-29T14:54:20.045Z"
     }
   ],
   "translationState": {
@@ -1200,31 +1159,35 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "complete",
-          "hash": "61a1cfea"
+          "status": "failed",
+          "hash": "1210c4c0",
+          "error": "번역 미활성화 / Translation is not enabled."
         },
         "ja": {
-          "status": "complete",
-          "hash": "61a1cfea"
+          "status": "failed",
+          "hash": "1210c4c0",
+          "error": "번역 미활성화 / Translation is not enabled."
         }
       },
       "locked": {},
-      "hash": "61a1cfea"
+      "hash": "1210c4c0"
     },
     "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/blocks": {
       "source": "en",
       "targets": {
         "ko": {
-          "status": "complete",
-          "hash": "cbdf15b"
+          "status": "failed",
+          "hash": "4e544590",
+          "error": "번역 미활성화 / Translation is not enabled."
         },
         "ja": {
-          "status": "complete",
-          "hash": "cbdf15b"
+          "status": "failed",
+          "hash": "4e544590",
+          "error": "번역 미활성화 / Translation is not enabled."
         }
       },
       "locked": {},
-      "hash": "cbdf15b"
+      "hash": "4e544590"
     },
     "pages/post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a/title": {
       "source": "en",
@@ -1257,6 +1220,6 @@
       "hash": "1a060688"
     }
   },
-  "_draftBase": "6d44ca4ffb4672ceb3a9942c58a84607fe934a7d",
-  "_draftSavedAt": "2026-11-29T15:07:56.862Z"
+  "_draftBase": "50ee97c6cd5496376c7d2ff692ce726353b4164f",
+  "_draftSavedAt": "2026-11-29T15:15:09.013Z"
 }
