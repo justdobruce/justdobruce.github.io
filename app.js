@@ -21,7 +21,7 @@
   };
   const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   let lang = 'en';
-  const t = value => typeof value === 'string' ? value : value?.[lang] || value?.en || '';
+  const t = value => window.SITE_I18N.text(value, lang);
   const url = path => `#/${path}?lang=${lang}`;
   const icons = [
     '<rect x="2" y="5" width="20" height="14" rx="4"/><path d="m10 9 5 3-5 3z"/>',
@@ -34,6 +34,7 @@
     return `<a class="${mini ? 'mini-card' : 'card'}" href="${url(`interests/topic/${item.id}`)}">${mini ? image(item) : `<div class="card-image">${image(item)}</div>`}<div><h3>${escape(t(item.title))}</h3><p>${escape(t(mini ? item.tag : item.subtitle))}</p></div></a>`;
   }
   function render() {
+    window.SITE_I18N.reset();
     const [rawPath, query = ''] = location.hash.replace(/^#\/?/, '').split('?');
     const aliases={explorations:'interests/category/explorations',hobbies:'interests/category/hobbies',interests:'interests/category/explorations','interests/category/lifelong':'interests/category/hobbies','interests/topic/robotics':'interests/topic/bio-robotics'};
     const path = aliases[rawPath] || rawPath || 'about';
@@ -81,7 +82,8 @@
       }
     }
     document.title = `${t(p.name)} — ${title} · Bruceniverse`;
-    document.getElementById('main').innerHTML = html;
+    const translationNotice = window.SITE_I18N.pending && lang !== 'en' ? '<p class="body-copy" role="status">'+({ko:'일부 번역을 갱신 중입니다. 해당 내용은 최신 영어 원문으로 표시합니다.',ja:'一部の翻訳は更新待ちのため、最新の英語原文を表示しています。'})[lang]+'</p>' : '';
+    document.getElementById('main').innerHTML = translationNotice + html;
     document.getElementById('footer').innerHTML = `<span>justdobruce</span><span>justdobruce@gmail.com</span>`;
   }
   document.getElementById('language').addEventListener('change', event => {
