@@ -1162,11 +1162,11 @@
       }
     },
     {
-      "id": "quantum-computing-coming-soon-1",
+      "id": "quantum-computing-coming-soon-2",
       "title": {
-        "en": "Quantum Algorithms",
-        "ko": "양자 알고리즘",
-        "ja": "量子アルゴリズム"
+        "en": "Quantum Hardware",
+        "ko": "양자 하드웨어",
+        "ja": "量子ハードウェア"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1175,7 +1175,7 @@
       },
       "category": "explorations",
       "parent": "quantum-computing",
-      "order": 0,
+      "order": 1,
       "published": true,
       "blocks": {
         "en": [
@@ -1199,11 +1199,11 @@
       }
     },
     {
-      "id": "quantum-computing-coming-soon-2",
+      "id": "quantum-computing-coming-soon-1",
       "title": {
-        "en": "Quantum Hardware",
-        "ko": "양자 하드웨어",
-        "ja": "量子ハードウェア"
+        "en": "Quantum Algorithms",
+        "ko": "양자 알고리즘",
+        "ja": "量子アルゴリズム"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1212,7 +1212,7 @@
       },
       "category": "explorations",
       "parent": "quantum-computing",
-      "order": 1,
+      "order": 0,
       "published": true,
       "blocks": {
         "en": [
