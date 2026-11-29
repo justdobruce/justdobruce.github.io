@@ -827,24 +827,9 @@
       "order": 0,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
-          }
-        ],
-        "ko": [
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
-          }
-        ],
-        "ja": [
-          {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
-          }
-        ]
+        "en": [],
+        "ko": [],
+        "ja": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
@@ -1078,9 +1063,49 @@
           }
         ]
       },
-      "draftState": "draft",
+      "draftState": "published",
       "updatedAt": "2026-11-29T14:50:36.054Z",
       "publishedAt": "2026-11-29T14:48:31.442Z"
+    },
+    {
+      "id": "post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5",
+      "title": {
+        "en": "a",
+        "ko": "가정의 제 일",
+        "ja": "不定冠詞"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-1",
+      "order": 3,
+      "published": false,
+      "createdAt": "2026-11-29T14:52:17.267Z",
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>HI</p><p></p><img src=\"uploads/inline-38c146b2-c32d-4e66-afe6-b455d44d29b3.png\" alt=\"image.png\"><p></p><p></p><p>dfsdlfjlsdfj</p><p></p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>하이</p><p></p><img src=\"uploads/inline-38c146b2-c32d-4e66-afe6-b455d44d29b3.png\" alt=\"이미지.png\"><p></p><p></p><p>dfsdlfjlsdfj</p><p></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>こんにちは</p><p></p><img src=\"uploads/inline-38c146b2-c32d-4e66-afe6-b455d44d29b3.png\" alt=\"image.png\"><p></p><p></p><p>DFSDLFJLSDFJ</p><p></p>"
+          }
+        ]
+      },
+      "draftState": "draft",
+      "updatedAt": "2026-11-29T14:53:32.825Z"
     }
   ],
   "translationState": {
@@ -1113,8 +1138,53 @@
       },
       "locked": {},
       "hash": "39eb041e"
+    },
+    "pages/investing-coming-soon-1/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {},
+      "hash": "741638a5"
+    },
+    "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/title": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "61a1cfea"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "61a1cfea"
+        }
+      },
+      "locked": {},
+      "hash": "61a1cfea"
+    },
+    "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "9655d9da"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "9655d9da"
+        }
+      },
+      "locked": {},
+      "hash": "9655d9da"
     }
   },
-  "_draftBase": "9f77437e7a9cc7e6815a6496ef0c0f8f5152a452",
-  "_draftSavedAt": "2026-11-29T14:50:41.308Z"
+  "_draftBase": "89dac35c5356b5fed6da11849cca9ab1ef162578",
+  "_draftSavedAt": "2026-11-29T14:53:53.990Z"
 }
