@@ -542,7 +542,7 @@
         "en": [
           {
             "type": "intro",
-            "text": "Placeholder — notes coming soon."
+            "text": "Football, F1, Golf"
           },
           {
             "type": "image",
@@ -582,7 +582,7 @@
         "ko": [
           {
             "type": "intro",
-            "text": "작성 예정 — 내용을 준비 중입니다."
+            "text": "축구, F1, 골프"
           },
           {
             "type": "image",
@@ -622,7 +622,7 @@
         "ja": [
           {
             "type": "intro",
-            "text": "仮の内容 — ノートは準備中です。"
+            "text": "サッカー、F1、ゴルフ"
           },
           {
             "type": "image",
@@ -671,7 +671,7 @@
       "summary": {
         "en": "Stocks, Crypto",
         "ko": "주식, 가상자산",
-        "ja": "株式、仮想資産"
+        "ja": "株式、暗号資産"
       },
       "image": "investing.svg",
       "category": "hobbies",
@@ -761,7 +761,7 @@
         "ja": [
           {
             "type": "intro",
-            "text": "株式、仮想資産"
+            "text": "株式、暗号資産"
           },
           {
             "type": "image",
@@ -809,7 +809,7 @@
       },
       "summary": {
         "en": "Business & Finance, Humanities & Liberal Arts, Science & Engineering",
-        "ko": "경제·경영, 인문·교양, 과학·기술",
+        "ko": "경영·금융, 인문학·교양, 과학·공학",
         "ja": "ビジネス・金融、人文・教養、科学・工学"
       },
       "image": "reading.svg",
@@ -860,7 +860,7 @@
         "ko": [
           {
             "type": "intro",
-            "text": "경제·경영, 인문·교양, 과학·기술"
+            "text": "경영·금융, 인문학·교양, 과학·공학"
           },
           {
             "type": "image",
@@ -1275,9 +1275,9 @@
     {
       "id": "sports-coming-soon-1",
       "title": {
-        "en": "Strength Training",
-        "ko": "근력 운동",
-        "ja": "筋力トレーニング"
+        "en": "Football",
+        "ko": "축구",
+        "ja": "サッカー"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1312,9 +1312,9 @@
     {
       "id": "sports-coming-soon-2",
       "title": {
-        "en": "Running",
-        "ko": "달리기",
-        "ja": "ランニング"
+        "en": "F1",
+        "ko": "F1",
+        "ja": "F1"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1349,9 +1349,9 @@
     {
       "id": "sports-coming-soon-3",
       "title": {
-        "en": "Swimming",
-        "ko": "수영",
-        "ja": "水泳"
+        "en": "Golf",
+        "ko": "골프",
+        "ja": "ゴルフ"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1386,9 +1386,9 @@
     {
       "id": "investing-coming-soon-1",
       "title": {
-        "en": "Value Investing",
-        "ko": "가치 투자",
-        "ja": "バリュー投資"
+        "en": "Stocks",
+        "ko": "주식",
+        "ja": "株式"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1423,9 +1423,9 @@
     {
       "id": "investing-coming-soon-2",
       "title": {
-        "en": "Asset Allocation",
-        "ko": "자산 배분",
-        "ja": "資産配分"
+        "en": "Crypto",
+        "ko": "가상자산",
+        "ja": "暗号資産"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1472,7 +1472,7 @@
       "category": "hobbies",
       "parent": "investing",
       "order": 2,
-      "published": true,
+      "published": false,
       "blocks": {
         "en": [
           {
@@ -1497,9 +1497,9 @@
     {
       "id": "reading-coming-soon-1",
       "title": {
-        "en": "Science & Technology",
-        "ko": "과학과 기술",
-        "ja": "科学と技術"
+        "en": "Business & Finance",
+        "ko": "경영·금융",
+        "ja": "ビジネス・金融"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1534,9 +1534,9 @@
     {
       "id": "reading-coming-soon-2",
       "title": {
-        "en": "Humanities",
-        "ko": "인문학",
-        "ja": "人文科学"
+        "en": "Humanities & Liberal Arts",
+        "ko": "인문학·교양",
+        "ja": "人文・教養"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1571,9 +1571,9 @@
     {
       "id": "reading-coming-soon-3",
       "title": {
-        "en": "Literature",
-        "ko": "문학",
-        "ja": "文学"
+        "en": "Science & Engineering",
+        "ko": "과학·공학",
+        "ja": "科学・工学"
       },
       "summary": {
         "en": "Content coming soon.",
