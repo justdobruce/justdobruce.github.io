@@ -827,24 +827,9 @@
       "order": 0,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
-          }
-        ],
-        "ko": [
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
-          }
-        ],
-        "ja": [
-          {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
-          }
-        ]
+        "en": [],
+        "ko": [],
+        "ja": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
@@ -1113,6 +1098,21 @@
       },
       "locked": {},
       "hash": "39eb041e"
+    },
+    "pages/investing-coming-soon-1/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {},
+      "hash": "741638a5"
     }
   }
 }
