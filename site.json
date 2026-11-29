@@ -86,11 +86,11 @@
         "ko": [
           {
             "type": "eyebrow",
-            "text": "소개"
+            "text": "나에 대해서"
           },
           {
             "type": "intro",
-            "text": "안녕하세요, 브루스입니다. 제 웹사이트에 오신 것을 환영합니다!\n저는 2024년 성균관대학교(SKKU)에서 기계공학 학사 학위를 취득했습니다.\n졸업 후 KAI에서 엔지니어로 근무하고 있습니다.\n업무 외에도 다양한 주제에 자연스럽게 호기심을 갖고 있습니다.\n저의 관심사를 여러분과 나누고자 이 웹사이트를 만들었습니다.\n자유롭게 둘러보시고 즐거운 시간 보내세요!"
+            "text": "안녕하세요, 저는Bruce. 내 웹사이트에 오신 것을 환영합니다! 나는 졸업했다SKKU2024년 학사와 함께 기계공학에서. 졸업 후 K에서 일하고 있습니다AI엔지니어로서. 업무 외에는 다양한 주제에 대해 자연스럽게 궁금합니다. 나는 당신과 나의 관심사를 공유하기 위해 이 웹사이트를 만들었습니다. 자유롭게 탐색하고 방문을 즐기십시오!"
           }
         ],
         "ja": [
@@ -100,7 +100,7 @@
           },
           {
             "type": "intro",
-            "text": "こんにちは、ブルースです。私のウェブサイトへようこそ！\n2024年に成均館大学校（SKKU）を卒業し、機械工学の学士号を取得しました。\n卒業後はKAIでエンジニアとして働いています。\n仕事以外でも、幅広いテーマに自然と好奇心を抱いています。\n自分の関心を皆さんと共有したいと思い、このウェブサイトを作りました。\nどうぞ自由にご覧いただき、楽しんでいってください！"
+            "text": "こんにちは、私ですBruce。 私のウェブサイトへようこそ！ を卒業しましたSKKU2024 年に理学士号を取得しました。 機械工学で。 卒業以来、私は K で働いていますAIエンジニアとして。 仕事以外では、幅広いトピックに自然に興味があります。 私はあなたと私の興味を共有するためにこのウェブサイトを作成しました。 気軽に探索して、あなたの訪問を楽しんでください!"
           }
         ]
       },
@@ -272,8 +272,8 @@
       },
       "summary": {
         "en": "Stocks, Crypto, Risk Management",
-        "ko": "주식, 가상자산",
-        "ja": "株式、暗号資産"
+        "ko": "주식, 암호화, 위험 관리",
+        "ja": "株式、暗号、リスク管理"
       },
       "image": "investing.svg",
       "category": "hobbies",
@@ -282,26 +282,27 @@
       "blocks": {
         "en": [
           {
-            "type": "intro",
-            "text": "Stocks, Crypto"
+            "type": "richtext",
+            "html": "<p>Stocks, Crypto, Risk Management</p>"
           }
         ],
         "ko": [
           {
-            "type": "intro",
-            "text": "주식, 가상자산"
+            "type": "richtext",
+            "html": "<p>주식, 암호화, 위험 관리</p>"
           }
         ],
         "ja": [
           {
-            "type": "intro",
-            "text": "株式、暗号資産"
+            "type": "richtext",
+            "html": "<p>株式、暗号、リスク管理</p>"
           }
         ]
       },
       "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29",
-      "parent": ""
+      "updatedAt": "2026-11-29T14:30:48.235Z",
+      "parent": "",
+      "draftState": "draft"
     },
     {
       "id": "reading",
@@ -1048,8 +1049,8 @@
       "id": "post-2e83e1a6-fb51-4835-a881-464d1ecd3af6",
       "title": {
         "en": "Bargain Sale Season",
-        "ko": "",
-        "ja": ""
+        "ko": "할인 판매 시즌",
+        "ja": "バーゲンセールシーズン"
       },
       "summary": {
         "en": "",
@@ -1059,7 +1060,7 @@
       "category": "hobbies",
       "parent": "investing-coming-soon-1",
       "order": 1,
-      "published": false,
+      "published": true,
       "createdAt": "2026-11-29T14:27:56.386Z",
       "blocks": {
         "en": [
@@ -1068,10 +1069,20 @@
             "html": "<p>I think it's time to buy stocks.</p>"
           }
         ],
-        "ko": [],
-        "ja": []
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>주식을 살 때가 된 것 같아요.</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>株を買う時が来たと思います。</p>"
+          }
+        ]
       },
-      "draftState": "draft",
+      "draftState": "published",
       "updatedAt": "2026-11-29T14:28:33.679Z"
     }
   ],
@@ -1080,14 +1091,12 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "3367310b",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "3367310b"
         },
         "ja": {
-          "status": "failed",
-          "hash": "3367310b",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "3367310b"
         }
       },
       "locked": {},
@@ -1097,14 +1106,12 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "b15671",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "b15671"
         },
         "ja": {
-          "status": "failed",
-          "hash": "b15671",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "b15671"
         }
       },
       "locked": {},
@@ -1114,14 +1121,12 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "4983d11",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "4983d11"
         },
         "ja": {
-          "status": "failed",
-          "hash": "4983d11",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "4983d11"
         }
       },
       "locked": {},
@@ -1131,20 +1136,33 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "c03ff085",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "c03ff085"
         },
         "ja": {
-          "status": "failed",
-          "hash": "c03ff085",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "c03ff085"
         }
       },
       "locked": {},
       "hash": "c03ff085"
+    },
+    "pages/investing/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "55629c52"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "55629c52"
+        }
+      },
+      "locked": {},
+      "hash": "55629c52"
     }
   },
-  "_draftBase": "44815856a313c0d88d2aed68951455f7417a596f",
-  "_draftSavedAt": "2026-11-29T14:29:07.206Z"
+  "_draftBase": "3e5d2509725ff05a44cc6adf54fca7b0c291c9cb",
+  "_draftSavedAt": "2026-11-29T14:30:56.643Z"
 }
