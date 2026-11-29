@@ -992,6 +992,104 @@
           }
         ]
       }
+    },
+    {
+      "id": "post-fe42bf35-b1f8-4bd1-aa6a-9c00ee285dfa",
+      "title": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "hobbies",
+      "parent": "sports-coming-soon-1",
+      "order": 1,
+      "published": false,
+      "createdAt": "2026-11-29T14:11:25.480Z",
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": []
+      },
+      "draftState": "draft",
+      "updatedAt": "2026-11-29T14:11:25.510Z"
+    },
+    {
+      "id": "post-0c46e2c6-e467-4333-9ab3-e1460adf1948",
+      "title": {
+        "en": "Sedol Lee, reading the number of life",
+        "ko": "이세돌, 인생 수읽기",
+        "ja": "Sedol Lee、The Number of Life を読んでいます"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": ""
+      },
+      "category": "hobbies",
+      "parent": "reading-coming-soon-2",
+      "order": 1,
+      "published": true,
+      "createdAt": "2026-11-29T14:12:27.353Z",
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>기존에 OpenAI Codex를 활용하여 개발하던 개인 홈페이지 프로젝트를 이어서 개발하고자 한다.</p><p>다음 사항을 준수하라.</p><ol><li><p>GitHub 저장소의 최신 소스코드, 변경 이력 및 프로젝트 구조를 먼저 분석할 것.</p></li><li><p>기존 홈페이지의 디자인, 콘텐츠, CMS, 관리자 로그인, 인라인 편집, 다국어 지원 및 배포 시스템을 유지할 것.</p></li><li><p>기존 기능을 중복 구현하거나 임의로 삭제하지 말 것.</p></li><li><p>이전 개발 과정에서 완료된 기능, 미완료 기능 및 오류를 구분하여 파악할 것.</p></li><li><p>코드 수정 전 복구 가능한 Git 체크포인트를 생성할 것.</p></li><li><p>Codex와 Claude Code를 번갈아 사용하더라도 개발이 원활하게 이어지도록 AGENTS.md에 프로젝트 구조, 개발 지침 및 주요 기능을 기록하고, 별도의 DEVELOPMENT_LOG.md에 작업 이력과 미완료 사항을 지속적으로 업데이트할 것.</p></li><li><p>기존 무료 운영 방식을 유지하고, 별도의 유료 서비스 도입은 사전 승인을 받을 것.</p></li><li><p>코드 변경 후 기존 기능과 신규 기능의 정상 작동 여부를 검증할 것.</p></li><li><p>최초에는 코드 수정 없이 프로젝트 현황을 분석하고 보고할 것.</p></li></ol><p></p>"
+          }
+        ],
+        "ko": [],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>기존에 オープンAICodex 를 활용하여 개발하던 개인 홈페이지 프로젝트를 . 이어서 개발하고자한다</p><p>次へ。</p><ol><li><p>GitHub저장소의 최 시신 소스코드, 변경 이력 및 프로 젝트 . 구조를 먼저 분석할 것.</p></li><li><p>기존홈홈홈홈홈홈홈홈홈홈홈홈홈홈홈홈홈홈이이의읔자인, 콘텐츠, 관리자 로그인, 인라인 편집, 다국어 지원 및 배포 시스템 유지할 . 것</p></li><li><p>기존 기능을 중복 구현하거나 임 의로 삭제하지 말 . 것</p></li><li><p>이전 개 발 과정에서 완료된 기능, 미완료 기능 및 . 오류를 구분하여 파악할 것。</p></li><li><p>코드 수정 전 복구 가능한 git 체크포인트를 생성할</p></li><li><p>コーデックス クロード コード를 이어지도록 エージェント.md에 프로 젝트 구조, 개발 지침 및 주요 . 기능을 기록하고、별도의 development_log.md 에 작업 이력과 미완료 . 사항을 지속적으로 업데이트할 것</p></li><li><p>기존 무료 운영 방식을 유지하고, 별도의 유료 . 서비스 도입은 사전 승인을 받을 것</p></li><li><p>코드 변경후 기존 기능과 신규 기능의 정상 작동 . 여부를 검증할 것.</p></li><li><p>최초에는 코드 수정 없이 프로젝트 현황을 분석하고 . 보고할 것.</p></li></ol><p></p>"
+          }
+        ]
+      },
+      "draftState": "published",
+      "updatedAt": "2026-11-29T14:13:28.648Z"
     }
-  ]
+  ],
+  "translationState": {
+    "pages/post-0c46e2c6-e467-4333-9ab3-e1460adf1948/title": {
+      "source": "ko",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "841e8701",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "841e8701"
+        },
+        "en": {
+          "status": "complete",
+          "hash": "841e8701"
+        }
+      },
+      "locked": {},
+      "hash": "841e8701"
+    },
+    "pages/post-0c46e2c6-e467-4333-9ab3-e1460adf1948/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "10663a76",
+          "error": "Other generic failures occurred."
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "10663a76"
+        }
+      },
+      "locked": {},
+      "hash": "10663a76"
+    }
+  }
 }
