@@ -8,7 +8,15 @@ import Mathematics from '@tiptap/extension-mathematics';
 import Highlight from '@tiptap/extension-highlight';
 export {Editor};
 // Node view resolves local previews without writing blob URLs into the document.
+const photoAlignments=['left','center','right'];
 const PreviewImage=Image.extend({
+ addAttributes(){
+  return {...this.parent(),photoAlign:{
+   default:null,
+   parseHTML:img=>photoAlignments.find(value=>img.classList.contains('photo-align-'+value))||null,
+   renderHTML:attrs=>photoAlignments.includes(attrs.photoAlign)?{class:'photo-align-'+attrs.photoAlign}:{}
+  }};
+ },
  addNodeView(){
   const create=this.parent();
   if(!create)return null;
@@ -16,6 +24,7 @@ const PreviewImage=Image.extend({
    const view=create(props);
    const img=view.dom.querySelector('img');
    function sync(node){
+    view.dom.style.justifyContent=({left:'flex-start',center:'center',right:'flex-end'})[node.attrs.photoAlign]||'';
     const preview=globalThis.BruceEditorMedia?.get(node.attrs.src);
     if(preview&&img.src!==preview)img.src=preview;
     img.style.width=node.attrs.width?Number(node.attrs.width)+'px':'';

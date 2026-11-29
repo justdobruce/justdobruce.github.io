@@ -7,3 +7,10 @@
 .rich-canvas [data-resize-container]:hover [data-resize-handle],.rich-canvas .ProseMirror-selectednode [data-resize-handle]{opacity:1}
 .rich-canvas [data-resize-handle="top-left"],.rich-canvas [data-resize-handle="bottom-right"]{cursor:nwse-resize}
 .rich-canvas [data-resize-handle="top-right"],.rich-canvas [data-resize-handle="bottom-left"]{cursor:nesw-resize}
+
+.photo-alignment{display:inline-flex;gap:3px}
+.photo-alignment button[aria-pressed="true"]{font-weight:650;box-shadow:inset 0 0 0 2px currentColor}
+.rich-content img.photo-align-left,.rich-content img.photo-align-center,.rich-content img.photo-align-right{display:block}
+.rich-content img.photo-align-left{margin-left:0;margin-right:auto}
+.rich-content img.photo-align-center{margin-left:auto;margin-right:auto}
+.rich-content img.photo-align-right{margin-left:auto;margin-right:0}

@@ -23,7 +23,7 @@ export function createStudio(bridge){
  const list=document.createElement('div');list.className='translation-list';d.append(list);function draw(){list.replaceChildren();for(const item of sync.audit(getSite())){const row=document.createElement('p');row.textContent=item.path+(item.stale?' ⚠ stale source':'')+' · '+LANGS.map(l=>l+': '+(item.locked?.[l]?'🔒':item.targets?.[l]?.status|| (item.missing.includes(l)?'missing':'not checked'))).join(' / ');if(item.targets)for(const [l,state] of Object.entries(item.targets))if(state.error)row.append(document.createTextNode(' · '+l+': '+state.error));for(const l of LANGS){row.append(btn((item.locked?.[l]?'Unlock ':'Lock ')+l,()=>{const st=getSite().translationState??={};st[item.path]??={source:'en',targets:{},locked:{}};st[item.path].locked??={};st[item.path].locked[l]=!st[item.path].locked[l];bridge.markDirty();draw();}));}list.append(row);}}draw();d.append(btn(W().close,()=>d.close()));d.addEventListener('close',()=>d.remove());}
  function blocksHTML(page,l){return (page.blocks?.[l]?.length?page.blocks[l]:page.blocks?.en||[]).map(b=>{switch(b.type){case'richtext':return window.BruceRich.cleanHTML(b.html);case'heading':return `<${['h2','h3','h4'].includes(b.level)?b.level:'h2'}>${esc(b.text)}</${['h2','h3','h4'].includes(b.level)?b.level:'h2'}>`;case'paragraph':case'intro':case'eyebrow':return '<p>'+esc(b.text).replace(/\n/g,'<br>')+'</p>';case'image':return `<img src="${esc(b.src)}" alt="${esc(b.alt||'')}"/><p>${esc(b.caption||'')}</p>`;case'video':return `<div data-video="${esc(b.file||b.url)}"></div>`;case'button':return `<p><a href="${esc(b.page?'#/page/'+b.page:b.url)}">${esc(b.text)}</a></p>`;case'divider':return '<hr>';default:return '';}}).join('');}
  async function compose(page,context=current()){
-  if(!active())return;const {createEditor,insertPhoto}=await import('./vendor/richtext.js?v=photo-2');if(composeDialog)composeDialog.close();
+  if(!active())return;const {createEditor,insertPhoto}=await import('./vendor/richtext.js?v=photo-align-1');if(composeDialog)composeDialog.close();
   writeLang=language();source=writeLang;protect=false;let isNew=!page;const site=getSite();
   if(!page){const parent=context.page?.id==='about'?'':context.page?.id||'';model={id:'post-'+crypto.randomUUID(),title:{en:'',ko:'',ja:''},summary:{en:'',ko:'',ja:''},category:context.page?.category||context.category?.id||site.categories[0]?.id||'',parent,order:Math.max(0,...site.pages.filter(p=>p.parent===parent).map(p=>p.order||0))+1,published:false,createdAt:new Date().toISOString(),blocks:{en:[],ko:[],ja:[]}};site.pages.push(model);}else model=page;
   const original=isNew?null:clone(model);
@@ -47,7 +47,7 @@ export function createStudio(bridge){
   const size=select(['12','14','16','18','24','32','40'].map(v=>[v+'px',v]),'16px',()=>chain().setFontSize(size.value).run());size.setAttribute('aria-label','Font size / 글자 크기');tools.append(size);
   for(const [name,cmd] of [['B','toggleBold'],['I','toggleItalic'],['U','toggleUnderline'],['S̶','toggleStrike'],['• List','toggleBulletList'],['1. List','toggleOrderedList'],['❝','toggleBlockquote'],['Code','toggleCodeBlock'],['―','setHorizontalRule'],['↶','undo'],['↷','redo']])command(name,()=>chain()[cmd]().run());
   for(const [name,cmd] of [['Text color','setColor'],['Highlight','setHighlight']]){const label=document.createElement('label');label.textContent=name;const color=document.createElement('input');color.type='color';color.value=cmd==='setColor'?'#243c33':'#fff3a3';color.setAttribute('aria-label',name);color.oninput=()=>cmd==='setColor'?chain().setColor(color.value).run():chain().setHighlight({color:color.value}).run();label.append(color);tools.append(label);}
-  for(const align of ['left','center','right','justify'])command({left:'≡ ←',center:'≡ ↔',right:'≡ →',justify:'☰'}[align],()=>chain().setTextAlign(align).run());
+  for(const align of ['left','center','right','justify'])command({left:'≡ ←',center:'≡ ↔',right:'≡ →',justify:'☰'}[align],()=>editor.isActive('image')&&align!=='justify'?chain().updateAttributes('image',{photoAlign:align}).run():chain().setTextAlign(align).run());
   for(const delta of [-1,1])command(delta<0?'← Indent':'Indent →',()=>{if(editor.isActive('listItem'))chain()[delta>0?'sinkListItem':'liftListItem']('listItem').run();else{const type=editor.isActive('heading')?'heading':'paragraph';chain().updateAttributes(type,{indent:Math.min(8,Math.max(0,(editor.getAttributes(type).indent||0)+delta))}).run();}});
   const picker=(accept,insert)=>{const input=document.createElement('input');input.type='file';input.accept=accept;input.onchange=act(async()=>{if(input.files[0]){const path=await uploadFile(input.files[0]);insert(path,input.files[0]);}});input.click();};
   command('Photo / 사진',()=>picker('.jpg,.jpeg,.png,.webp,.gif',(src,file)=>insertPhoto(editor,src,file.name)));
@@ -65,11 +65,32 @@ export function createStudio(bridge){
   };
   widthInput.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();applyWidth();}};
   const hint=document.createElement('span');hint.textContent=labels[2];
-  photoPanel.append(widthLabel,btn(labels[1],applyWidth),hint);
+  const alignmentNames={
+   en:['Image alignment','Left','Center','Right'],
+   ko:['사진 정렬','왼쪽','가운데','오른쪽'],
+   ja:['画像の配置','左揃え','中央揃え','右揃え']
+  }[language()];
+  const alignmentGroup=document.createElement('div');
+  alignmentGroup.className='photo-alignment';
+  alignmentGroup.setAttribute('role','group');
+  alignmentGroup.setAttribute('aria-label',alignmentNames[0]);
+  ['left','center','right'].forEach((value,index)=>{
+   const control=btn(alignmentNames[index+1],()=>{
+    if(editor.isActive('image'))chain().updateAttributes('image',{photoAlign:value}).run();
+   });
+   control.dataset.align=value;
+   control.onmousedown=event=>event.preventDefault();
+   alignmentGroup.append(control);
+  });
+  photoPanel.append(widthLabel,btn(labels[1],applyWidth),alignmentGroup,hint);
   function syncPhotoPanel(){
    const selection=editor.state.selection;
    photoPanel.hidden=selection.node?.type.name!=='image';
-   if(photoPanel.hidden||document.activeElement===widthInput)return;
+   if(photoPanel.hidden)return;
+   for(const control of alignmentGroup.children){
+    control.setAttribute('aria-pressed',String(control.dataset.align===(selection.node.attrs.photoAlign||'left')));
+   }
+   if(document.activeElement===widthInput)return;
    const img=editor.view.nodeDOM(selection.from)?.querySelector('img');
    widthInput.value=selection.node.attrs.width||Math.round(img?.getBoundingClientRect().width||img?.naturalWidth||0)||'';
   }
