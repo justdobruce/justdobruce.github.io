@@ -1056,9 +1056,9 @@
     {
       "id": "bio-engineering-coming-soon-1",
       "title": {
-        "en": "Coming soon 1",
-        "ko": "작성 예정 1",
-        "ja": "準備中 1"
+        "en": "Bio-Robotics",
+        "ko": "바이오 로보틱스",
+        "ja": "バイオロボティクス"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1094,9 +1094,9 @@
     {
       "id": "bio-engineering-coming-soon-2",
       "title": {
-        "en": "Coming soon 2",
-        "ko": "작성 예정 2",
-        "ja": "準備中 2"
+        "en": "Neural Engineering",
+        "ko": "신경공학",
+        "ja": "神経工学"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1132,9 +1132,9 @@
     {
       "id": "bio-engineering-coming-soon-3",
       "title": {
-        "en": "Coming soon 3",
-        "ko": "작성 예정 3",
-        "ja": "準備中 3"
+        "en": "Tissue Engineering",
+        "ko": "조직공학",
+        "ja": "組織工学"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1170,9 +1170,9 @@
     {
       "id": "quantum-computing-coming-soon-1",
       "title": {
-        "en": "Coming soon 1",
-        "ko": "작성 예정 1",
-        "ja": "準備中 1"
+        "en": "Quantum Algorithms",
+        "ko": "양자 알고리즘",
+        "ja": "量子アルゴリズム"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1208,9 +1208,9 @@
     {
       "id": "quantum-computing-coming-soon-2",
       "title": {
-        "en": "Coming soon 2",
-        "ko": "작성 예정 2",
-        "ja": "準備中 2"
+        "en": "Quantum Hardware",
+        "ko": "양자 하드웨어",
+        "ja": "量子ハードウェア"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1246,9 +1246,9 @@
     {
       "id": "quantum-computing-coming-soon-3",
       "title": {
-        "en": "Coming soon 3",
-        "ko": "작성 예정 3",
-        "ja": "準備中 3"
+        "en": "Quantum Error Correction",
+        "ko": "양자 오류 정정",
+        "ja": "量子誤り訂正"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1284,9 +1284,9 @@
     {
       "id": "sports-coming-soon-1",
       "title": {
-        "en": "Coming soon 1",
-        "ko": "작성 예정 1",
-        "ja": "準備中 1"
+        "en": "Strength Training",
+        "ko": "근력 운동",
+        "ja": "筋力トレーニング"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1322,9 +1322,9 @@
     {
       "id": "sports-coming-soon-2",
       "title": {
-        "en": "Coming soon 2",
-        "ko": "작성 예정 2",
-        "ja": "準備中 2"
+        "en": "Running",
+        "ko": "달리기",
+        "ja": "ランニング"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1360,9 +1360,9 @@
     {
       "id": "sports-coming-soon-3",
       "title": {
-        "en": "Coming soon 3",
-        "ko": "작성 예정 3",
-        "ja": "準備中 3"
+        "en": "Swimming",
+        "ko": "수영",
+        "ja": "水泳"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1398,9 +1398,9 @@
     {
       "id": "investing-coming-soon-1",
       "title": {
-        "en": "Coming soon 1",
-        "ko": "작성 예정 1",
-        "ja": "準備中 1"
+        "en": "Value Investing",
+        "ko": "가치 투자",
+        "ja": "バリュー投資"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1436,9 +1436,9 @@
     {
       "id": "investing-coming-soon-2",
       "title": {
-        "en": "Coming soon 2",
-        "ko": "작성 예정 2",
-        "ja": "準備中 2"
+        "en": "Asset Allocation",
+        "ko": "자산 배분",
+        "ja": "資産配分"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1474,9 +1474,9 @@
     {
       "id": "investing-coming-soon-3",
       "title": {
-        "en": "Coming soon 3",
-        "ko": "작성 예정 3",
-        "ja": "準備中 3"
+        "en": "Risk Management",
+        "ko": "위험 관리",
+        "ja": "リスク管理"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1512,9 +1512,9 @@
     {
       "id": "reading-coming-soon-1",
       "title": {
-        "en": "Coming soon 1",
-        "ko": "작성 예정 1",
-        "ja": "準備中 1"
+        "en": "Science & Technology",
+        "ko": "과학과 기술",
+        "ja": "科学と技術"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1550,9 +1550,9 @@
     {
       "id": "reading-coming-soon-2",
       "title": {
-        "en": "Coming soon 2",
-        "ko": "작성 예정 2",
-        "ja": "準備中 2"
+        "en": "Humanities",
+        "ko": "인문학",
+        "ja": "人文科学"
       },
       "summary": {
         "en": "Content coming soon.",
@@ -1588,9 +1588,9 @@
     {
       "id": "reading-coming-soon-3",
       "title": {
-        "en": "Coming soon 3",
-        "ko": "작성 예정 3",
-        "ja": "準備中 3"
+        "en": "Literature",
+        "ko": "문학",
+        "ja": "文学"
       },
       "summary": {
         "en": "Content coming soon.",
