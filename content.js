@@ -14,10 +14,10 @@ window.SITE_CONTENT = {
       "_source": "Cool head, Warm Heart"
     },
     "location": {
-      "en": "Republic of Korea",
-      "ko": "대한민국",
-      "ja": "大韓民国",
-      "_source": "Republic of Korea"
+      "en": "Sacheon, Republic of Korea",
+      "ko": "대한민국 사천",
+      "ja": "大韓民国・サチョン",
+      "_source": "Sacheon, Republic of Korea"
     },
     "image": "Photo_Bruce.jpg",
     "imageAlt": {
