@@ -1130,13 +1130,13 @@
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>문어에 대해 생각해보십시오</p>"
+            "html": "<p>문어에 대해 생각해보십시오</p><div data-video=\"https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle\" class=\"rich-video-placeholder\">▶ https://youtu.be/ah8u0-fv6k8?si=iwdf7hw1vbyygale</div><p></p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p>タコについて考えてみてください</p>"
+            "html": "<p>タコについて考えてみてください</p><div data-video=\"https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle\" class=\"rich-video-placeholder\">▶ https://youtu.be/ah8u0-fv6k8?si=iwdf7hw1vbyyygale</div><p></p>"
           }
         ]
       },
@@ -1257,7 +1257,7 @@
         "en": {
           "status": "failed",
           "hash": "49995bce",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "error": "이 원문 언어의 번역을 먼저 활성화하세요 / Enable translation for this source language."
         },
         "ja": {
           "status": "failed",
@@ -1267,7 +1267,7 @@
         "ko": {
           "status": "failed",
           "hash": "49995bce",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "error": "이 원문 언어의 번역을 먼저 활성화하세요 / Enable translation for this source language."
         }
       },
       "locked": {},
@@ -1309,14 +1309,12 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "d227fc64",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "d227fc64"
         },
         "ja": {
-          "status": "failed",
-          "hash": "d227fc64",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "d227fc64"
         }
       },
       "locked": {},
