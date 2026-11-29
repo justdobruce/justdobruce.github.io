@@ -1088,24 +1088,24 @@
         "en": [
           {
             "type": "richtext",
-            "html": "<p>HI</p><p></p><p style=\"text-align: left\"></p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"301\" height=\"187\"><p></p><p>Bye</p><p></p>"
+            "html": "<p>HI</p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"301\" height=\"187\"><p></p><p>Bye</p><p></p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>하이</p><p></p><p style=\"text-align: left\"></p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"이미지.png\" width=\"329\" height=\"203\"><p></p><p>안녕</p><p></p>"
+            "html": "<p>하이</p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"이미지.png\" width=\"301\" height=\"187\"><p></p><p>안녕</p><p></p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p>こんにちは</p><p></p><p style=\"text-align: left\"></p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"329\" height=\"203\"><p></p><p>バイ</p><p></p>"
+            "html": "<p>こんにちは</p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"301\" height=\"187\"><p></p><p>バイ</p><p></p>"
           }
         ]
       },
       "draftState": "draft",
-      "updatedAt": "2026-11-29T15:06:18.950Z",
+      "updatedAt": "2026-11-29T15:07:22.524Z",
       "publishedAt": "2026-11-29T14:54:01.168Z"
     },
     {
@@ -1216,15 +1216,15 @@
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "f3557bda"
+          "hash": "cbdf15b"
         },
         "ja": {
           "status": "complete",
-          "hash": "f3557bda"
+          "hash": "cbdf15b"
         }
       },
       "locked": {},
-      "hash": "f3557bda"
+      "hash": "cbdf15b"
     },
     "pages/post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a/title": {
       "source": "en",
@@ -1257,6 +1257,6 @@
       "hash": "1a060688"
     }
   },
-  "_draftBase": "b03176e2d4937c2fb09d4799ff2659a463bb2b10",
-  "_draftSavedAt": "2026-11-29T15:06:21.561Z"
+  "_draftBase": "6d44ca4ffb4672ceb3a9942c58a84607fe934a7d",
+  "_draftSavedAt": "2026-11-29T15:07:56.862Z"
 }
