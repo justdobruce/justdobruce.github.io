@@ -103,7 +103,9 @@
             "text": "こんにちは、ブルースです。私のウェブサイトへようこそ！\n2024年に成均館大学校（SKKU）を卒業し、機械工学の学士号を取得しました。\n卒業後はKAIでエンジニアとして働いています。\n仕事以外でも、幅広いテーマに自然と好奇心を抱いています。\n自分の関心を皆さんと共有したいと思い、このウェブサイトを作りました。\nどうぞ自由にご覧いただき、楽しんでいってください！"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "artificial-intelligence",
@@ -140,7 +142,9 @@
             "text": "フィジカルAI, エージェンティックAI, 汎用人工知能（AGI)"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "bio-engineering",
@@ -177,7 +181,9 @@
             "text": "ソフトロボティクス, ブレイン・コンピュータ・インタフェース (BCI), オルガノイド・コンピューティング"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "quantum-computing",
@@ -214,7 +220,9 @@
             "text": "量子アルゴリズム, 量子ハードウェア, 量子シミュレーション"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "sports",
@@ -251,7 +259,9 @@
             "text": "サッカー、F1、ゴルフ"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "investing",
@@ -261,7 +271,7 @@
         "ja": "投資"
       },
       "summary": {
-        "en": "Stocks, Crypto",
+        "en": "Stocks, Crypto, Risk Management",
         "ko": "주식, 가상자산",
         "ja": "株式、暗号資産"
       },
@@ -288,7 +298,10 @@
             "text": "株式、暗号資産"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
+      "parent": ""
     },
     {
       "id": "reading",
@@ -325,7 +338,9 @@
             "text": "ビジネス・金融、人文・教養、科学・工学"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "physical-ai",
@@ -362,7 +377,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "agentic-ai",
@@ -399,7 +416,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "artificial-general-intelligence",
@@ -436,7 +455,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "bio-engineering-coming-soon-1",
@@ -473,7 +494,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "bio-engineering-coming-soon-2",
@@ -510,7 +533,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "bio-engineering-coming-soon-3",
@@ -547,7 +572,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "quantum-computing-coming-soon-1",
@@ -584,7 +611,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "quantum-computing-coming-soon-2",
@@ -621,7 +650,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "quantum-computing-coming-soon-3",
@@ -658,7 +689,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "sports-coming-soon-1",
@@ -695,7 +728,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "sports-coming-soon-2",
@@ -732,7 +767,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "sports-coming-soon-3",
@@ -769,7 +806,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "investing-coming-soon-1",
@@ -806,7 +845,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "investing-coming-soon-2",
@@ -843,7 +884,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "investing-coming-soon-3",
@@ -880,7 +923,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "reading-coming-soon-1",
@@ -917,7 +962,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "reading-coming-soon-2",
@@ -954,7 +1001,9 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
+      },
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     },
     {
       "id": "reading-coming-soon-3",
@@ -991,104 +1040,30 @@
             "text": "仮の内容：まだ内容は追加されていません。"
           }
         ]
-      }
-    },
-    {
-      "id": "post-fe42bf35-b1f8-4bd1-aa6a-9c00ee285dfa",
-      "title": {
-        "en": "",
-        "ko": "",
-        "ja": ""
       },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
-      },
-      "category": "hobbies",
-      "parent": "sports-coming-soon-1",
-      "order": 1,
-      "published": false,
-      "createdAt": "2026-11-29T14:11:25.480Z",
-      "blocks": {
-        "en": [],
-        "ko": [],
-        "ja": []
-      },
-      "draftState": "draft",
-      "updatedAt": "2026-11-29T14:11:25.510Z"
-    },
-    {
-      "id": "post-0c46e2c6-e467-4333-9ab3-e1460adf1948",
-      "title": {
-        "en": "",
-        "ko": "이세돌, 인생 수읽기",
-        "ja": "Sedol Lee、The Number of Life を読んでいます"
-      },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
-      },
-      "category": "hobbies",
-      "parent": "reading-coming-soon-2",
-      "order": 1,
-      "published": true,
-      "createdAt": "2026-11-29T14:12:27.353Z",
-      "blocks": {
-        "en": [],
-        "ko": [],
-        "ja": [
-          {
-            "type": "richtext",
-            "html": "<p>기존에 オープンAICodex 를 활용하여 개발하던 개인 홈페이지 프로젝트를 . 이어서 개발하고자한다</p><p>次へ。</p><ol><li><p>GitHub저장소의 최 시신 소스코드, 변경 이력 및 프로 젝트 . 구조를 먼저 분석할 것.</p></li><li><p>기존홈홈홈홈홈홈홈홈홈홈홈홈홈홈홈홈홈홈이이의읔자인, 콘텐츠, 관리자 로그인, 인라인 편집, 다국어 지원 및 배포 시스템 유지할 . 것</p></li><li><p>기존 기능을 중복 구현하거나 임 의로 삭제하지 말 . 것</p></li><li><p>이전 개 발 과정에서 완료된 기능, 미완료 기능 및 . 오류를 구분하여 파악할 것。</p></li><li><p>코드 수정 전 복구 가능한 git 체크포인트를 생성할</p></li><li><p>コーデックス クロード コード를 이어지도록 エージェント.md에 프로 젝트 구조, 개발 지침 및 주요 . 기능을 기록하고、별도의 development_log.md 에 작업 이력과 미완료 . 사항을 지속적으로 업데이트할 것</p></li><li><p>기존 무료 운영 방식을 유지하고, 별도의 유료 . 서비스 도입은 사전 승인을 받을 것</p></li><li><p>코드 변경후 기존 기능과 신규 기능의 정상 작동 . 여부를 검증할 것.</p></li><li><p>최초에는 코드 수정 없이 프로젝트 현황을 분석하고 . 보고할 것.</p></li></ol><p></p>"
-          }
-        ]
-      },
-      "draftState": "published",
-      "updatedAt": "2026-11-29T14:13:28.648Z"
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29"
     }
   ],
   "translationState": {
-    "pages/post-0c46e2c6-e467-4333-9ab3-e1460adf1948/title": {
+    "pages/investing/summary": {
       "source": "en",
       "targets": {
         "ko": {
           "status": "failed",
-          "hash": "ffcaaa85",
+          "hash": "3367310b",
           "error": "번역 미활성화 / Translation is not enabled."
         },
         "ja": {
           "status": "failed",
-          "hash": "ffcaaa85",
-          "error": "번역 미활성화 / Translation is not enabled."
-        },
-        "en": {
-          "status": "complete",
-          "hash": "841e8701"
-        }
-      },
-      "locked": {},
-      "hash": "ffcaaa85"
-    },
-    "pages/post-0c46e2c6-e467-4333-9ab3-e1460adf1948/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "failed",
-          "hash": "741638a5",
-          "error": "번역 미활성화 / Translation is not enabled."
-        },
-        "ja": {
-          "status": "failed",
-          "hash": "741638a5",
+          "hash": "3367310b",
           "error": "번역 미활성화 / Translation is not enabled."
         }
       },
       "locked": {},
-      "hash": "741638a5"
+      "hash": "3367310b"
     }
   },
-  "_draftBase": "dded880a6c79cdf98f387a698daff10108763cb5",
-  "_draftSavedAt": "2026-11-29T14:17:04.080Z"
+  "_draftBase": "3a447026cf5f3632a499400144a4667b8b92578c",
+  "_draftSavedAt": "2026-11-29T14:23:21.050Z"
 }
