@@ -1070,9 +1070,9 @@
     {
       "id": "post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5",
       "title": {
-        "en": "a",
-        "ko": "가정의 제 일",
-        "ja": "不定冠詞"
+        "en": "Test",
+        "ko": "테스트",
+        "ja": "テスト"
       },
       "summary": {
         "en": "",
@@ -1105,7 +1105,7 @@
         ]
       },
       "draftState": "published",
-      "updatedAt": "2026-11-29T15:07:22.524Z",
+      "updatedAt": "2026-11-29T15:08:57.629Z",
       "publishedAt": "2026-11-29T14:54:01.168Z"
     }
   ],
@@ -1160,15 +1160,15 @@
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "61a1cfea"
+          "hash": "7373b285"
         },
         "ja": {
           "status": "complete",
-          "hash": "61a1cfea"
+          "hash": "7373b285"
         }
       },
       "locked": {},
-      "hash": "61a1cfea"
+      "hash": "7373b285"
     },
     "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/blocks": {
       "source": "en",
