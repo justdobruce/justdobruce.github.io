@@ -938,6 +938,690 @@
           }
         ]
       }
+    },
+    {
+      "id": "physical-ai",
+      "title": {
+        "en": "Physical AI",
+        "ko": "피지컬 AI",
+        "ja": "フィジカルAI"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "explorations",
+      "parent": "artificial-intelligence",
+      "order": 0,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "agentic-ai",
+      "title": {
+        "en": "Agentic AI",
+        "ko": "에이전틱 AI",
+        "ja": "エージェンティックAI"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "explorations",
+      "parent": "artificial-intelligence",
+      "order": 1,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "artificial-general-intelligence",
+      "title": {
+        "en": "Artificial General Intelligence (AGI)",
+        "ko": "범용 인공지능 (AGI)",
+        "ja": "汎用人工知能（AGI）"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "explorations",
+      "parent": "artificial-intelligence",
+      "order": 2,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-engineering-coming-soon-1",
+      "title": {
+        "en": "Coming soon 1",
+        "ko": "작성 예정 1",
+        "ja": "準備中 1"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering",
+      "order": 0,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-engineering-coming-soon-2",
+      "title": {
+        "en": "Coming soon 2",
+        "ko": "작성 예정 2",
+        "ja": "準備中 2"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering",
+      "order": 1,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bio-engineering-coming-soon-3",
+      "title": {
+        "en": "Coming soon 3",
+        "ko": "작성 예정 3",
+        "ja": "準備中 3"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering",
+      "order": 2,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quantum-computing-coming-soon-1",
+      "title": {
+        "en": "Coming soon 1",
+        "ko": "작성 예정 1",
+        "ja": "準備中 1"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "explorations",
+      "parent": "quantum-computing",
+      "order": 0,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quantum-computing-coming-soon-2",
+      "title": {
+        "en": "Coming soon 2",
+        "ko": "작성 예정 2",
+        "ja": "準備中 2"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "explorations",
+      "parent": "quantum-computing",
+      "order": 1,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "quantum-computing-coming-soon-3",
+      "title": {
+        "en": "Coming soon 3",
+        "ko": "작성 예정 3",
+        "ja": "準備中 3"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "explorations",
+      "parent": "quantum-computing",
+      "order": 2,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sports-coming-soon-1",
+      "title": {
+        "en": "Coming soon 1",
+        "ko": "작성 예정 1",
+        "ja": "準備中 1"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "hobbies",
+      "parent": "sports",
+      "order": 0,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sports-coming-soon-2",
+      "title": {
+        "en": "Coming soon 2",
+        "ko": "작성 예정 2",
+        "ja": "準備中 2"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "hobbies",
+      "parent": "sports",
+      "order": 1,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sports-coming-soon-3",
+      "title": {
+        "en": "Coming soon 3",
+        "ko": "작성 예정 3",
+        "ja": "準備中 3"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "hobbies",
+      "parent": "sports",
+      "order": 2,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "investing-coming-soon-1",
+      "title": {
+        "en": "Coming soon 1",
+        "ko": "작성 예정 1",
+        "ja": "準備中 1"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "hobbies",
+      "parent": "investing",
+      "order": 0,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "investing-coming-soon-2",
+      "title": {
+        "en": "Coming soon 2",
+        "ko": "작성 예정 2",
+        "ja": "準備中 2"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "hobbies",
+      "parent": "investing",
+      "order": 1,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "investing-coming-soon-3",
+      "title": {
+        "en": "Coming soon 3",
+        "ko": "작성 예정 3",
+        "ja": "準備中 3"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "hobbies",
+      "parent": "investing",
+      "order": 2,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reading-coming-soon-1",
+      "title": {
+        "en": "Coming soon 1",
+        "ko": "작성 예정 1",
+        "ja": "準備中 1"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "hobbies",
+      "parent": "reading",
+      "order": 0,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reading-coming-soon-2",
+      "title": {
+        "en": "Coming soon 2",
+        "ko": "작성 예정 2",
+        "ja": "準備中 2"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "hobbies",
+      "parent": "reading",
+      "order": 1,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reading-coming-soon-3",
+      "title": {
+        "en": "Coming soon 3",
+        "ko": "작성 예정 3",
+        "ja": "準備中 3"
+      },
+      "summary": {
+        "en": "Content coming soon.",
+        "ko": "내용을 준비 중입니다.",
+        "ja": "内容は準備中です。"
+      },
+      "category": "hobbies",
+      "parent": "reading",
+      "order": 2,
+      "published": true,
+      "image": "",
+      "blocks": {
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "ko": [
+          {
+            "type": "paragraph",
+            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+          }
+        ],
+        "ja": [
+          {
+            "type": "paragraph",
+            "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ]
+      }
     }
   ]
 }
