@@ -126,40 +126,6 @@
           {
             "type": "intro",
             "text": "Physical AI, Agentic AI, Artificial General Intelligence (AGI)"
-          },
-          {
-            "type": "image",
-            "src": "technology.svg",
-            "alt": "Placeholder illustration.",
-            "caption": "Placeholder illustration.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "My experience",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: personal experiences and notes have not been added yet."
-          },
-          {
-            "type": "heading",
-            "text": "What draws me in",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: motivations and questions to explore will be added here."
-          },
-          {
-            "type": "heading",
-            "text": "What I’m learning",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: knowledge, resources, and lessons will be added here."
           }
         ],
         "ko": [
@@ -265,40 +231,6 @@
           {
             "type": "intro",
             "text": "Soft Robotics, Brain-Computer Interface (BCI), Organoid Computing"
-          },
-          {
-            "type": "image",
-            "src": "technology.svg",
-            "alt": "Placeholder illustration.",
-            "caption": "Placeholder illustration.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "My experience",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: personal experiences and notes have not been added yet."
-          },
-          {
-            "type": "heading",
-            "text": "What draws me in",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: motivations and questions to explore will be added here."
-          },
-          {
-            "type": "heading",
-            "text": "What I’m learning",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: knowledge, resources, and lessons will be added here."
           }
         ],
         "ko": [
@@ -404,40 +336,6 @@
           {
             "type": "intro",
             "text": "Quantum Algorithms, Quantum Hardware, Quantum Simulation"
-          },
-          {
-            "type": "image",
-            "src": "technology.svg",
-            "alt": "Placeholder illustration.",
-            "caption": "Placeholder illustration.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "My experience",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: personal experiences and notes have not been added yet."
-          },
-          {
-            "type": "heading",
-            "text": "What draws me in",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: motivations and questions to explore will be added here."
-          },
-          {
-            "type": "heading",
-            "text": "What I’m learning",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: knowledge, resources, and lessons will be added here."
           }
         ],
         "ko": [
@@ -543,40 +441,6 @@
           {
             "type": "intro",
             "text": "Football, F1, Golf"
-          },
-          {
-            "type": "image",
-            "src": "hiking.svg",
-            "alt": "Placeholder illustration.",
-            "caption": "Placeholder illustration.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "My experience",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: personal experiences and notes have not been added yet."
-          },
-          {
-            "type": "heading",
-            "text": "What draws me in",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: motivations and questions to explore will be added here."
-          },
-          {
-            "type": "heading",
-            "text": "What I’m learning",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Placeholder: knowledge, resources, and lessons will be added here."
           }
         ],
         "ko": [
@@ -682,40 +546,6 @@
           {
             "type": "intro",
             "text": "Stocks, Crypto"
-          },
-          {
-            "type": "image",
-            "src": "investing.svg",
-            "alt": "Placeholder illustration: a growing collection of ideas.",
-            "caption": "Placeholder illustration: a growing collection of ideas.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "My experience",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "This story is still taking shape. I’ll add my experiences and discoveries here."
-          },
-          {
-            "type": "heading",
-            "text": "What draws me in",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "A space for the questions and motivations behind this interest."
-          },
-          {
-            "type": "heading",
-            "text": "What I’m learning",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Notes, useful resources, and lessons learned will live here."
           }
         ],
         "ko": [
@@ -819,42 +649,8 @@
       "blocks": {
         "en": [
           {
-            "type": "intro",
+            "type": "paragraph",
             "text": "Business & Finance, Humanities & Liberal Arts, Science & Engineering"
-          },
-          {
-            "type": "image",
-            "src": "reading.svg",
-            "alt": "Placeholder illustration: books waiting to be opened.",
-            "caption": "Placeholder illustration: books waiting to be opened.",
-            "align": "center"
-          },
-          {
-            "type": "heading",
-            "text": "My experience",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "This story is still taking shape. I’ll add my experiences and discoveries here."
-          },
-          {
-            "type": "heading",
-            "text": "What draws me in",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "A space for the questions and motivations behind this interest."
-          },
-          {
-            "type": "heading",
-            "text": "What I’m learning",
-            "level": "h2"
-          },
-          {
-            "type": "paragraph",
-            "text": "Notes, useful resources, and lessons learned will live here."
           }
         ],
         "ko": [
