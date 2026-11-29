@@ -955,7 +955,6 @@
       "parent": "artificial-intelligence",
       "order": 0,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -993,7 +992,6 @@
       "parent": "artificial-intelligence",
       "order": 1,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1031,7 +1029,6 @@
       "parent": "artificial-intelligence",
       "order": 2,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1056,20 +1053,19 @@
     {
       "id": "bio-engineering-coming-soon-1",
       "title": {
-        "en": "Bio-Robotics",
-        "ko": "바이오 로보틱스",
-        "ja": "バイオロボティクス"
+        "en": "Soft Robotics",
+        "ko": "소프트 로보틱스",
+        "ja": "ソフトロボティクス"
       },
       "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "en": "Soft Robotics",
+        "ko": "소프트 로보틱스",
+        "ja": "ソフトロボティクス"
       },
       "category": "explorations",
       "parent": "bio-engineering",
       "order": 0,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1107,7 +1103,6 @@
       "parent": "bio-engineering",
       "order": 1,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1145,7 +1140,6 @@
       "parent": "bio-engineering",
       "order": 2,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1183,7 +1177,6 @@
       "parent": "quantum-computing",
       "order": 0,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1221,7 +1214,6 @@
       "parent": "quantum-computing",
       "order": 1,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1259,7 +1251,6 @@
       "parent": "quantum-computing",
       "order": 2,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1297,7 +1288,6 @@
       "parent": "sports",
       "order": 0,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1335,7 +1325,6 @@
       "parent": "sports",
       "order": 1,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1373,7 +1362,6 @@
       "parent": "sports",
       "order": 2,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1411,7 +1399,6 @@
       "parent": "investing",
       "order": 0,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1449,7 +1436,6 @@
       "parent": "investing",
       "order": 1,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1487,7 +1473,6 @@
       "parent": "investing",
       "order": 2,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1525,7 +1510,6 @@
       "parent": "reading",
       "order": 0,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1563,7 +1547,6 @@
       "parent": "reading",
       "order": 1,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
@@ -1601,7 +1584,6 @@
       "parent": "reading",
       "order": 2,
       "published": true,
-      "image": "",
       "blocks": {
         "en": [
           {
