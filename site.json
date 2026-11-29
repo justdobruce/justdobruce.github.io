@@ -1124,7 +1124,7 @@
         "en": [
           {
             "type": "richtext",
-            "html": "<p>Think about Octopus</p>"
+            "html": "<p>Think about Octopus</p><div data-video=\"https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle\" class=\"rich-video-placeholder\">▶ https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle</div><p></p>"
           }
         ],
         "ko": [
@@ -1141,7 +1141,7 @@
         ]
       },
       "draftState": "published",
-      "updatedAt": "2026-11-29T15:27:42.097Z",
+      "updatedAt": "2026-11-29T15:32:12.498Z",
       "publishedAt": "2026-11-29T15:27:44.993Z"
     }
   ],
@@ -1257,7 +1257,7 @@
         "en": {
           "status": "failed",
           "hash": "49995bce",
-          "error": "이 원문 언어의 번역을 먼저 활성화하세요 / Enable translation for this source language."
+          "error": "번역 미활성화 / Translation is not enabled."
         },
         "ja": {
           "status": "failed",
@@ -1267,7 +1267,7 @@
         "ko": {
           "status": "failed",
           "hash": "49995bce",
-          "error": "이 원문 언어의 번역을 먼저 활성화하세요 / Enable translation for this source language."
+          "error": "번역 미활성화 / Translation is not enabled."
         }
       },
       "locked": {},
@@ -1309,16 +1309,18 @@
       "source": "en",
       "targets": {
         "ko": {
-          "status": "complete",
-          "hash": "797c24a2"
+          "status": "failed",
+          "hash": "d227fc64",
+          "error": "번역 미활성화 / Translation is not enabled."
         },
         "ja": {
-          "status": "complete",
-          "hash": "797c24a2"
+          "status": "failed",
+          "hash": "d227fc64",
+          "error": "번역 미활성화 / Translation is not enabled."
         }
       },
       "locked": {},
-      "hash": "797c24a2"
+      "hash": "d227fc64"
     }
   }
 }
