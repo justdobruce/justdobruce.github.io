@@ -23,7 +23,7 @@ export function createStudio(bridge){
  const list=document.createElement('div');list.className='translation-list';d.append(list);function draw(){list.replaceChildren();for(const item of sync.audit(getSite())){const row=document.createElement('p');row.textContent=item.path+(item.stale?' ⚠ stale source':'')+' · '+LANGS.map(l=>l+': '+(item.locked?.[l]?'🔒':item.targets?.[l]?.status|| (item.missing.includes(l)?'missing':'not checked'))).join(' / ');if(item.targets)for(const [l,state] of Object.entries(item.targets))if(state.error)row.append(document.createTextNode(' · '+l+': '+state.error));for(const l of LANGS){row.append(btn((item.locked?.[l]?'Unlock ':'Lock ')+l,()=>{const st=getSite().translationState??={};st[item.path]??={source:'en',targets:{},locked:{}};st[item.path].locked??={};st[item.path].locked[l]=!st[item.path].locked[l];bridge.markDirty();draw();}));}list.append(row);}}draw();d.append(btn(W().close,()=>d.close()));d.addEventListener('close',()=>d.remove());}
  function blocksHTML(page,l){return (page.blocks?.[l]?.length?page.blocks[l]:page.blocks?.en||[]).map(b=>{switch(b.type){case'richtext':return window.BruceRich.cleanHTML(b.html);case'heading':return `<${['h2','h3','h4'].includes(b.level)?b.level:'h2'}>${esc(b.text)}</${['h2','h3','h4'].includes(b.level)?b.level:'h2'}>`;case'paragraph':case'intro':case'eyebrow':return '<p>'+esc(b.text).replace(/\n/g,'<br>')+'</p>';case'image':return `<img src="${esc(b.src)}" alt="${esc(b.alt||'')}"/><p>${esc(b.caption||'')}</p>`;case'video':return `<div data-video="${esc(b.file||b.url)}"></div>`;case'button':return `<p><a href="${esc(b.page?'#/page/'+b.page:b.url)}">${esc(b.text)}</a></p>`;case'divider':return '<hr>';default:return '';}}).join('');}
  async function compose(page,context=current()){
-  if(!active())return;const {createEditor}=await import('./vendor/richtext.js');if(composeDialog)composeDialog.close();
+  if(!active())return;const {createEditor,insertPhoto}=await import('./vendor/richtext.js?v=photo-2');if(composeDialog)composeDialog.close();
   writeLang=language();source=writeLang;protect=false;let isNew=!page;const site=getSite();
   if(!page){const parent=context.page?.id==='about'?'':context.page?.id||'';model={id:'post-'+crypto.randomUUID(),title:{en:'',ko:'',ja:''},summary:{en:'',ko:'',ja:''},category:context.page?.category||context.category?.id||site.categories[0]?.id||'',parent,order:Math.max(0,...site.pages.filter(p=>p.parent===parent).map(p=>p.order||0))+1,published:false,createdAt:new Date().toISOString(),blocks:{en:[],ko:[],ja:[]}};site.pages.push(model);}else model=page;
   const original=isNew?null:clone(model);
@@ -36,7 +36,7 @@ export function createStudio(bridge){
   const parent=select([['','—'],...site.pages.filter(p=>p.id!==model.id&&p.id!=='about').map(p=>[p.id,text(p.title)||p.id])],model.parent||'',()=>{let p=site.pages.find(p=>p.id===parent.value),seen=new Set([model.id]);while(p){if(seen.has(p.id)){parent.value=model.parent||'';throw Error('Circular parent');}seen.add(p.id);p=site.pages.find(x=>x.id===p.parent);}model.parent=parent.value;if(model.parent){model.category=site.pages.find(p=>p.id===model.parent).category;cats.value=model.category;}changed();});parent.setAttribute('aria-label',W().parent);
   const lock=document.createElement('label'),check=document.createElement('input');check.type='checkbox';check.onchange=()=>{protect=check.checked;};lock.append(check,document.createTextNode(W().manual));settings.append(langs,cats,parent,lock,...LANGS.map(l=>btn(W().enable+' → '+l,()=>enable(writeLang,l))),btn(W().retry,async()=>{flush();await translate({source:writeLang,manual:protect,force:true,pageId:model.id});}));d.append(settings);
   const title=document.createElement('input');title.className='studio-title';title.placeholder=W().title;title.setAttribute('aria-label',W().title);title.value=model.title[writeLang]||'';title.oninput=()=>{model.title[writeLang]=title.value;touch();};d.append(title);
-  const tools=document.createElement('div');tools.className='rich-toolbar';tools.setAttribute('aria-label','Formatting / 서식 / 書式');d.append(tools);const canvas=document.createElement('div');canvas.className='rich-canvas';d.append(canvas);
+  const tools=document.createElement('div');tools.className='rich-toolbar';tools.setAttribute('aria-label','Formatting / 서식 / 書式');d.append(tools);const photoPanel=document.createElement('div');photoPanel.className='photo-size-panel';photoPanel.hidden=true;const canvas=document.createElement('div');canvas.className='rich-canvas';d.append(photoPanel,canvas);
   let bodyTouched=false;editor=createEditor(canvas,blocksHTML(model,writeLang),html=>{bodyTouched=true;model.blocks[writeLang]=[{type:'richtext',html:window.BruceRich.cleanHTML(html)}];touch();},uploadFile,setStatus);
   function touch(){model.draftState='draft';model.updatedAt=new Date().toISOString();changed({sourceLanguage:writeLang,manual:protect});status.textContent=W().pending+' · '+W().autosave;}
   function flush(){model.title[writeLang]=title.value;if(bodyTouched)model.blocks[writeLang]=[{type:'richtext',html:window.BruceRich.cleanHTML(editor.getHTML())}];}
@@ -50,8 +50,32 @@ export function createStudio(bridge){
   for(const align of ['left','center','right','justify'])command({left:'≡ ←',center:'≡ ↔',right:'≡ →',justify:'☰'}[align],()=>chain().setTextAlign(align).run());
   for(const delta of [-1,1])command(delta<0?'← Indent':'Indent →',()=>{if(editor.isActive('listItem'))chain()[delta>0?'sinkListItem':'liftListItem']('listItem').run();else{const type=editor.isActive('heading')?'heading':'paragraph';chain().updateAttributes(type,{indent:Math.min(8,Math.max(0,(editor.getAttributes(type).indent||0)+delta))}).run();}});
   const picker=(accept,insert)=>{const input=document.createElement('input');input.type='file';input.accept=accept;input.onchange=act(async()=>{if(input.files[0]){const path=await uploadFile(input.files[0]);insert(path,input.files[0]);}});input.click();};
-  command('Photo / 사진',()=>picker('.jpg,.jpeg,.png,.webp,.gif',(src,file)=>chain().setImage({src,alt:file.name}).run()));
-  command('Image size',()=>{if(!editor.isActive('image'))throw Error('Select an image / 사진을 먼저 선택하세요');const width=prompt('Width in px / 너비(px)','400');if(width&&Number(width)>0)chain().updateAttributes('image',{width:Math.min(2000,Number(width))}).run();});
+  command('Photo / 사진',()=>picker('.jpg,.jpeg,.png,.webp,.gif',(src,file)=>insertPhoto(editor,src,file.name)));
+  const labels={
+   en:['Image width (px)','Apply width','Drag a corner to resize'],
+   ko:['사진 너비 (px)','너비 적용','모서리를 드래그해 크기 조절'],
+   ja:['画像の幅 (px)','幅を適用','角をドラッグしてサイズを変更']
+  }[language()];
+  const widthLabel=document.createElement('label'),widthInput=document.createElement('input');
+  widthInput.type='number';widthInput.min='1';widthInput.max='4000';widthInput.step='1';
+  widthLabel.append(labels[0]+' ',widthInput);
+  const applyWidth=()=>{
+   if(!widthInput.value||!widthInput.reportValidity()||!editor.isActive('image'))return;
+   editor.chain().focus().updateAttributes('image',{width:widthInput.valueAsNumber,height:null}).run();
+  };
+  widthInput.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();applyWidth();}};
+  const hint=document.createElement('span');hint.textContent=labels[2];
+  photoPanel.append(widthLabel,btn(labels[1],applyWidth),hint);
+  function syncPhotoPanel(){
+   const selection=editor.state.selection;
+   photoPanel.hidden=selection.node?.type.name!=='image';
+   if(photoPanel.hidden||document.activeElement===widthInput)return;
+   const img=editor.view.nodeDOM(selection.from)?.querySelector('img');
+   widthInput.value=selection.node.attrs.width||Math.round(img?.getBoundingClientRect().width||img?.naturalWidth||0)||'';
+  }
+  editor.on('transaction',syncPhotoPanel);
+  canvas.addEventListener('load',event=>{if(event.target.tagName==='IMG')syncPhotoPanel();},true);
+  syncPhotoPanel();
   command('Video / YouTube',()=>{const url=prompt('YouTube, Vimeo, HTTPS MP4 / WebM URL');if(url&&/^https:\/\//.test(url))chain().insertContent({type:'videoEmbed',attrs:{url}}).run();});
   command('Link / 링크',()=>{const url=prompt('https://… or #/page/page-id',editor.getAttributes('link').href||'https://');if(url===null)return;if(!/^(https?:\/\/|mailto:|#\/|\/)/.test(url))throw Error('Use a safe link');if(editor.state.selection.empty)chain().insertContent({type:'text',text:prompt('Link label / 링크 이름','Open')||url,marks:[{type:'link',attrs:{href:url}}]}).run();else chain().setLink({href:url}).run();});
   command('Button / 버튼',()=>{const label=prompt('Button label / 버튼 이름','Read more');if(label===null)return;const id=prompt('Internal page ID, or full https:// URL','');if(id===null)return;const url=/^https:\/\//.test(id)?id:'#/page/'+id;if(!/^https:\/\//.test(id)&&!site.pages.some(p=>p.id===id))throw Error('Page ID not found / 페이지 ID가 없습니다');chain().insertContent(`<p><a class="cms-button" href="${esc(url)}">${esc(label)}</a></p>`).run();});
