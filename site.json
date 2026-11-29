@@ -271,7 +271,7 @@
         "ja": "投資"
       },
       "summary": {
-        "en": "Stocks, Crypto",
+        "en": "Stocks, Crypto, Risk Management",
         "ko": "주식, 가상자산",
         "ja": "株式、暗号資産"
       },
@@ -300,7 +300,8 @@
         ]
       },
       "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
+      "updatedAt": "2026-11-29",
+      "parent": ""
     },
     {
       "id": "reading",
@@ -1043,5 +1044,24 @@
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
     }
-  ]
+  ],
+  "translationState": {
+    "pages/investing/summary": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "3367310b",
+          "error": "번역 미활성화 / Translation is not enabled."
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "3367310b",
+          "error": "번역 미활성화 / Translation is not enabled."
+        }
+      },
+      "locked": {},
+      "hash": "3367310b"
+    }
+  }
 }
