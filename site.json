@@ -808,9 +808,9 @@
         "ja": "読書"
       },
       "summary": {
-        "en": "A wider world, one page at a time.",
-        "ko": "한 페이지씩, 더 넓은 세상으로.",
-        "ja": "一ページずつ、広い世界へ。"
+        "en": "Business & Finance, Humanities & Liberal Arts, Science & Engineering",
+        "ko": "경제·경영, 인문·교양, 과학·기술",
+        "ja": "ビジネス・金融、人文・教養、科学・工学"
       },
       "image": "reading.svg",
       "category": "hobbies",
@@ -820,7 +820,7 @@
         "en": [
           {
             "type": "intro",
-            "text": "A wider world, one page at a time."
+            "text": "Business & Finance, Humanities & Liberal Arts, Science & Engineering"
           },
           {
             "type": "image",
@@ -860,7 +860,7 @@
         "ko": [
           {
             "type": "intro",
-            "text": "한 페이지씩, 더 넓은 세상으로."
+            "text": "경제·경영, 인문·교양, 과학·기술"
           },
           {
             "type": "image",
@@ -900,7 +900,7 @@
         "ja": [
           {
             "type": "intro",
-            "text": "一ページずつ、広い世界へ。"
+            "text": "ビジネス・金融、人文・教養、科学・工学"
           },
           {
             "type": "image",
