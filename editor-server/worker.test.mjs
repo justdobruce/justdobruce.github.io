@@ -7,13 +7,17 @@ const source=JSON.parse(fs.readFileSync(new URL('../site.json',import.meta.url))
 const env={GITHUB_CLIENT_ID:'test-client',GITHUB_CLIENT_SECRET:'test-secret',SESSION_KEY:Buffer.alloc(32,7).toString('base64')};
 const siteOrigin='https://justdobruce.github.io';
 const nativeFetch=globalThis.fetch;
-let remoteHead='a'.repeat(40),race=false,calls=[],uid=267357763,permission=true,revoked=false;
+let remoteHead='a'.repeat(40),remoteDraft=null,race=false,calls=[],uid=267357763,permission=true,revoked=false;
 const reply=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json'}});
-function mockGitHub(){calls=[];race=false;remoteHead='a'.repeat(40);uid=267357763;permission=true;revoked=false;globalThis.fetch=async(url,opts={})=>{
+function mockGitHub(){calls=[];race=false;remoteHead='a'.repeat(40);remoteDraft=null;uid=267357763;permission=true;revoked=false;globalThis.fetch=async(url,opts={})=>{
   const path=new URL(url).pathname,body=opts.body?JSON.parse(opts.body):{};calls.push({path,body,method:opts.method||'GET'});
   if(path==='/user')return revoked?reply({},401):reply({id:uid,login:'justdobruce'});
   if(path==='/repos/justdobruce/justdobruce.github.io')return reply({full_name:'justdobruce/justdobruce.github.io',permissions:{admin:permission,push:permission}});
   if(path.endsWith('/git/ref/heads/main'))return reply({object:{sha:remoteHead}});
+  if(path.endsWith('/git/ref/heads/editor-drafts'))return remoteDraft?reply({object:{sha:remoteDraft}}):reply({},404);
+  if(path.endsWith('/git/refs')){remoteDraft=body.sha;return reply({object:{sha:body.sha}});}
+  if(path.endsWith('/git/refs/heads/editor-drafts')){if(race)return reply({},422);assert.equal(body.force,false);remoteDraft=body.sha;return reply({object:{sha:body.sha}});}
+  if(remoteDraft&&path.endsWith('/git/commits/'+remoteDraft))return reply({tree:{sha:'b'.repeat(40)}});
   if(path.endsWith('/contents/site.json'))return reply({encoding:'base64',content:Buffer.from(JSON.stringify(source)).toString('base64')});
   if(path.endsWith('/git/commits/'+remoteHead))return reply({tree:{sha:'b'.repeat(40)}});
   if(path.endsWith('/git/trees/'+'b'.repeat(40)))return reply({tree:[{path:'site.json'}]});
@@ -48,3 +52,6 @@ test('race after initial read is rejected by non-forced reference update',async(
 test('logout revokes token; copied session cannot be reused',async()=>{mockGitHub();const token=await session();assert.equal((await api('/api/logout',{token,body:{}})).status,200);assert.equal((await api('/api/content',{token})).status,401);});
 test('OAuth state and API CORS fail closed',async()=>{const callback=await worker.fetch(new Request('https://test.workers.dev/auth/callback?code=wrong&state=wrong'),env);assert.equal(callback.status,401);const preflight=await worker.fetch(new Request('https://test.workers.dev/api/publish',{method:'OPTIONS',headers:{Origin:'https://attacker.example'}}),env);assert.equal(preflight.status,403);assert.equal(preflight.headers.get('Access-Control-Allow-Origin'),null);});
 test('server-only secret derives encryption key and rotation invalidates sessions',async()=>{const single={GITHUB_CLIENT_ID:'test-client',GITHUB_CLIENT_SECRET:'test-high-entropy-secret'};const sealed=await testing.seal({kind:'session',exp:Date.now()+60000,uid:267357763},single);assert.equal((await testing.open(sealed,single,'session')).uid,267357763);await assert.rejects(()=>testing.open(sealed,{...single,GITHUB_CLIENT_SECRET:'rotated-test-secret'},'session'));});
+test('draft save creates only editor-drafts, preserving main and disabling deployment',async()=>{mockGitHub();const res=await api('/api/draft',{token:await session(),body:{base:remoteHead,draftHead:null,site:source,uploads:[]}});assert.equal(res.status,200);assert.equal((await res.json()).deploying,false);assert.equal(remoteHead,'a'.repeat(40));assert.equal(remoteDraft,'e'.repeat(40));assert.ok(!calls.some(c=>c.path.endsWith('/git/refs/heads/main')));});
+test('draft conflict and changed main reject before writing; guests cannot save drafts',async()=>{mockGitHub();assert.equal((await api('/api/draft',{body:{}})).status,401);remoteDraft='f'.repeat(40);const token=await session();assert.equal((await api('/api/draft',{token,body:{base:remoteHead,draftHead:null,site:source,uploads:[]}})).status,409);assert.ok(!calls.some(c=>c.method==='POST'));assert.equal((await api('/api/draft',{token,body:{base:'0'.repeat(40),draftHead:remoteDraft,site:source,uploads:[]}})).status,409);});
+test('draft updates use non-forced CAS and preserve first parent',async()=>{mockGitHub();remoteDraft='f'.repeat(40);const res=await api('/api/draft',{token:await session(),body:{base:remoteHead,draftHead:remoteDraft,site:source,uploads:[]}});assert.equal(res.status,200);assert.deepEqual(calls.find(c=>c.path.endsWith('/git/commits')&&c.method==='POST').body.parents,['f'.repeat(40)]);assert.equal(remoteHead,'a'.repeat(40));});

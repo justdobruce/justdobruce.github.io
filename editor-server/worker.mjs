@@ -33,6 +33,27 @@ async function authorize(req,env){
 }
 async function head(token){return (await github('/repos/'+REPO+'/git/ref/heads/main',token)).object.sha;}
 async function content(token,sha){const file=await github('/repos/'+REPO+'/contents/site.json?ref='+sha,token);if(file.encoding!=='base64')fail(413,'Content file exceeds supported size.');return JSON.parse(decoder.decode(unb64(file.content.replace(/\s/g,''))));}
+const DRAFT_BRANCH='editor-drafts';
+async function draftHead(token){const res=await fetch('https://api.github.com/repos/'+REPO+'/git/ref/heads/'+DRAFT_BRANCH,{headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','User-Agent':'justdobruce-inline-editor'}});if(res.status===404)return null;if(!res.ok)fail(502,'Could not read saved drafts.');return (await res.json()).object.sha;}
+async function saveDraft(token,body){
+ validateSite(body.site);if(!/^[a-f0-9]{40}$/.test(body.base||''))fail(400,'Missing main version.');
+ if(await head(token)!==body.base)fail(409,'Published content changed. Reload before saving the draft.');
+ const oldHead=await draftHead(token);if(oldHead!==(body.draftHead||null))fail(409,'Another device saved a newer draft. Nothing was overwritten.');
+ const uploads=validateUploads(body.uploads),main=await github('/repos/'+REPO+'/git/commits/'+body.base,token);
+ const tree=await github('/repos/'+REPO+'/git/trees/'+main.tree.sha+'?recursive=1',token);if(tree.truncated)fail(413,'Repository too large.');
+ for(const file of uploads)if(tree.tree.some(e=>e.path===file.path))fail(409,'Upload filename already exists.');
+ const site={...body.site,_draftBase:body.base,_draftSavedAt:new Date().toISOString()};delete site._editorDraft;
+ const post=(path,data)=>github('/repos/'+REPO+path,token,{method:'POST',body:JSON.stringify(data)});
+ const blob=await post('/git/blobs',{content:JSON.stringify(site,null,2)+'\n',encoding:'utf-8'}),entries=[{path:'site.json',mode:'100644',type:'blob',sha:blob.sha}];
+ // Keep previously uploaded draft assets in the draft tree; main publication copies them atomically.
+ const parent=oldHead?await github('/repos/'+REPO+'/git/commits/'+oldHead,token):main;
+ for(const file of uploads){const b=await post('/git/blobs',{content:file.content,encoding:'base64'});entries.push({path:file.path,mode:'100644',type:'blob',sha:b.sha});}
+ const nextTree=await post('/git/trees',{base_tree:parent.tree.sha,tree:entries});
+ const commit=await post('/git/commits',{message:'Save editor draft (not deployed)',tree:nextTree.sha,parents:[oldHead||body.base]});
+ if(oldHead)await github('/repos/'+REPO+'/git/refs/heads/'+DRAFT_BRANCH,token,{method:'PATCH',body:JSON.stringify({sha:commit.sha,force:false})});
+ else await post('/git/refs',{ref:'refs/heads/'+DRAFT_BRANCH,sha:commit.sha});
+ return {draftHead:commit.sha,savedAt:site._draftSavedAt,deploying:false};
+}
 export function validateSite(site){
   if(!site||!site.profile||!Array.isArray(site.pages)||!Array.isArray(site.categories))fail(400,'Invalid site data.');
   if(encoder.encode(JSON.stringify(site)).length>1024*1024)fail(413,'Content must be smaller than 1 MB.');
@@ -61,6 +82,13 @@ async function publish(token,body){
   const post=(path,data)=>github('/repos/'+REPO+path,token,{method:'POST',body:JSON.stringify(data)});
   const blob=await post('/git/blobs',{content:JSON.stringify(body.site,null,2)+'\n',encoding:'utf-8'});
   const entries=[{path:'site.json',mode:'100644',type:'blob',sha:blob.sha}];
+  if(body.draftHead){
+    if(!/^[a-f0-9]{40}$/.test(body.draftHead)||await draftHead(token)!==body.draftHead)fail(409,'A newer draft exists. Reload before publication.');
+    const saved=await content(token,body.draftHead);if(saved._draftBase!==body.base)fail(409,'Saved draft is based on another published version.');
+    const draftCommit=await github('/repos/'+REPO+'/git/commits/'+body.draftHead,token),draftTree=await github('/repos/'+REPO+'/git/trees/'+draftCommit.tree.sha+'?recursive=1',token);
+    if(draftTree.truncated)fail(413,'Draft tree too large.');const serialized=JSON.stringify(body.site);
+    for(const file of draftTree.tree)if(file.type==='blob'&&/^uploads\/inline-[a-f0-9-]+\.(jpg|jpeg|png|webp|gif|pdf)$/.test(file.path)&&serialized.includes(file.path)&&!existing.tree.some(e=>e.path===file.path)&&!uploads.some(e=>e.path===file.path))entries.push({path:file.path,mode:'100644',type:'blob',sha:file.sha});
+  }
   for(const f of uploads){const b=await post('/git/blobs',{content:f.content,encoding:'base64'});entries.push({path:f.path,mode:'100644',type:'blob',sha:b.sha});}
   const tree=await post('/git/trees',{base_tree:old.tree.sha,tree:entries});
   const commit=await post('/git/commits',{message:'Update website content via inline editor',tree:tree.sha,parents:[body.base]});
@@ -98,6 +126,8 @@ async function route(req,env){
     const session=await authorize(req,env),token=session.token;
     if(path==='/api/session'&&req.method==='GET')return json({login:'justdobruce',owner:true});
     if(path==='/api/content'&&req.method==='GET'){const version=await head(token);return json({head:version,site:await content(token,version)});}
+    if(path==='/api/draft'&&req.method==='GET'){const sha=await draftHead(token);return json(sha?{draftHead:sha,site:await content(token,sha)}:{draftHead:null});}
+    if(path==='/api/draft'&&req.method==='POST'){if(!req.headers.get('Content-Type')?.startsWith('application/json'))fail(415,'JSON required.');return json(await saveDraft(token,await readBody(req)));}
     if(path==='/api/publish'&&req.method==='POST'){if(!req.headers.get('Content-Type')?.startsWith('application/json'))fail(415,'JSON required.');return json(await publish(token,await readBody(req)));}
     if(path==='/api/history'&&req.method==='GET'){const commits=await github('/repos/'+REPO+'/commits?path=site.json&per_page=20',token);return json(commits.map(c=>({sha:c.sha,message:c.commit.message,date:c.commit.author.date,url:c.html_url})));}
     if(path==='/api/version'&&req.method==='GET'){const sha=url.searchParams.get('sha');if(!/^[a-f0-9]{40}$/.test(sha||''))fail(400,'Invalid version.');return json({site:await content(token,sha)});}
@@ -116,4 +146,4 @@ export default {async fetch(req,env){
   if(origin===SITE)res.headers.set('Access-Control-Allow-Origin',SITE);
   return res;
 }};
-export const testing={seal,open,publish,authorize};
+export const testing={seal,open,publish,authorize,saveDraft};
