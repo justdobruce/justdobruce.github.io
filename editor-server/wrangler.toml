@@ -1,0 +1,14 @@
+name = "justdobruce-editor"
+main = "worker.mjs"
+compatibility_date = "2026-11-29"
+workers_dev = true
+
+[observability]
+enabled = false
+
+# Deploy to a Workers Free account. Do not enable a paid plan or paid bindings.
+# Set GITHUB_CLIENT_ID and GITHUB_CLIENT_SECRET in dashboard bindings.
+# GITHUB_CLIENT_SECRET must be a Secret. SESSION_KEY is an optional independent
+# base64 32-byte encryption key; otherwise derive a domain-separated key from
+# the high-entropy GitHub client secret, which also invalidates sessions on rotation.
+# No KV, D1, R2, database, cron or paid API is used.
