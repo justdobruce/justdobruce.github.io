@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bruceniverse — Bruce’s personal universe of investing, reading, and technology.">
+  <meta name="theme-color" content="#f8f9f6">
+  <title>Bruce — Bruceniverse</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="content.js"></script>
+  <script defer src="interest-model.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="email.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#/about?lang=en" aria-label="Home">justdobruce<span aria-hidden="true">✳</span></a>
+      <div class="display-controls">
+        <div class="language-control"><label for="language">Language</label><select id="language" aria-label="Language"><option value="en">English</option><option value="ko">한국어</option><option value="ja">日本語</option></select></div>
+        <div class="view-control"><label id="view-label" for="view-mode">View Mode</label><select id="view-mode" aria-label="View Mode"><option value="light">Light</option><option value="dark">Dark</option></select></div>
+      </div>
+    </header>
+    <div class="layout">
+      <aside id="profile" class="profile" aria-label="Profile"></aside>
+      <div class="main-column">
+        <nav id="navigation" class="navigation" aria-label="Main navigation"></nav>
+        <main id="main" tabindex="-1"></main>
+      </div>
+    </div>
+    <footer id="footer"></footer>
+  </div>
+  <noscript>This website needs JavaScript to display its content. Please enable JavaScript in your browser.</noscript>
+</body>
+</html>
