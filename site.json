@@ -60,17 +60,6 @@
       "image": "ceramics.svg",
       "order": 1,
       "nav": true
-    },
-    {
-      "id": "lifelong",
-      "title": {
-        "en": "Lifelong Pursuits",
-        "ko": "평생의 관심사",
-        "ja": "生涯の探求"
-      },
-      "image": "investing.svg",
-      "order": 3,
-      "nav": false
     }
   ],
   "pages": [
@@ -547,7 +536,7 @@
       },
       "image": "hiking.svg",
       "category": "hobbies",
-      "order": 3,
+      "order": 1,
       "published": true,
       "blocks": {
         "en": [
