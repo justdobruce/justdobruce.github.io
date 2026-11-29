@@ -1,7 +1,7 @@
 (async()=>{
   'use strict';
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const safe=v=>{try{const u=new URL(v,location.href);return ['https:','http:','mailto:'].includes(u.protocol)?u.href:'#';}catch{return '#';}};
+  const safe=v=>{const pending=window.BruceEditorMedia?.get(v);if(pending)return pending;try{const u=new URL(v,location.href);return ['https:','http:','mailto:'].includes(u.protocol)?u.href:'#';}catch{return '#';}};
   let site;
   try{const res=await fetch('site.json',{cache:'no-store'});if(!res.ok)throw Error();site=await res.json();}catch{document.getElementById('main').innerHTML='<p>Content could not be loaded. Please refresh. / 새로고침해 주세요。</p>';return;}
   let lang='en',mode='light';try{mode=localStorage.getItem('view-mode')==='dark'?'dark':'light';}catch{}
@@ -21,7 +21,7 @@
     const media=embed?`<iframe class="cms-video" src="${embed}" title="${esc(block.caption||'Video')}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:`<video controls preload="metadata" src="${esc(safe(source))}"></video>`;
     return media+(block.caption?`<p class="caption">${esc(block.caption)}</p>`:'');
   }
-  function blocks(items=[]){return items.map(b=>{
+  function blocks(items=[]){return items.map((b,index)=>{const html=(()=>{
     switch(b.type){
       case 'heading':{const tag=['h2','h3','h4'].includes(b.level)?b.level:'h2';return `<${tag}>${esc(b.text)}</${tag}>`;}
       case 'intro':return `<p class="intro">${esc(b.text)}</p>`;
@@ -32,17 +32,17 @@
       case 'button':return `<p><a class="cms-button" href="${esc(b.page?pageUrl(b.page):safe(b.url||'#'))}"${b.newTab?' target="_blank" rel="noopener noreferrer"':''}>${esc(b.text)}</a></p>`;
       case 'divider':return '<hr class="cms-divider">';default:return '';
     }
-  }).join('');}
+  })();return `<section data-block-index="${index}">${html}</section>`;}).join('');}
   const keywordChildren=p=>sort(site.pages.filter(child=>child.parent===p.id&&child.published!==false));
   const keywordSummary=p=>keywordChildren(p).length?keywordChildren(p).map(child=>t(child.title)).join(lang==='ja'?'、':', '):t(p.summary);
   function cards(pages){return `<div class="cards topic-cards">${sort(pages).map(p=>`<a class="card" href="${pageUrl(p.id)}">${p.image?`<div class="card-image"><img src="${esc(safe(p.image))}" alt="" loading="lazy"></div>`:''}<div><h3>${esc(t(p.title))}</h3><p>${esc(keywordSummary(p))}</p></div></a>`).join('')}</div>`;}
   function render(){
     const [raw='',query='']=location.hash.replace(/^#\/?/,'').split('?');
     const params=new URLSearchParams(query);lang=['en','ko','ja'].includes(params.get('lang'))?params.get('lang'):'en';
-    const l=labels[lang],p=site.profile;const cats=sort(site.categories||[]);const published=site.pages.filter(p=>p.published!==false);
+    const l=labels[lang],p=site.profile;const cats=sort(site.categories||[]);const published=site.pages.filter(p=>p.published!==false||window.BruceEditorActive);
     const path=raw||'about';const id=path==='about'?'about':path.split('/').pop();
     const category=cats.find(c=>c.id===id&&!path.startsWith('page/')&&!path.startsWith('interests/topic/'));
-    const page=site.pages.find(p=>p.id===id&&(p.published!==false||path.startsWith('preview/')));
+    const page=site.pages.find(p=>p.id===id&&(p.published!==false||window.BruceEditorActive||path.startsWith('preview/')));
     const active=category?.id||page?.category||'about';
     document.documentElement.lang=lang;document.documentElement.setAttribute('data-theme',mode);
     document.querySelector('.wordmark').href=url('about');
@@ -54,9 +54,10 @@
     if(category){title=t(category.title);html=`${category.parent?`<a class="back-link" href="${url(category.parent)}">${l.back}</a>`:''}<h1>${esc(title)}</h1><p class="body-copy">${esc(t(category.description))}</p>${cards(published.filter(p=>p.category===category.id&&!p.parent))}`;const children=cats.filter(c=>c.parent===category.id);if(children.length)html+=`<div class="category-cards">${children.map(c=>`<a class="cms-button" href="${url(c.id)}">${esc(t(c.title))}</a>`).join('')}</div>`;
     }else if(page){title=t(page.title);const parent=page.parent?site.pages.find(p=>p.id===page.parent):null;html=page.id==='about'?'':`<a class="back-link" href="${parent?pageUrl(parent.id):url(page.category||'about')}">${esc(parent?t(parent.title):t(cats.find(c=>c.id===page.category)?.title)||l.back)}</a><h1>${esc(title)}</h1>`;if(page.published===false)html+=`<p role="status">${l.preview}</p>`;let content=page.blocks?.[lang]?.length?page.blocks[lang]:page.blocks?.en||[];if(keywordChildren(page).length){let replaced=false;content=content.map(block=>{if(block.type==='intro'&&!replaced){replaced=true;return {...block,text:keywordSummary(page)};}return block;});}html+=`<article class="cms-blocks">${blocks(content)}</article>`;const children=sort(published.filter(p=>p.parent===page.id));if(children.length){const buttons=`<div class="cards topic-cards" aria-label="${esc(l.children)}">${children.map(child=>`<a class="cms-button" href="${pageUrl(child.id)}">${esc(t(child.title))}</a>`).join('')}</div>`;const start=html.indexOf('<article class="cms-blocks">');html=html.slice(0,start)+buttons+html.slice(start);}
     }else html=`<h1>${l.missing}</h1><a href="${url('about')}">${l.about}</a>`;
-    document.title=`${t(p.name)} — ${title} · justdobruce`;document.getElementById('main').innerHTML=html;document.getElementById('footer').innerHTML='<span>justdobruce</span><span>justdobruce@gmail.com</span>';
+    document.title=`${t(p.name)} — ${title} · justdobruce`;document.getElementById('main').innerHTML=html;document.getElementById('footer').innerHTML='<span>justdobruce</span><span>justdobruce@gmail.com</span>';document.dispatchEvent(new CustomEvent('bruce:render'));
   }
   document.getElementById('language').addEventListener('change',e=>{const path=location.hash.replace(/^#\/?/,'').split('?')[0]||'about';history.replaceState(null,'',`#/${path}?lang=${e.target.value}`);render();});
   document.getElementById('view-mode').addEventListener('change',e=>{mode=e.target.value==='dark'?'dark':'light';try{localStorage.setItem('view-mode',mode);}catch{}render();});
+  window.BruceSite={get:()=>site,set:value=>{site=value;},render,language:()=>lang};document.dispatchEvent(new CustomEvent('bruce:ready'));
   window.addEventListener('hashchange',()=>{render();document.getElementById('main').focus({preventScroll:true});window.scrollTo(0,0);});render();
 })();

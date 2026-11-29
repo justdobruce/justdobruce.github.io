@@ -7,7 +7,7 @@
 - site.json is the canonical content source; cms.js renders it and .pages.yml defines Pages CMS editing.
 - Keep the existing Pages CMS integration and its data structure compatible. Preserve unknown fields and all languages.
 - Content and media changes must remain manageable in Pages CMS without Codex or programming.
-- The owner explicitly chose to retain Pages CMS without adding Cloudflare or another service. Do not introduce an authentication backend, custom inline editor, or additional service without a new owner request.
+- The owner authorized a Cloudflare Worker on the Free plan for secure GitHub authentication and inline publishing. Keep Pages CMS available and compatible. No paid plan, payment method, or additional service may be introduced.
 - Do not present browser-only edits, contenteditable, hidden admin buttons, or localStorage changes as authenticated publishing.
 
 ## Zero cost is mandatory
@@ -45,3 +45,12 @@
 - For authentication/editor changes, test authorized and unauthorized access, creation/edit/delete, uploads, cancellation/preview, conflict rejection and deployment as applicable.
 - Clearly distinguish implemented and verified behavior from proposed or untested features.
 
+
+## Inline editor architecture
+- inline-editor.js and editor-core.js edit the same site.json structure used by Pages CMS. cms.js remains the shared visitor/preview renderer.
+- editor-server/worker.mjs performs GitHub App login, numeric owner identity and admin/write permission checks on every protected request.
+- GitHub credentials stay in Worker secret bindings; browser session bearer stays in memory only. Never persist it in browser storage or URLs.
+- Publish site.json and new uploads atomically using a commit whose only parent is the observed main head and a non-forced ref update. Reject conflicts without changing main.
+- Restrict API writes to site.json and newly generated uploads/inline-* image/PDF paths. Never add arbitrary repository write endpoints.
+- Free quota exhaustion must fail closed for editing while leaving the existing public Pages website available.
+- Setting a Worker URL or publishing static editor files alone does not complete authentication. Validate the real GitHub App integration before claiming the editor is live.
