@@ -1091,13 +1091,13 @@
       "id": "bio-engineering-coming-soon-2",
       "title": {
         "en": "Neural Engineering",
-        "ko": "신경공학",
-        "ja": "神経工学"
+        "ko": "뇌-컴퓨터 인터페이스 (BCI)",
+        "ja": "ブレイン・コンピュータ・インタフェース (BCI)"
       },
       "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "en": "Neural Engineering",
+        "ko": "뇌-컴퓨터 인터페이스 (BCI)",
+        "ja": "ブレイン・コンピュータ・インタフェース (BCI)"
       },
       "category": "explorations",
       "parent": "bio-engineering",
