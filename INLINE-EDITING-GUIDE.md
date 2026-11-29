@@ -2,7 +2,9 @@
 
 ## 연결 상태
 
-인라인 편집기와 Worker 서버 코드는 준비된 소스입니다. 실제 사용에는 Cloudflare 무료 계정, Worker 배포, GitHub App 등록과 설치, 비밀값 설정이 한 번 필요합니다. `editor-config.json`의 `workerOrigin`이 비어 있으면 편집 서버가 연결되지 않은 상태이며 로그인이나 실제 게시가 작동하지 않습니다. 이 상태를 설치 완료로 간주하지 마세요.
+2026년 11월 29일 실제 홈페이지 연결과 GitHub 로그인, 글 저장·삭제, 사진 업로드, 충돌 거부, 이전 버전 복원, 로그아웃 검증을 완료했습니다. 홈페이지 아래 **관리자 로그인**을 누르면 홈페이지 화면 위에서 편집할 수 있습니다. 아래 최초 연결 절차는 향후 재설치할 때 참고하는 내용입니다.
+
+편집 서버는 `https://justdobruce-editor.star200057.workers.dev`이며 Cloudflare Workers Free에서 운영합니다. GitHub App은 `justdobruce-inline-editor`이고, `justdobruce.github.io` 저장소 하나에만 설치되어 있습니다. `editor-config.json`의 `workerOrigin`이 비어 있으면 연결되지 않은 상태입니다.
 
 기존 홈페이지 주소와 Pages CMS는 유지됩니다. 콘텐츠의 기준 파일은 `site.json`이고, 업로드 경로는 `uploads/`입니다. 디자인은 `cms.js`와 CSS로 관리합니다.
 
