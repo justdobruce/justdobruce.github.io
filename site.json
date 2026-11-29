@@ -282,26 +282,27 @@
       "blocks": {
         "en": [
           {
-            "type": "intro",
-            "text": "Stocks, Crypto"
+            "type": "richtext",
+            "html": "<p>Stocks, Crypto, Risk Management</p>"
           }
         ],
         "ko": [
           {
-            "type": "intro",
-            "text": "주식, 가상자산"
+            "type": "richtext",
+            "html": "<p>주식, 암호화, 위험 관리</p>"
           }
         ],
         "ja": [
           {
-            "type": "intro",
-            "text": "株式、暗号資産"
+            "type": "richtext",
+            "html": "<p>株式、暗号、リスク管理</p>"
           }
         ]
       },
       "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29",
-      "parent": ""
+      "updatedAt": "2026-11-29T14:30:48.235Z",
+      "parent": "",
+      "draftState": "published"
     },
     {
       "id": "reading",
@@ -1145,6 +1146,21 @@
       },
       "locked": {},
       "hash": "c03ff085"
+    },
+    "pages/investing/blocks": {
+      "source": "en",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "55629c52"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "55629c52"
+        }
+      },
+      "locked": {},
+      "hash": "55629c52"
     }
   }
 }
