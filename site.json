@@ -1431,31 +1431,31 @@
         "en": [
           {
             "type": "richtext",
-            "html": "<p><span style=\"font-size: 24px\">Bitcoin is a peer-to-peer electronic cash system.</span></p><p>In the original Bitcoin white paper, Satoshi Nakamoto defines an electronic coin as follows:</p><p>We define an electronic coin as a chain of digital signatures.</p><p></p><p>Reference: Satoshi Nakamoto (2008). Bitcoin: A Peer-to-Peer Electronic Cash System.</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">bitcoin.pdf</a></p>"
+            "html": "<p><span style=\"font-size: 24px\">Bitcoin is a peer-to-peer electronic cash system.</span></p><p></p><p>In the original Bitcoin white paper, Satoshi Nakamoto defines an electronic coin as follows:</p><p>We define an electronic coin as a chain of digital signatures.</p><p></p><p>Reference: Satoshi Nakamoto (2008). Bitcoin: A Peer-to-Peer Electronic Cash System.</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">bitcoin.pdf</a></p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p><span style=\"font-size: 24px\">비트코인은 P2P 전자 현금 시스템입니다.</span></p><p>원래 비트코인 백서에서 사토시 나카모토는 전자 동전을 다음과 같이 정의합니다.</p><p>우리는 전자 동전을 디지털 서명의 체인으로 정의합니다.</p><p></p><p>참고: 나카모토 사토시(2008). 비트코인: P2P 전자 현금 시스템.</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">비트코인.pdf</a></p>"
+            "html": "<p><span style=\"font-size: 24px\">비트코인은 P2P 전자 현금 시스템입니다.</span></p><p></p><p>원래 비트코인 백서에서 사토시 나카모토는 전자 동전을 다음과 같이 정의합니다.</p><p>우리는 전자 동전을 디지털 서명의 체인으로 정의합니다.</p><p></p><p>참고: 나카모토 사토시(2008). 비트코인: P2P 전자 현금 시스템.</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">비트코인.pdf</a></p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p><span style=\"font-size: 24px\">ビットコインは、ピアツーピアの電子キャッシュ システムです。</span></p><p>元のビットコインのホワイト ペーパーでは、中本智が電子コインを次のように定義しています。</p><p>電子コインをデジタル署名の連鎖と定義しています。</p><p></p><p>参考: 中本聡 (2008)。 ビットコイン: ピアツーピアの電子キャッシュ システム。</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">ビットコイン.pdf</a></p>"
+            "html": "<p><span style=\"font-size: 24px\">ビットコインは、ピアツーピアの電子キャッシュ システムです。</span></p><p></p><p>元のビットコインのホワイト ペーパーでは、中本智が電子コインを次のように定義しています。</p><p>電子コインをデジタル署名の連鎖と定義しています。</p><p></p><p>参考: 中本聡 (2008)。 ビットコイン: ピアツーピアの電子キャッシュ システム。</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">ビットコイン.pdf</a></p>"
           }
         ],
         "zh-Hans": [
           {
             "type": "richtext",
-            "html": "<p><span style=\"font-size: 24px\">比特币是一个点对点的电子现金系统。</span></p><p>在最初的比特币白皮书中，中本聪定义了一个电子硬币如下：</p><p>我们将电子硬币定义为数字签名链。</p><p></p><p>参考：中本聪（2008）。 比特币：点对点电子现金系统。</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">比特币.pdf</a></p>"
+            "html": "<p><span style=\"font-size: 24px\">比特币是一个点对点的电子现金系统。</span></p><p></p><p>在最初的比特币白皮书中，中本聪定义了一个电子硬币如下：</p><p>我们将电子硬币定义为数字签名链。</p><p></p><p>参考：中本聪（2008）。 比特币：点对点电子现金系统。</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">比特币.pdf</a></p>"
           }
         ]
       },
       "createdAt": "2026-11-30T13:26:57.858Z",
       "draftState": "published",
-      "updatedAt": "2026-11-30T13:28:21.810Z",
+      "updatedAt": "2026-11-30T13:40:15.850Z",
       "publishedAt": "2026-11-30T13:28:33.819Z"
     }
   ],
@@ -1863,15 +1863,15 @@
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "af6749ab"
+          "hash": "3127e768"
         },
         "ja": {
           "status": "complete",
-          "hash": "af6749ab"
+          "hash": "3127e768"
         },
         "zh-Hans": {
           "status": "complete",
-          "hash": "af6749ab"
+          "hash": "3127e768"
         }
       },
       "locked": {}
