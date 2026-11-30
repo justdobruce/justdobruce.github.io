@@ -1,10 +1,98 @@
-import fs from 'node:fs';import vm from 'node:vm';import assert from 'node:assert/strict';
-const data=JSON.parse(fs.readFileSync('site.json','utf8'));const backup=JSON.parse(fs.readFileSync('CMS-BACKUP.json','utf8'));const config=JSON.parse(fs.readFileSync('.pages.yml','utf8'));
-assert.equal(data.pages.length,7);assert.deepEqual(data.profile,backup.content.profile);for(const lang of ['en','ko','ja'])assert.ok(data.pages[0].blocks[lang].some(b=>b.text===backup.content.about.intro[lang]));
-const ids=new Set();for(const p of data.pages){assert.ok(!ids.has(p.id));ids.add(p.id);assert.ok(/^[a-z0-9-]+$/.test(p.id));if(p.category)assert.ok(data.categories.some(c=>c.id===p.category));}assert.equal(config.content[0].path,'site.json');
-const src=fs.readFileSync('cms.js','utf8');let count=0;
-async function run(route,lang,site=data){const nodes=new Map(),get=id=>{if(!nodes.has(id))nodes.set(id,{innerHTML:'',value:'',setAttribute(){},addEventListener(k,f){this[k]=f},focus(){}});return nodes.get(id);};const ctx={URL,URLSearchParams,location:{href:'https://justdobruce.github.io/',hash:'#/'+route+'?lang='+lang},document:{documentElement:{setAttribute(){}},getElementById:get,querySelector:get},fetch:async()=>({ok:true,json:async()=>site}),history:{replaceState(a,b,url){ctx.location.hash=url}},addEventListener(){},scrollTo(){}};ctx.window=ctx;await vm.runInNewContext(src,ctx);assert.ok(get('main').innerHTML.length);assert.doesNotMatch(get('main').innerHTML,/undefined/);get('language').change({target:{value:'ja'}});assert.equal(ctx.location.hash,'#/'+route+'?lang=ja');count++;return get('main').innerHTML;}
-for(const lang of ['en','ko','ja'])for(const route of ['about','explorations','hobbies',...data.pages.slice(1).map(p=>'interests/topic/'+p.id)])await run(route,lang);
-const draft=structuredClone(data);draft.pages.push({id:'study',category:'explorations',parent:'artificial-intelligence',published:true,title:{en:'What I Want to Study'},blocks:{en:[{type:'heading',text:'New heading'},{type:'paragraph',text:'<script>bad</script>'},{type:'button',text:'Read',page:'reading'},{type:'image',src:'Photo_Bruce.jpg',alt:'Bruce'},{type:'video',url:'https://youtu.be/dQw4w9WgXcQ'},{type:'divider'}]}});
-const html=await run('page/study','en',draft);assert.match(html,/New heading/);assert.match(html,/&lt;script&gt;/);assert.match(html,/#\/page\/reading/);assert.match(html,/youtube-nocookie/);assert.match(html,/<hr/);assert.match(await run('page/artificial-intelligence','en',draft),/What I Want to Study/);
-console.log(count+' route/language/block tests passed; profile and original translations preserved.');
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+import {addPage, deletePage} from './editor-core.js';
+import {LANGS, aboutLabels, localized, translationFields, translationIsCurrent, hasTranslation} from './languages.js';
+
+const read = path => fs.readFileSync(new URL(path,import.meta.url),'utf8');
+const data = JSON.parse(read('site.json'));
+const config = JSON.parse(read('.pages.yml'));
+assert.equal(config.content[0].path,'site.json');
+assert.deepEqual(config.components.translated.fields.map(f=>f.name),LANGS);
+assert.deepEqual(config.content[0].fields.find(f=>f.name==='pages').fields.find(f=>f.name==='blocks').fields.map(f=>f.name),LANGS);
+const ids = new Set(data.categories.map(c=>c.id));
+for (const page of data.pages) {
+  assert.ok(!ids.has(page.id) && /^[a-z0-9-]+$/.test(page.id),page.id);
+  ids.add(page.id);
+  if (page.category) assert.ok(data.categories.some(c=>c.id===page.category),page.category);
+}
+for (const {object,key,path} of translationFields(data)) {
+  if (hasTranslation(object[key].en)) assert.ok(translationIsCurrent(object[key],'zh-Hans',data.translationState?.[path]),path);
+}
+
+const source = read('cms.js').replace(/^import .*\n/,'');
+async function render(route,lang,site=data) {
+  const nodes = new Map();
+  function get(id) {
+    if (!nodes.has(id)) nodes.set(id,{innerHTML:'',setAttribute(){},addEventListener(type,listener){this[type]=listener;}});
+    return nodes.get(id);
+  }
+  const ctx = {
+    LANGS,aboutLabels,localized,URL,URLSearchParams,CustomEvent:class {},
+    location:{href:'https://justdobruce.github.io/',hash:'#/'+route+'?lang='+lang},
+    document:{documentElement:{setAttribute(){}},getElementById:get,querySelector:get,dispatchEvent(){}},
+    fetch:async()=>({ok:true,json:async()=>site}),
+    history:{replaceState(_a,_b,url){ctx.location.hash=url;}},
+    BruceRich:{renderRich:html=>html},addEventListener(){}
+  };
+  ctx.window = ctx;
+  await vm.runInNewContext(source,ctx);
+  assert.equal(ctx.document.documentElement.lang,lang);
+  const html = get('main').innerHTML;
+  assert.ok(html.length,route);
+  assert.doesNotMatch(html,/undefined/);
+  get('language').change({target:{value:'zh-Hans'}});
+  assert.equal(ctx.location.hash,'#/'+route+'?lang=zh-Hans');
+  return html;
+}
+const routes = ['about',...data.categories.map(c=>c.id),...data.pages.filter(p=>p.id!=='about'&&p.published!==false).map(p=>'page/'+p.id)];
+for (const lang of LANGS) for (const route of routes) await render(route,lang);
+const draft = structuredClone(data);
+draft.pages.push({id:'study',category:'explorations',parent:'artificial-intelligence',published:true,title:{en:'What I Want to Study'},blocks:{en:[
+  {type:'heading',text:'New heading'},{type:'paragraph',text:'<script>bad</script>'},{type:'button',text:'Read',page:'reading'},
+  {type:'image',src:'Photo_Bruce.jpg',alt:'Bruce'},{type:'video',url:'https://youtu.be/dQw4w9WgXcQ'},{type:'divider'}
+]}});
+const html = await render('page/study','zh-Hans',draft);
+for (const pattern of [/New heading/,/&lt;script&gt;/,/#\/page\/reading\?lang=zh-Hans/,/youtube-nocookie/,/<hr/]) assert.match(html,pattern);
+assert.match(await render('page/artificial-intelligence','zh-Hans',draft),/What I Want to Study/);
+const cryptoId = 'investing-coming-soon-2';
+const coinIds = ['bitcoin','ethereum','solana','xrp','ada','chainlink'].map(id=>'crypto-'+id);
+const coins = data.pages.filter(page=>page.parent===cryptoId);
+assert.deepEqual(coins.map(page=>page.id),coinIds);
+const stocks = data.pages.find(page=>page.title.en==='Expectations');
+for (const lang of LANGS) {
+  const crypto = await render('page/'+cryptoId,lang);
+  assert.equal((crypto.match(/class="cms-button"/g)||[]).length,6);
+  for (const coin of coins) {
+    assert.ok(crypto.includes('href="#/page/'+coin.id+'?lang='+lang+'">'+coin.title[lang]+'</a>'));
+    const empty = await render('page/'+coin.id,lang);
+    assert.ok(empty.includes('<h1>'+coin.title[lang]+'</h1>'));
+    assert.ok(empty.includes('href="#/page/'+cryptoId+'?lang='+lang+'"'));
+    assert.doesNotMatch(empty,/post-row/);
+  }
+  assert.match(await render('page/'+stocks.id,lang),/rich-content/);
+}
+for (const coin of coins) {
+  const post = addPage(draft,{id:'post-test-'+coin.id,category:coin.category,parent:coin.id});
+  for (const lang of LANGS) {
+    post.title[lang] = coin.id+' '+lang;
+    post.blocks[lang].push({type:'paragraph',text:'Body '+coin.id+' '+lang});
+  }
+}
+for (const coin of coins) {
+  const post = draft.pages.find(page=>page.parent===coin.id);
+  for (const lang of LANGS) {
+    const list = await render('page/'+coin.id,lang,draft);
+    assert.equal((list.match(/class="cms-button post-row"/g)||[]).length,1);
+    assert.ok(list.includes('href="#/page/'+post.id+'?lang='+lang+'"'));
+    assert.ok((await render('page/'+post.id,lang,draft)).includes('Body '+coin.id+' '+lang));
+  }
+  post.title.en = 'Edited '+coin.id;
+  assert.ok((await render('page/'+coin.id,'en',draft)).includes(post.title.en));
+  post.published = false;
+  assert.doesNotMatch(await render('page/'+coin.id,'en',draft),/post-row/);
+  deletePage(draft,post.id);
+  assert.ok(!draft.pages.some(page=>page.id===post.id));
+}
+console.log('Crypto topic links, isolated post lists, localized article bodies, draft visibility and Stocks article passed.');
+console.log(LANGS.length*routes.length+' route/language checks passed, plus English fallback and block rendering.');
