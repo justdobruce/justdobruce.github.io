@@ -1,13 +1,14 @@
 export const clone=value=>JSON.parse(JSON.stringify(value));
-export const languages=['en','ko','ja'];
+import {LANGS as languages} from './languages.js';
+export {languages};
 export const blockTypes=['heading','paragraph','intro','eyebrow','image','video','button','divider'];
-export function translated(object,key,lang,value){if(!languages.includes(lang))throw Error('Invalid language');if(typeof object[key]==='string')object[key]=Object.fromEntries(languages.map(l=>[l,object[key]]));object[key]??={};object[key][lang]=value;}
+export function translated(object,key,lang,value){if(!languages.includes(lang))throw Error('Invalid language');if(typeof object[key]==='string')object[key]={en:object[key]};object[key]??={};object[key][lang]=value;}
 export function editableBlocks(page,lang){page.blocks??={};if(!page.blocks[lang]?.length)page.blocks[lang]=clone(page.blocks.en||[]);return page.blocks[lang];}
 export function addPage(site,{id,category='',parent='',title='',lang='en'}){
   if(!/^[a-z0-9-]+$/.test(id)||site.pages.some(p=>p.id===id)||site.categories.some(c=>c.id===id))throw Error('Use a unique ID with lowercase letters, numbers and hyphens.');
   if(category&&!site.categories.some(c=>c.id===category))throw Error('Category not found');
   if(parent&&!site.pages.some(p=>p.id===parent))throw Error('Parent not found');
-  const page={id,title:{en:'',ko:'',ja:''},summary:{en:'',ko:'',ja:''},category,parent,order:Math.max(0,...site.pages.filter(p=>p.category===category&&p.parent===parent).map(p=>p.order||0))+1,published:true,blocks:{en:[],ko:[],ja:[]}};page.title[lang]=title;site.pages.push(page);return page;
+  const page={id,title:Object.fromEntries(languages.map(code=>[code,''])),summary:Object.fromEntries(languages.map(code=>[code,''])),category,parent,order:Math.max(0,...site.pages.filter(p=>p.category===category&&p.parent===parent).map(p=>p.order||0))+1,published:true,blocks:Object.fromEntries(languages.map(code=>[code,[]]))};page.title[lang]=title;site.pages.push(page);return page;
 }
 export function deletePage(site,id){if(id==='about')throw Error('About me cannot be deleted.');if(site.pages.some(p=>p.parent===id))throw Error('Move or remove child pages first.');if(site.pages.some(p=>languages.some(l=>(p.blocks?.[l]||[]).some(b=>b.type==='button'&&b.page===id))))throw Error('Remove buttons linking to this page first.');site.pages=site.pages.filter(p=>p.id!==id);}
 export function deleteCategory(site,id){if(site.pages.some(p=>p.category===id)||site.categories.some(c=>c.parent===id))throw Error('Move child pages and categories first.');site.categories=site.categories.filter(c=>c.id!==id);}
