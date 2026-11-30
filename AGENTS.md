@@ -10,6 +10,33 @@
 - The owner authorized a Cloudflare Worker on the Free plan for secure GitHub authentication and inline publishing. Keep Pages CMS available and compatible. No paid plan, payment method, or additional service may be introduced.
 - Do not present browser-only edits, contenteditable, hidden admin buttons, or localStorage changes as authenticated publishing.
 
+## Repository map
+
+| Path | Role |
+| --- | --- |
+| `index.html`, `styles.css`, `cms.js` | Static entry point, responsive layout and theme, and shared visitor and preview renderer. Routes use fragments such as `#/about?lang=ko` and `#/page/reading?lang=ja`. |
+| `site.json`, `.pages.yml`, `uploads/` | Published content and language variants, Pages CMS schema, and shared media. `CMS-BACKUP.json` records the original migration. |
+| `inline-editor.js`, `editor-core.js`, `editor-studio.js` | Browser login UI, editor operations, and authenticated post manager and rich-text composer. |
+| `translation.js` | On-device translation, per-field state, and manual translation locks. |
+| `render-source.js`, `richtext-source.js`, `build-editor.mjs`, `pnpm-lock.yaml`, `vendor/` | Sanitizer and rich-text bundle sources, dependency lockfile, build script, and checked-in bundles and licenses. |
+| `editor-server/worker.mjs`, `editor-server/wrangler.toml` | Cloudflare Worker authentication and repository writes. Worker deployment is separate from GitHub Pages. |
+| `CMS-GUIDE.md`, `EDITOR-GUIDE.md` | Owner instructions for Pages CMS and the on-site editor. |
+
+## Codex Cloud and mobile publishing
+
+- Use the current Codex Cloud environment for this repository with the owner's GitHub connection scoped to `justdobruce/justdobruce.github.io`. Use private environment access. GitHub's built-in connection supplies Git access. Keep Cloudflare Worker credentials out of the environment.
+- Start mobile tasks in ChatGPT → Codex using the published repository environment. Fetch `origin/main` at the start of each task and inspect its current content. Work from that commit on a task branch and keep work in Git if it needs to carry over to a new task.
+- Review the changes and test results in a pull request. Before merging, verify that `main` still matches the base you reviewed. If it moved, report the conflict and leave the concurrent edits intact. Merge into `main` only when publication is authorized. Verify the `pages build and deployment` run for the resulting `main` SHA in GitHub Actions and check the changed content or asset on the public site.
+- Publishing the Cloud environment makes its setup available to new tasks. GitHub Pages publishes the website after the change reaches `main`. Keep the existing branch-based Pages setup, Pages CMS, and on-site editor.
+- Use the existing ChatGPT plan's included Codex Cloud allowance. Stop if access or usage requires a plan upgrade, extra credits, metered charges, or a payment method.
+
+## Preview and checks
+
+- Serve the repository root with `python3 -m http.server 8000 --bind 127.0.0.1` and open `http://127.0.0.1:8000/`. Use HTTP so the renderer can fetch `site.json`. The committed `vendor/` bundles let the static site run without a dependency install or build.
+- For editor dependency or bundle changes, use Node.js 24 and pnpm 11. Install with `pnpm install --frozen-lockfile --ignore-scripts` and rebuild with `pnpm build`. Inspect the generated changes and bundled licenses.
+- Run `node check-translations.mjs` for the legacy source translations and `node --test editor-server/worker.test.mjs` for mocked Worker and editor checks. Report baseline failures separately. `cms-check.mjs` still assumes the migration snapshot had seven pages. Check the current site in a browser in all three languages, including a category and a detail route. Check responsive layout and both themes for UI changes.
+- Use public routes and mocked Worker tests for Cloud smoke checks. Verify real owner sign-in, authenticated draft saves and publication separately when those flows are in scope and appropriate access is available.
+
 ## Zero cost is mandatory
 - Initial setup, hosting, authentication, CMS, content storage, API usage, editing, uploads and ongoing operation must incur no additional charges.
 - Use existing GitHub Pages and Pages CMS within their free limits.
@@ -54,7 +81,7 @@
 - Restrict API writes to site.json and newly generated uploads/inline-* image/PDF paths, on main (publication) or editor-drafts (autosave) only. Never add arbitrary repository write endpoints.
 
 ## Rich editor and translation maintenance
-- editor-studio.js is the authenticated post manager/composer. TipTap MIT, DOMPurify and KaTeX are locally bundled in vendor; sources, pinned dependencies and build script are in inline-tools in the maintenance workspace.
+- editor-studio.js is the authenticated post manager/composer. TipTap MIT, DOMPurify and KaTeX are locally bundled in vendor; use the checked-in sources, lockfile, and build script at the repository root.
 - Rich text is a `richtext` block with canonical `html`, defined in .pages.yml. Always sanitize visitor rendering and preview. Never execute stored HTML or allow arbitrary iframes/scripts.
 - site.json on main is published content; the same schema on editor-drafts is the persistent draft, marked with _draftBase and _draftSavedAt. Draft saves must never update main or trigger Pages publication.
 - Check both main base and observed draft head before draft writes. Non-forced reference updates preserve concurrent drafts. Publishing a resumed draft copies only referenced validated upload blobs into main.
