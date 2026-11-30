@@ -1019,26 +1019,178 @@
       "blocks": {
         "en": [
           {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
+            "type": "button",
+            "text": "Bitcoin",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "Ethereum",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "Solana",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "XRP",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "ADA",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "Chainlink",
+            "page": "",
+            "url": "",
+            "newTab": false
           }
         ],
         "ko": [
           {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+            "type": "button",
+            "text": "비트코인",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "이더리움",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "솔라나",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "XRP",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "에이다",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "체인링크",
+            "page": "",
+            "url": "",
+            "newTab": false
           }
         ],
         "ja": [
           {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
+            "type": "button",
+            "text": "ビットコイン",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "イーサリアム",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "ソラナ",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "XRP",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "エイダ",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "チェーンリンク",
+            "page": "",
+            "url": "",
+            "newTab": false
           }
         ],
         "zh-Hans": [
           {
-            "type": "paragraph",
-            "text": "内容尚未添加。"
+            "type": "button",
+            "text": "比特币",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "以太坊",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "索拉纳",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "xrp",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "艾达",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "链环",
+            "page": "",
+            "url": "",
+            "newTab": false
           }
         ]
       },
@@ -1642,7 +1794,22 @@
     },
     "pages/investing-coming-soon-2/blocks": {
       "source": "en",
-      "hash": "fa587fd7"
+      "hash": "fa587fd7",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "91ae3807"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "91ae3807"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "91ae3807"
+        }
+      },
+      "locked": {}
     },
     "pages/reading-coming-soon-1/title": {
       "source": "en",
