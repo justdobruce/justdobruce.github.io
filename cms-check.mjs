@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
+import {addPage, deletePage} from './editor-core.js';
 import {LANGS, aboutLabels, localized, translationFields, translationIsCurrent, hasTranslation} from './languages.js';
 
 const read = path => fs.readFileSync(new URL(path,import.meta.url),'utf8');
@@ -54,4 +55,44 @@ draft.pages.push({id:'study',category:'explorations',parent:'artificial-intellig
 const html = await render('page/study','zh-Hans',draft);
 for (const pattern of [/New heading/,/&lt;script&gt;/,/#\/page\/reading\?lang=zh-Hans/,/youtube-nocookie/,/<hr/]) assert.match(html,pattern);
 assert.match(await render('page/artificial-intelligence','zh-Hans',draft),/What I Want to Study/);
+const cryptoId = 'investing-coming-soon-2';
+const coinIds = ['bitcoin','ethereum','solana','xrp','ada','chainlink'].map(id=>'crypto-'+id);
+const coins = data.pages.filter(page=>page.parent===cryptoId);
+assert.deepEqual(coins.map(page=>page.id),coinIds);
+const stocks = data.pages.find(page=>page.title.en==='Expectations');
+for (const lang of LANGS) {
+  const crypto = await render('page/'+cryptoId,lang);
+  assert.equal((crypto.match(/class="cms-button"/g)||[]).length,6);
+  for (const coin of coins) {
+    assert.ok(crypto.includes('href="#/page/'+coin.id+'?lang='+lang+'">'+coin.title[lang]+'</a>'));
+    const empty = await render('page/'+coin.id,lang);
+    assert.ok(empty.includes('<h1>'+coin.title[lang]+'</h1>'));
+    assert.ok(empty.includes('href="#/page/'+cryptoId+'?lang='+lang+'"'));
+    assert.doesNotMatch(empty,/post-row/);
+  }
+  assert.match(await render('page/'+stocks.id,lang),/rich-content/);
+}
+for (const coin of coins) {
+  const post = addPage(draft,{id:'post-test-'+coin.id,category:coin.category,parent:coin.id});
+  for (const lang of LANGS) {
+    post.title[lang] = coin.id+' '+lang;
+    post.blocks[lang].push({type:'paragraph',text:'Body '+coin.id+' '+lang});
+  }
+}
+for (const coin of coins) {
+  const post = draft.pages.find(page=>page.parent===coin.id);
+  for (const lang of LANGS) {
+    const list = await render('page/'+coin.id,lang,draft);
+    assert.equal((list.match(/class="cms-button post-row"/g)||[]).length,1);
+    assert.ok(list.includes('href="#/page/'+post.id+'?lang='+lang+'"'));
+    assert.ok((await render('page/'+post.id,lang,draft)).includes('Body '+coin.id+' '+lang));
+  }
+  post.title.en = 'Edited '+coin.id;
+  assert.ok((await render('page/'+coin.id,'en',draft)).includes(post.title.en));
+  post.published = false;
+  assert.doesNotMatch(await render('page/'+coin.id,'en',draft),/post-row/);
+  deletePage(draft,post.id);
+  assert.ok(!draft.pages.some(page=>page.id===post.id));
+}
+console.log('Crypto topic links, isolated post lists, localized article bodies, draft visibility and Stocks article passed.');
 console.log(LANGS.length*routes.length+' route/language checks passed, plus English fallback and block rendering.');
