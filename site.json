@@ -1306,7 +1306,7 @@
         "zh-Hans": [
           {
             "type": "richtext",
-            "html": "<img src=\"/uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"英伟达相关文章配图\"><p></p><p>2026 年 12 月，英伟达（NVIDIA）可能是一只颇值得关注的股票。</p>"
+            "html": "<p>Nvidia可能是2026年12月非常有趣的股票。</p>"
           }
         ]
       },
@@ -1349,7 +1349,7 @@
         "zh-Hans": [
           {
             "type": "richtext",
-            "html": "<p>想想章鱼是怎么做到的。</p><p>▶ https://youtu.be/ah8U0-fV6k8?si=IwdF7hw1vByYgAle</p><p></p>"
+            "html": "<p>想想章鱼</p><p></p>"
           }
         ]
       },
@@ -1713,9 +1713,8 @@
           "hash": "7e12f918"
         },
         "zh-Hans": {
-          "status": "failed",
-          "hash": "7e12f918",
-          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+          "status": "complete",
+          "hash": "7e12f918"
         }
       },
       "locked": {}
@@ -1737,9 +1736,8 @@
           "hash": "532f2185"
         },
         "zh-Hans": {
-          "status": "failed",
-          "hash": "532f2185",
-          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+          "status": "complete",
+          "hash": "532f2185"
         }
       },
       "locked": {}
