@@ -1017,185 +1017,88 @@
       "order": 1,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "button",
-            "text": "Bitcoin",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "Ethereum",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "Solana",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "XRP",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "ADA",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "Chainlink",
-            "page": "",
-            "url": "",
-            "newTab": false
-          }
-        ],
-        "ko": [
-          {
-            "type": "button",
-            "text": "비트코인",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "이더리움",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "솔라나",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "XRP",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "에이다",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "체인링크",
-            "page": "",
-            "url": "",
-            "newTab": false
-          }
-        ],
-        "ja": [
-          {
-            "type": "button",
-            "text": "ビットコイン",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "イーサリアム",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "ソラナ",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "XRP",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "エイダ",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "チェーンリンク",
-            "page": "",
-            "url": "",
-            "newTab": false
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "button",
-            "text": "比特币",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "以太坊",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "索拉纳",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "xrp",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "艾达",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "链环",
-            "page": "",
-            "url": "",
-            "newTab": false
-          }
-        ]
+        "en": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "crypto-bitcoin",
+      "title": {
+        "en": "Bitcoin"
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-2",
+      "order": 0,
+      "published": true,
+      "blocks": {
+        "en": []
+      }
+    },
+    {
+      "id": "crypto-ethereum",
+      "title": {
+        "en": "Ethereum"
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-2",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": []
+      }
+    },
+    {
+      "id": "crypto-solana",
+      "title": {
+        "en": "Solana"
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-2",
+      "order": 2,
+      "published": true,
+      "blocks": {
+        "en": []
+      }
+    },
+    {
+      "id": "crypto-xrp",
+      "title": {
+        "en": "XRP"
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-2",
+      "order": 3,
+      "published": true,
+      "blocks": {
+        "en": []
+      }
+    },
+    {
+      "id": "crypto-ada",
+      "title": {
+        "en": "ADA"
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-2",
+      "order": 4,
+      "published": true,
+      "blocks": {
+        "en": []
+      }
+    },
+    {
+      "id": "crypto-chainlink",
+      "title": {
+        "en": "Chainlink"
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-2",
+      "order": 5,
+      "published": true,
+      "blocks": {
+        "en": []
+      }
     },
     {
       "id": "reading-coming-soon-1",
@@ -1791,25 +1694,6 @@
     "pages/investing-coming-soon-2/summary": {
       "source": "en",
       "hash": "2695ecc0"
-    },
-    "pages/investing-coming-soon-2/blocks": {
-      "source": "en",
-      "hash": "fa587fd7",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "91ae3807"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "91ae3807"
-        },
-        "zh-Hans": {
-          "status": "complete",
-          "hash": "91ae3807"
-        }
-      },
-      "locked": {}
     },
     "pages/reading-coming-soon-1/title": {
       "source": "en",

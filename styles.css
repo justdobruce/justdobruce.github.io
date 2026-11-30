@@ -26,3 +26,7 @@
 .post-row .post-published{margin:0;font-size:.78rem}
 .post-list .editor-card-wrap .post-row{padding-right:56px}
 @media(max-width:560px){.post-list .cms-button.post-row{align-items:flex-start;flex-direction:column;justify-content:center}}
+
+.cards.crypto-topics{display:flex;flex-wrap:wrap;gap:8px}
+.crypto-topics .cms-button{white-space:nowrap}
+.crypto-topics .editor-card-wrap>.cms-button{padding-right:52px}
