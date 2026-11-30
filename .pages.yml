@@ -21,6 +21,11 @@
           "name": "ja",
           "type": "text",
           "label": "日本語"
+        },
+        {
+          "name": "zh-Hans",
+          "type": "text",
+          "label": "简体中文"
         }
       ]
     },
@@ -403,6 +408,11 @@
                 {
                   "name": "ja",
                   "label": "日本語ブロック",
+                  "component": "blocks"
+                },
+                {
+                  "name": "zh-Hans",
+                  "label": "简体中文内容块",
                   "component": "blocks"
                 }
               ]
