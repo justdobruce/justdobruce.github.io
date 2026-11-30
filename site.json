@@ -3,22 +3,26 @@
     "name": {
       "en": "Bruce",
       "ko": "브루스",
-      "ja": "ブルース"
+      "ja": "ブルース",
+      "zh-Hans": "Bruce"
     },
     "description": {
       "en": "Cool head, Warm Heart",
       "ko": "냉철한 머리, 따뜻한 마음",
-      "ja": "冷静な頭脳、温かい心"
+      "ja": "冷静な頭脳、温かい心",
+      "zh-Hans": "头脑冷静，内心温暖"
     },
     "location": {
       "en": "Sacheon, Republic of Korea",
       "ko": "대한민국 사천",
-      "ja": "大韓民国・サチョン"
+      "ja": "大韓民国・サチョン",
+      "zh-Hans": "韩国泗川"
     },
     "imageAlt": {
       "en": "Portrait of Bruce",
       "ko": "브루스의 프로필 사진",
-      "ja": "ブルースのプロフィール写真"
+      "ja": "ブルースのプロフィール写真",
+      "zh-Hans": "Bruce 的个人照片"
     },
     "image": "/uploads/IMG_6513.jpg",
     "links": {
@@ -34,12 +38,14 @@
       "title": {
         "en": "Explorations",
         "ko": "탐구 분야",
-        "ja": "探究分野"
+        "ja": "探究分野",
+        "zh-Hans": "探索"
       },
       "description": {
         "en": "Fascinating fields and possibilities for the future.",
         "ko": "지적 호기심을 자극하는 분야와 미래의 가능성.",
-        "ja": "知的好奇心を刺激する分野と未来の可能性。"
+        "ja": "知的好奇心を刺激する分野と未来の可能性。",
+        "zh-Hans": "探索引人入胜的领域与未来的可能性。"
       },
       "image": "technology.svg",
       "order": 0,
@@ -50,12 +56,14 @@
       "title": {
         "en": "Hobbies",
         "ko": "취미",
-        "ja": "趣味"
+        "ja": "趣味",
+        "zh-Hans": "爱好"
       },
       "description": {
         "en": "For the joy of it. Current and past pastimes.",
         "ko": "즐거움을 위한 시간. 지금과 지난날의 취미들.",
-        "ja": "楽しむための時間。今とこれまでの趣味。"
+        "ja": "楽しむための時間。今とこれまでの趣味。",
+        "zh-Hans": "纯粹为了乐趣。这里记录着我现在和过去的爱好。"
       },
       "image": "ceramics.svg",
       "order": 1,
@@ -68,7 +76,8 @@
       "title": {
         "en": "About me",
         "ko": "소개",
-        "ja": "私について"
+        "ja": "私について",
+        "zh-Hans": "关于我"
       },
       "order": 0,
       "published": true,
@@ -90,7 +99,7 @@
           },
           {
             "type": "intro",
-            "text": "안녕하세요, 저는Bruce. 내 웹사이트에 오신 것을 환영합니다! 나는 졸업했다SKKU2024년 학사와 함께 기계공학에서. 졸업 후 K에서 일하고 있습니다AI엔지니어로서. 업무 외에는 다양한 주제에 대해 자연스럽게 궁금합니다. 나는 당신과 나의 관심사를 공유하기 위해 이 웹사이트를 만들었습니다. 자유롭게 탐색하고 방문을 즐기십시오!"
+            "text": "안녕하세요, Bruce입니다. 제 홈페이지에 오신 것을 환영합니다!\n2024년 성균관대학교에서 기계공학 학사 학위를 취득했습니다.\n졸업 후 한국항공우주산업(KAI)에서 엔지니어로 근무하고 있습니다.\n업무 외에도 다양한 분야에 호기심과 관심을 가지고 있습니다.\n여러분과 저의 관심사를 공유하고자 이 홈페이지를 만들었습니다.\n편하게 둘러보시고 즐거운 시간 보내시길 바랍니다!"
           }
         ],
         "ja": [
@@ -100,7 +109,17 @@
           },
           {
             "type": "intro",
-            "text": "こんにちは、私ですBruce。 私のウェブサイトへようこそ！ を卒業しましたSKKU2024 年に理学士号を取得しました。 機械工学で。 卒業以来、私は K で働いていますAIエンジニアとして。 仕事以外では、幅広いトピックに自然に興味があります。 私はあなたと私の興味を共有するためにこのウェブサイトを作成しました。 気軽に探索して、あなたの訪問を楽しんでください!"
+            "text": "こんにちは、Bruceです。私のウェブサイトへようこそ！\n2024年に成均館大学で機械工学の学士号を取得しました。\n卒業後は、韓国航空宇宙産業（KAI）でエンジニアとして働いています。\n仕事以外でも、幅広い分野に好奇心と関心を持っています。\n自分の関心事を皆さんと共有するために、このウェブサイトを作りました。\nどうぞご自由にご覧いただき、楽しい時間をお過ごしください！"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "eyebrow",
+            "text": "关于我"
+          },
+          {
+            "type": "intro",
+            "text": "你好，我是 Bruce。欢迎来到我的网站！\n我于 2024 年毕业于成均馆大学（SKKU），获得机械工程理学学士学位。\n毕业后，我一直在韩国航空宇宙产业（KAI）担任工程师。\n工作之余，我对许多不同的领域都很好奇。\n我创建这个网站，希望和大家分享我的兴趣。\n欢迎随意浏览，祝你逛得愉快！"
           }
         ]
       },
@@ -112,14 +131,16 @@
       "title": {
         "en": "AI",
         "ko": "인공지능 (AI)",
-        "ja": "人工知能（AI）"
+        "ja": "人工知能（AI）",
+        "zh-Hans": "人工智能（AI）"
       },
       "summary": {
         "en": "Physical AI, Agentic AI, Artificial General Intelligence (AGI)",
         "ko": "피지컬 AI, 에이전틱 AI, 범용 인공지능",
-        "ja": "フィジカルAI, エージェンティックAI, 汎用人工知能（AGI)"
+        "ja": "フィジカルAI, エージェンティックAI, 汎用人工知能（AGI)",
+        "zh-Hans": "物理人工智能、智能体式人工智能、通用人工智能（AGI）"
       },
-      "image": "technology.svg",
+      "image": "/uploads/AI-1.jpg",
       "category": "explorations",
       "order": 0,
       "published": true,
@@ -141,6 +162,12 @@
             "type": "intro",
             "text": "フィジカルAI, エージェンティックAI, 汎用人工知能（AGI)"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "intro",
+            "text": "物理人工智能、智能体式人工智能、通用人工智能（AGI）"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -151,14 +178,16 @@
       "title": {
         "en": "Bio-Engineering",
         "ko": "바이오 엔지니어링",
-        "ja": "バイオエンジニアリング"
+        "ja": "バイオエンジニアリング",
+        "zh-Hans": "生物工程"
       },
       "summary": {
         "en": "Soft Robotics, Brain-Computer Interface (BCI), Organoid Computing",
         "ko": "소프트 로보틱스, 뇌-컴퓨터 인터페이스 (BCI), 오가노이드 컴퓨팅",
-        "ja": "ソフトロボティクス, ブレイン・コンピュータ・インタフェース (BCI), オルガノイド・コンピューティング"
+        "ja": "ソフトロボティクス, ブレイン・コンピュータ・インタフェース (BCI), オルガノイド・コンピューティング",
+        "zh-Hans": "软体机器人、脑机接口（BCI）、类器官计算"
       },
-      "image": "technology.svg",
+      "image": "/uploads/Bio-Engineering.jpeg",
       "category": "explorations",
       "order": 1,
       "published": true,
@@ -180,6 +209,12 @@
             "type": "intro",
             "text": "ソフトロボティクス, ブレイン・コンピュータ・インタフェース (BCI), オルガノイド・コンピューティング"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "intro",
+            "text": "软体机器人、脑机接口（BCI）、类器官计算"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -190,14 +225,16 @@
       "title": {
         "en": "Quantum Computing",
         "ko": "양자컴퓨팅",
-        "ja": "量子コンピューティング"
+        "ja": "量子コンピューティング",
+        "zh-Hans": "量子计算"
       },
       "summary": {
         "en": "Quantum Algorithms, Quantum Hardware, Quantum Simulation",
         "ko": "양자 알고리즘, 양자 하드웨어, 양자 시뮬레이션",
-        "ja": "量子アルゴリズム, 量子ハードウェア, 量子シミュレーション"
+        "ja": "量子アルゴリズム, 量子ハードウェア, 量子シミュレーション",
+        "zh-Hans": "量子算法、量子硬件、量子模拟"
       },
-      "image": "technology.svg",
+      "image": "/uploads/Quantum Computing.jpg",
       "category": "explorations",
       "order": 2,
       "published": true,
@@ -219,6 +256,12 @@
             "type": "intro",
             "text": "量子アルゴリズム, 量子ハードウェア, 量子シミュレーション"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "intro",
+            "text": "量子算法、量子硬件、量子模拟"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -229,14 +272,16 @@
       "title": {
         "en": "Sports",
         "ko": "스포츠",
-        "ja": "スポーツ"
+        "ja": "スポーツ",
+        "zh-Hans": "体育运动"
       },
       "summary": {
         "en": "Football, F1, Golf",
         "ko": "축구, F1, 골프",
-        "ja": "サッカー、F1、ゴルフ"
+        "ja": "サッカー、F1、ゴルフ",
+        "zh-Hans": "足球、F1、高尔夫"
       },
-      "image": "hiking.svg",
+      "image": "/uploads/Sports.jpg",
       "category": "hobbies",
       "order": 1,
       "published": true,
@@ -258,6 +303,12 @@
             "type": "intro",
             "text": "サッカー、F1、ゴルフ"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "intro",
+            "text": "足球、F1、高尔夫"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -268,14 +319,16 @@
       "title": {
         "en": "Investing",
         "ko": "투자",
-        "ja": "投資"
+        "ja": "投資",
+        "zh-Hans": "投资"
       },
       "summary": {
-        "en": "Stocks, Crypto, Risk Management",
-        "ko": "주식, 암호화, 위험 관리",
-        "ja": "株式、暗号、リスク管理"
+        "en": "Stocks, Crypto",
+        "ko": "주식, 암호화",
+        "ja": "株式、暗号",
+        "zh-Hans": "股票、加密资产"
       },
-      "image": "investing.svg",
+      "image": "/uploads/Investing.jpg",
       "category": "hobbies",
       "order": 4,
       "published": true,
@@ -297,6 +350,12 @@
             "type": "richtext",
             "html": "<p>株式、仮想資産</p>"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p>股票、加密资产</p>"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -308,14 +367,16 @@
       "title": {
         "en": "Reading",
         "ko": "독서",
-        "ja": "読書"
+        "ja": "読書",
+        "zh-Hans": "阅读"
       },
       "summary": {
         "en": "Business & Finance, Humanities & Liberal Arts, Science & Engineering",
         "ko": "경영·금융, 인문학·교양, 과학·공학",
-        "ja": "ビジネス・金融、人文・教養、科学・工学"
+        "ja": "ビジネス・金融、人文・教養、科学・工学",
+        "zh-Hans": "商业与金融、人文与通识、科学与工程"
       },
-      "image": "reading.svg",
+      "image": "/uploads/Reading-1.jpg",
       "category": "hobbies",
       "order": 5,
       "published": true,
@@ -337,6 +398,12 @@
             "type": "intro",
             "text": "ビジネス・金融、人文・教養、科学・工学"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "intro",
+            "text": "工程"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -347,12 +414,14 @@
       "title": {
         "en": "Physical AI",
         "ko": "피지컬 AI",
-        "ja": "フィジカルAI"
+        "ja": "フィジカルAI",
+        "zh-Hans": "物理人工智能"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "explorations",
       "parent": "artificial-intelligence",
@@ -375,6 +444,12 @@
           {
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
           }
         ]
       },
@@ -386,12 +461,14 @@
       "title": {
         "en": "Agentic AI",
         "ko": "에이전틱 AI",
-        "ja": "エージェンティックAI"
+        "ja": "エージェンティックAI",
+        "zh-Hans": "智能体式人工智能"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "explorations",
       "parent": "artificial-intelligence",
@@ -414,6 +491,12 @@
           {
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
           }
         ]
       },
@@ -425,12 +508,14 @@
       "title": {
         "en": "Artificial General Intelligence (AGI)",
         "ko": "범용 인공지능 (AGI)",
-        "ja": "汎用人工知能（AGI）"
+        "ja": "汎用人工知能（AGI）",
+        "zh-Hans": "通用人工智能（AGI）"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "explorations",
       "parent": "artificial-intelligence",
@@ -454,6 +539,12 @@
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -464,24 +555,20 @@
       "title": {
         "en": "Soft Robotics",
         "ko": "소프트 로보틱스",
-        "ja": "ソフトロボティクス"
+        "ja": "ソフトロボティクス",
+        "zh-Hans": "软体机器人"
       },
       "summary": {
         "en": "Soft Robotics",
         "ko": "소프트 로보틱스",
-        "ja": "ソフトロボティクス"
+        "ja": "ソフトロボティクス",
+        "zh-Hans": "软体机器人"
       },
       "category": "explorations",
       "parent": "bio-engineering",
       "order": 0,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Bio-Inspired Robots"
-          }
-        ],
         "ko": [
           {
             "type": "paragraph",
@@ -492,6 +579,18 @@
           {
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ],
+        "en": [
+          {
+            "type": "paragraph",
+            "text": "Placeholder: content has not been added yet."
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
           }
         ]
       },
@@ -503,12 +602,14 @@
       "title": {
         "en": "Brain-Computer Interface (BCI)",
         "ko": "뇌-컴퓨터 인터페이스 (BCI)",
-        "ja": "ブレイン・コンピュータ・インタフェース (BCI)"
+        "ja": "ブレイン・コンピュータ・インタフェース (BCI)",
+        "zh-Hans": "脑机接口（BCI）"
       },
       "summary": {
         "en": "Brain-Computer Interface (BCI)",
         "ko": "뇌-컴퓨터 인터페이스 (BCI)",
-        "ja": "ブレイン・コンピュータ・インタフェース (BCI)"
+        "ja": "ブレイン・コンピュータ・インタフェース (BCI)",
+        "zh-Hans": "脑机接口（BCI）"
       },
       "category": "explorations",
       "parent": "bio-engineering",
@@ -531,6 +632,12 @@
           {
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
           }
         ]
       },
@@ -542,12 +649,14 @@
       "title": {
         "en": "Organoid Computing",
         "ko": "오가노이드 컴퓨팅",
-        "ja": "オルガノイド・コンピューティング"
+        "ja": "オルガノイド・コンピューティング",
+        "zh-Hans": "类器官计算"
       },
       "summary": {
         "en": "Organoid Computing",
         "ko": "오가노이드 컴퓨팅",
-        "ja": "オルガノイド・コンピューティング"
+        "ja": "オルガノイド・コンピューティング",
+        "zh-Hans": "类器官计算"
       },
       "category": "explorations",
       "parent": "bio-engineering",
@@ -571,6 +680,12 @@
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -581,12 +696,14 @@
       "title": {
         "en": "Quantum Algorithms",
         "ko": "양자 알고리즘",
-        "ja": "量子アルゴリズム"
+        "ja": "量子アルゴリズム",
+        "zh-Hans": "量子算法"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "explorations",
       "parent": "quantum-computing",
@@ -609,6 +726,12 @@
           {
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
           }
         ]
       },
@@ -620,12 +743,14 @@
       "title": {
         "en": "Quantum Hardware",
         "ko": "양자 하드웨어",
-        "ja": "量子ハードウェア"
+        "ja": "量子ハードウェア",
+        "zh-Hans": "量子硬件"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "explorations",
       "parent": "quantum-computing",
@@ -648,6 +773,12 @@
           {
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
           }
         ]
       },
@@ -659,12 +790,14 @@
       "title": {
         "en": "Quantum Simulation",
         "ko": "양자 시뮬레이션",
-        "ja": "量子シミュレーション"
+        "ja": "量子シミュレーション",
+        "zh-Hans": "量子模拟"
       },
       "summary": {
         "en": "Quantum Simulation",
         "ko": "양자 시뮬레이션",
-        "ja": "量子シミュレーション"
+        "ja": "量子シミュレーション",
+        "zh-Hans": "量子模拟"
       },
       "category": "explorations",
       "parent": "quantum-computing",
@@ -688,6 +821,12 @@
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -698,12 +837,14 @@
       "title": {
         "en": "Football",
         "ko": "축구",
-        "ja": "サッカー"
+        "ja": "サッカー",
+        "zh-Hans": "足球"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "hobbies",
       "parent": "sports",
@@ -726,6 +867,12 @@
           {
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
           }
         ]
       },
@@ -737,12 +884,14 @@
       "title": {
         "en": "F1",
         "ko": "F1",
-        "ja": "F1"
+        "ja": "F1",
+        "zh-Hans": "F1"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "hobbies",
       "parent": "sports",
@@ -765,6 +914,12 @@
           {
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
           }
         ]
       },
@@ -776,12 +931,14 @@
       "title": {
         "en": "Golf",
         "ko": "골프",
-        "ja": "ゴルフ"
+        "ja": "ゴルフ",
+        "zh-Hans": "高尔夫"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "hobbies",
       "parent": "sports",
@@ -805,6 +962,12 @@
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -815,36 +978,39 @@
       "title": {
         "en": "Stocks",
         "ko": "주식",
-        "ja": "株式"
+        "ja": "株式",
+        "zh-Hans": "股票"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "hobbies",
       "parent": "investing",
       "order": 0,
       "published": true,
+      "createdAt": "2026-11-29",
+      "updatedAt": "2026-11-29",
       "blocks": {
         "en": [],
-        "ko": [],
-        "ja": []
-      },
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
+        "zh-Hans": []
+      }
     },
     {
       "id": "investing-coming-soon-2",
       "title": {
         "en": "Crypto",
         "ko": "가상자산",
-        "ja": "暗号資産"
+        "ja": "暗号資産",
+        "zh-Hans": "加密资产"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "hobbies",
       "parent": "investing",
@@ -853,20 +1019,178 @@
       "blocks": {
         "en": [
           {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
+            "type": "button",
+            "text": "Bitcoin",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "Ethereum",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "Solana",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "XRP",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "ADA",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "Chainlink",
+            "page": "",
+            "url": "",
+            "newTab": false
           }
         ],
         "ko": [
           {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
+            "type": "button",
+            "text": "비트코인",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "이더리움",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "솔라나",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "XRP",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "에이다",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "체인링크",
+            "page": "",
+            "url": "",
+            "newTab": false
           }
         ],
         "ja": [
           {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
+            "type": "button",
+            "text": "ビットコイン",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "イーサリアム",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "ソラナ",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "XRP",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "エイダ",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "チェーンリンク",
+            "page": "",
+            "url": "",
+            "newTab": false
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "button",
+            "text": "比特币",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "以太坊",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "索拉纳",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "xrp",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "艾达",
+            "page": "",
+            "url": "",
+            "newTab": false
+          },
+          {
+            "type": "button",
+            "text": "链环",
+            "page": "",
+            "url": "",
+            "newTab": false
           }
         ]
       },
@@ -878,12 +1202,14 @@
       "title": {
         "en": "Business & Finance",
         "ko": "경영·금융",
-        "ja": "ビジネス・金融"
+        "ja": "ビジネス・金融",
+        "zh-Hans": "商业与金融"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "hobbies",
       "parent": "reading",
@@ -907,6 +1233,12 @@
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -917,12 +1249,14 @@
       "title": {
         "en": "Humanities & Liberal Arts",
         "ko": "인문학·교양",
-        "ja": "人文・教養"
+        "ja": "人文・教養",
+        "zh-Hans": "人文与通识"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "hobbies",
       "parent": "reading",
@@ -946,6 +1280,12 @@
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -956,12 +1296,14 @@
       "title": {
         "en": "Science & Engineering",
         "ko": "과학·공학",
-        "ja": "科学・工学"
+        "ja": "科学・工学",
+        "zh-Hans": "科学与工程"
       },
       "summary": {
         "en": "Content coming soon.",
         "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。"
+        "ja": "内容は準備中です。",
+        "zh-Hans": "内容将在之后更新。"
       },
       "category": "hobbies",
       "parent": "reading",
@@ -985,6 +1327,12 @@
             "type": "paragraph",
             "text": "仮の内容：まだ内容は追加されていません。"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "paragraph",
+            "text": "内容尚未添加。"
+          }
         ]
       },
       "createdAt": "2026-11-29",
@@ -992,11 +1340,11 @@
     },
     {
       "id": "post-2e83e1a6-fb51-4835-a881-464d1ecd3af6",
-      "publishedAt": "2026-11-29T14:29:22Z",
       "title": {
         "en": "Bargain Sale Season",
         "ko": "할인 판매 시즌",
-        "ja": "バーゲンセールシーズン"
+        "ja": "バーゲンセールシーズン",
+        "zh-Hans": "打折季"
       },
       "category": "hobbies",
       "parent": "investing-coming-soon-1",
@@ -1020,8 +1368,15 @@
             "type": "richtext",
             "html": "<p>株を買う時が来たと思います。</p>"
           }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p>我觉得现在是买入股票的时候了。</p>"
+          }
         ]
       },
+      "publishedAt": "2026-11-29T14:29:22Z",
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29",
       "draftState": "published"
@@ -1031,195 +1386,534 @@
       "title": {
         "en": "Review Portfolio",
         "ko": "포트폴리오 검토",
-        "ja": "ポートフォリオを確認してください"
-      },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
+        "ja": "ポートフォリオを確認してください",
+        "zh-Hans": "审视投资组合"
       },
       "category": "hobbies",
       "parent": "investing-coming-soon-1",
       "order": 2,
       "published": true,
-      "createdAt": "2026-11-29T14:47:45.467Z",
       "blocks": {
         "en": [
           {
             "type": "richtext",
-            "html": "<p>Rebalancing it until you could handle risk</p>"
+            "html": "<p>Rebalancing it until you could handle risk!</p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>위험을 처리할 수 있을 때까지 균형을 조정합니다</p>"
+            "html": "<p>위험을 처리할 수 있을 때까지 균형을 조정하십시오!</p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p>リスクを処理できるようになるまで、バランスを取り直してください</p>"
+            "html": "<p>リスクを処理できるようになるまで、バランスを取り直してください。</p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p>调整投资组合，直到风险降到自己能够承受的水平！</p>"
           }
         ]
       },
-      "draftState": "published",
-      "updatedAt": "2026-11-29T14:50:36.054Z",
-      "publishedAt": "2026-11-29T14:48:31.442Z"
+      "publishedAt": "2026-11-29T14:48:31.442Z",
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "draftState": "published"
     },
     {
       "id": "post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5",
       "title": {
         "en": "Expectations",
-        "ko": "테스트",
-        "ja": "テスト"
-      },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": ""
+        "ko": "기대",
+        "ja": "期待",
+        "zh-Hans": "市场预期"
       },
       "category": "hobbies",
       "parent": "investing-coming-soon-1",
       "order": 3,
       "published": true,
-      "createdAt": "2026-11-29T14:52:17.267Z",
       "blocks": {
         "en": [
           {
             "type": "richtext",
-            "html": "<img src=\"uploads/inline-471599af-d8fc-4788-b880-429a4b27f381.png\" alt=\"image.png\" class=\"photo-align-center\"><p></p><p>Nvidia might be pretty interesting stock on December, 2026. </p>"
+            "html": "<p>Nvidia might be a pretty interesting stock in December 2026.</p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>하이</p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"이미지.png\" width=\"301\" height=\"187\"><p></p><p>안녕</p><p></p>"
+            "html": "<p>NVIDIA는 2026년 12월에 꽤 흥미로운 주식이 될 것입니다.</p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p>こんにちは</p><img src=\"uploads/inline-1168baca-588c-4a4c-bf7e-d0ef438515b6.png\" alt=\"image.png\" width=\"301\" height=\"187\"><p></p><p>バイ</p><p></p>"
+            "html": "<p>NVIDIA は 2026 年 12 月の非常に興味深い株になるかもしれません。</p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p>Nvidia可能是2026年12月非常有趣的股票。</p>"
           }
         ]
       },
-      "draftState": "draft",
-      "updatedAt": "2026-11-29T15:14:33.233Z",
-      "publishedAt": "2026-11-29T14:54:01.168Z"
+      "publishedAt": "2026-11-29T14:54:01.168Z",
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30T12:28:55.480Z",
+      "draftState": "published"
+    },
+    {
+      "id": "post-125a00aa-1cf6-4531-9c8a-7d9782a57b2c",
+      "title": {
+        "en": "Dexterous Manipulation",
+        "ko": "손재주 조작",
+        "ja": "器用な操作",
+        "zh-Hans": "灵巧操作"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering-coming-soon-1",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>Think about Octopus</p><p></p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>문어에 대해 생각해보십시오</p><p></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>タコについて考えてみてください</p><p></p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p>想想章鱼</p><p></p>"
+          }
+        ]
+      },
+      "publishedAt": "2026-11-29T15:27:44.993Z",
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30T12:23:07.436Z",
+      "draftState": "published"
     }
   ],
+  "ui": {
+    "about": {
+      "en": "About me",
+      "ko": "소개",
+      "ja": "私について",
+      "zh-Hans": "关于我"
+    }
+  },
   "translationState": {
-    "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/title": {
+    "profile/name": {
       "source": "en",
+      "hash": "570d3de2"
+    },
+    "profile/description": {
+      "source": "en",
+      "hash": "9871e8b3"
+    },
+    "profile/location": {
+      "source": "en",
+      "hash": "a3c8796b"
+    },
+    "profile/imageAlt": {
+      "source": "en",
+      "hash": "28c0525a"
+    },
+    "categories/explorations/title": {
+      "source": "en",
+      "hash": "eda496ab"
+    },
+    "categories/explorations/description": {
+      "source": "en",
+      "hash": "78a6c1e"
+    },
+    "categories/hobbies/title": {
+      "source": "en",
+      "hash": "6c3134b7"
+    },
+    "categories/hobbies/description": {
+      "source": "en",
+      "hash": "72fa3a8d"
+    },
+    "pages/about/title": {
+      "source": "en",
+      "hash": "be21796"
+    },
+    "pages/about/blocks": {
+      "source": "en",
+      "hash": "b15671"
+    },
+    "pages/artificial-intelligence/title": {
+      "source": "en",
+      "hash": "bf8c4c27"
+    },
+    "pages/artificial-intelligence/summary": {
+      "source": "en",
+      "hash": "cb3bc302"
+    },
+    "pages/artificial-intelligence/blocks": {
+      "source": "en",
+      "hash": "d33ecefb"
+    },
+    "pages/bio-engineering/title": {
+      "source": "en",
+      "hash": "381f16ef"
+    },
+    "pages/bio-engineering/summary": {
+      "source": "en",
+      "hash": "a7c4c13b"
+    },
+    "pages/bio-engineering/blocks": {
+      "source": "en",
+      "hash": "e756d81c"
+    },
+    "pages/quantum-computing/title": {
+      "source": "en",
+      "hash": "7a7fd0fa"
+    },
+    "pages/quantum-computing/summary": {
+      "source": "en",
+      "hash": "7ef77653"
+    },
+    "pages/quantum-computing/blocks": {
+      "source": "en",
+      "hash": "264db816"
+    },
+    "pages/sports/title": {
+      "source": "en",
+      "hash": "1475d788"
+    },
+    "pages/sports/summary": {
+      "source": "en",
+      "hash": "432f3bc5"
+    },
+    "pages/sports/blocks": {
+      "source": "en",
+      "hash": "8f8fd724"
+    },
+    "pages/investing/title": {
+      "source": "en",
+      "hash": "29a21296"
+    },
+    "pages/investing/summary": {
+      "source": "en",
+      "hash": "de67ebbb"
+    },
+    "pages/investing/blocks": {
+      "source": "en",
+      "hash": "1a244efe"
+    },
+    "pages/reading/title": {
+      "source": "en",
+      "hash": "773b3edb"
+    },
+    "pages/reading/summary": {
+      "source": "en",
+      "hash": "c5bc88bc"
+    },
+    "pages/reading/blocks": {
+      "source": "en",
+      "hash": "ff6c6e09"
+    },
+    "pages/physical-ai/title": {
+      "source": "en",
+      "hash": "85811a24"
+    },
+    "pages/physical-ai/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/physical-ai/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/agentic-ai/title": {
+      "source": "en",
+      "hash": "9f59b17a"
+    },
+    "pages/agentic-ai/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/agentic-ai/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/artificial-general-intelligence/title": {
+      "source": "en",
+      "hash": "35c3d110"
+    },
+    "pages/artificial-general-intelligence/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/artificial-general-intelligence/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/bio-engineering-coming-soon-1/title": {
+      "source": "en",
+      "hash": "d9482840"
+    },
+    "pages/bio-engineering-coming-soon-1/summary": {
+      "source": "en",
+      "hash": "d9482840"
+    },
+    "pages/bio-engineering-coming-soon-1/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/bio-engineering-coming-soon-2/title": {
+      "source": "en",
+      "hash": "ee342a71"
+    },
+    "pages/bio-engineering-coming-soon-2/summary": {
+      "source": "en",
+      "hash": "ee342a71"
+    },
+    "pages/bio-engineering-coming-soon-2/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/bio-engineering-coming-soon-3/title": {
+      "source": "en",
+      "hash": "a37c6f2"
+    },
+    "pages/bio-engineering-coming-soon-3/summary": {
+      "source": "en",
+      "hash": "a37c6f2"
+    },
+    "pages/bio-engineering-coming-soon-3/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/quantum-computing-coming-soon-1/title": {
+      "source": "en",
+      "hash": "f8b6d026"
+    },
+    "pages/quantum-computing-coming-soon-1/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/quantum-computing-coming-soon-1/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/quantum-computing-coming-soon-2/title": {
+      "source": "en",
+      "hash": "e4036570"
+    },
+    "pages/quantum-computing-coming-soon-2/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/quantum-computing-coming-soon-2/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/quantum-computing-coming-soon-3/title": {
+      "source": "en",
+      "hash": "2b1566a1"
+    },
+    "pages/quantum-computing-coming-soon-3/summary": {
+      "source": "en",
+      "hash": "2b1566a1"
+    },
+    "pages/quantum-computing-coming-soon-3/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/sports-coming-soon-1/title": {
+      "source": "en",
+      "hash": "b2c21dee"
+    },
+    "pages/sports-coming-soon-1/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/sports-coming-soon-1/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/sports-coming-soon-2/title": {
+      "source": "en",
+      "hash": "497abe6e"
+    },
+    "pages/sports-coming-soon-2/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/sports-coming-soon-2/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/sports-coming-soon-3/title": {
+      "source": "en",
+      "hash": "b4ee0341"
+    },
+    "pages/sports-coming-soon-3/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/sports-coming-soon-3/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/investing-coming-soon-1/title": {
+      "source": "en",
+      "hash": "e55638d0"
+    },
+    "pages/investing-coming-soon-1/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/investing-coming-soon-2/title": {
+      "source": "en",
+      "hash": "95f905b6"
+    },
+    "pages/investing-coming-soon-2/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/investing-coming-soon-2/blocks": {
+      "source": "en",
+      "hash": "fa587fd7",
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "e04a7a31"
+          "hash": "91ae3807"
         },
         "ja": {
           "status": "complete",
-          "hash": "e04a7a31"
+          "hash": "91ae3807"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "91ae3807"
         }
       },
-      "locked": {},
+      "locked": {}
+    },
+    "pages/reading-coming-soon-1/title": {
+      "source": "en",
+      "hash": "9bd3ed03"
+    },
+    "pages/reading-coming-soon-1/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/reading-coming-soon-1/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/reading-coming-soon-2/title": {
+      "source": "en",
+      "hash": "8aa77b39"
+    },
+    "pages/reading-coming-soon-2/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/reading-coming-soon-2/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/reading-coming-soon-3/title": {
+      "source": "en",
+      "hash": "f4fcc94a"
+    },
+    "pages/reading-coming-soon-3/summary": {
+      "source": "en",
+      "hash": "2695ecc0"
+    },
+    "pages/reading-coming-soon-3/blocks": {
+      "source": "en",
+      "hash": "fa587fd7"
+    },
+    "pages/post-2e83e1a6-fb51-4835-a881-464d1ecd3af6/title": {
+      "source": "en",
+      "hash": "4983d11"
+    },
+    "pages/post-2e83e1a6-fb51-4835-a881-464d1ecd3af6/blocks": {
+      "source": "en",
+      "hash": "c03ff085"
+    },
+    "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/title": {
+      "source": "en",
       "hash": "e04a7a31"
     },
     "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/blocks": {
       "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "39eb041e"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "39eb041e"
-        }
-      },
-      "locked": {},
-      "hash": "39eb041e"
-    },
-    "pages/investing-coming-soon-1/blocks": {
-      "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "741638a5"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "741638a5"
-        }
-      },
-      "locked": {},
-      "hash": "741638a5"
+      "hash": "a6cf2cc1"
     },
     "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/title": {
       "source": "en",
-      "targets": {
-        "ko": {
-          "status": "failed",
-          "hash": "1210c4c0",
-          "error": "번역 미활성화 / Translation is not enabled."
-        },
-        "ja": {
-          "status": "failed",
-          "hash": "1210c4c0",
-          "error": "번역 미활성화 / Translation is not enabled."
-        }
-      },
-      "locked": {},
       "hash": "1210c4c0"
     },
     "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/blocks": {
       "source": "en",
+      "hash": "97c716a1",
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "4e544590",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "7e12f918"
         },
         "ja": {
-          "status": "failed",
-          "hash": "4e544590",
-          "error": "번역 미활성화 / Translation is not enabled."
+          "status": "complete",
+          "hash": "7e12f918"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "7e12f918"
         }
       },
-      "locked": {},
-      "hash": "4e544590"
+      "locked": {}
     },
-    "pages/post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a/title": {
+    "pages/post-125a00aa-1cf6-4531-9c8a-7d9782a57b2c/title": {
       "source": "en",
-      "targets": {
-        "ko": {
-          "status": "complete",
-          "hash": "d3a93f25"
-        },
-        "ja": {
-          "status": "complete",
-          "hash": "d3a93f25"
-        }
-      },
-      "locked": {},
-      "hash": "d3a93f25"
+      "hash": "ca3b6b43"
     },
-    "pages/post-6f1afcdb-26ec-49b1-a281-cbb8de12d21a/blocks": {
+    "pages/post-125a00aa-1cf6-4531-9c8a-7d9782a57b2c/blocks": {
       "source": "en",
+      "hash": "e974b9d3",
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "1a060688"
+          "hash": "532f2185"
         },
         "ja": {
           "status": "complete",
-          "hash": "1a060688"
+          "hash": "532f2185"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "532f2185"
         }
       },
-      "locked": {},
-      "hash": "1a060688"
+      "locked": {}
+    },
+    "ui/about": {
+      "source": "en",
+      "hash": "be21796"
     }
   },
-  "_draftBase": "50ee97c6cd5496376c7d2ff692ce726353b4164f",
-  "_draftSavedAt": "2026-11-29T15:15:09.013Z"
+  "_draftBase": "84acad4092ba41dd15ceaeefecf5658125465b33",
+  "_draftSavedAt": "2026-11-30T12:36:30.108Z"
 }
