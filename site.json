@@ -1144,211 +1144,6 @@
       }
     },
     {
-      "id": "investing-coming-soon-2",
-      "title": {
-        "en": "Crypto",
-        "ko": "가상자산",
-        "ja": "暗号資産",
-        "zh-Hans": "加密资产"
-      },
-      "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。",
-        "zh-Hans": "内容将在之后更新。"
-      },
-      "category": "hobbies",
-      "parent": "investing",
-      "order": 1,
-      "published": true,
-      "blocks": {
-        "en": [
-          {
-            "type": "button",
-            "text": "Bitcoin",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "Ethereum",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "Solana",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "XRP",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "ADA",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "Chainlink",
-            "page": "",
-            "url": "",
-            "newTab": false
-          }
-        ],
-        "ko": [
-          {
-            "type": "button",
-            "text": "비트코인",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "이더리움",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "솔라나",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "XRP",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "에이다",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "체인링크",
-            "page": "",
-            "url": "",
-            "newTab": false
-          }
-        ],
-        "ja": [
-          {
-            "type": "button",
-            "text": "ビットコイン",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "イーサリアム",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "ソラナ",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "XRP",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "エイダ",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "チェーンリンク",
-            "page": "",
-            "url": "",
-            "newTab": false
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "button",
-            "text": "比特币",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "以太坊",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "索拉纳",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "xrp",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "艾达",
-            "page": "",
-            "url": "",
-            "newTab": false
-          },
-          {
-            "type": "button",
-            "text": "链环",
-            "page": "",
-            "url": "",
-            "newTab": false
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "paragraph",
-            "text": "内容尚未添加。"
-          }
-        ]
-      },
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
-    },
-    {
       "id": "reading-coming-soon-2",
       "title": {
         "en": "Humanities & Liberal Arts",
@@ -1471,12 +1266,6 @@
           {
             "type": "richtext",
             "html": "<p>株を買う時が来たと思います。</p>"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "richtext",
-            "html": "<p>我觉得现在是买入股票的时候了。</p>"
           }
         ],
         "zh-Hans": [
@@ -1619,6 +1408,55 @@
       "createdAt": "2026-11-30",
       "updatedAt": "2026-11-30T12:23:07.436Z",
       "draftState": "published"
+    },
+    {
+      "id": "post-6109a612-e6a8-457d-a9f3-eb33c9904460",
+      "title": {
+        "en": "What is Bitcoin?",
+        "ko": "비트코인이란?",
+        "ja": "ビットコインとは何ですか？",
+        "zh-Hans": "什么是比特币？"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "hobbies",
+      "parent": "crypto-bitcoin",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-size: 24px\">Bitcoin is a peer-to-peer electronic cash system.</span></p><p>In the original Bitcoin white paper, Satoshi Nakamoto defines an electronic coin as follows:</p><p>We define an electronic coin as a chain of digital signatures.</p><p>Reference: Satoshi Nakamoto (2008). Bitcoin: A Peer-to-Peer Electronic Cash System.</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">bitcoin.pdf</a></p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-size: 24px\">비트코인은 P2P 전자 현금 시스템입니다.</span></p><p>원래 비트코인 백서에서 사토시 나카모토는 전자 동전을 다음과 같이 정의합니다.</p><p>우리는 전자 동전을 디지털 서명의 체인으로 정의합니다.</p><p>참고: 나카모토 사토시(2008). 비트코인: P2P 전자 현금 시스템.</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">비트코인.pdf</a></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-size: 24px\">ビットコインは、ピアツーピアの電子キャッシュ システムです。</span></p><p>元のビットコインのホワイト ペーパーでは、中本智が電子コインを次のように定義しています。</p><p>電子コインをデジタル署名の連鎖と定義しています。</p><p>参考: 中本聡 (2008)。 ビットコイン: ピアツーピアの電子キャッシュ システム。</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">ビットコイン.pdf</a></p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-size: 24px\">比特币是一个点对点的电子现金系统。</span></p><p>在最初的比特币白皮书中，中本聪定义了一个电子硬币如下：</p><p>我们将电子硬币定义为数字签名链。</p><p>参考：中本聪（2008）。 比特币：点对点电子现金系统。</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">比特币.pdf</a></p>"
+          }
+        ]
+      },
+      "createdAt": "2026-11-30T13:26:57.858Z",
+      "draftState": "draft",
+      "updatedAt": "2026-11-30T13:30:51.655Z",
+      "publishedAt": "2026-11-30T13:28:33.819Z"
     }
   ],
   "ui": {
@@ -2003,6 +1841,42 @@
     "ui/about": {
       "source": "en",
       "hash": "be21796"
+    },
+    "pages/post-6109a612-e6a8-457d-a9f3-eb33c9904460/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "4dc2b3a"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "4dc2b3a"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "4dc2b3a"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-6109a612-e6a8-457d-a9f3-eb33c9904460/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "a1f81812"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "a1f81812"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "a1f81812"
+        }
+      },
+      "locked": {}
     }
-  }
+  },
+  "_draftBase": "1ad6375cafc7b80647256070d011a3963f17d164",
+  "_draftSavedAt": "2026-11-30T13:31:27.164Z"
 }
