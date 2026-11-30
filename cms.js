@@ -84,6 +84,7 @@ import {LANGS, aboutLabels, localized} from './languages.js';
     return '<time class="post-published" datetime="'+instant.toISOString()+'">'+label+' (KST)</time>';
   }
   function cards(pages){return `<div class="cards topic-cards">${sort(pages).map(p=>`<a class="card" href="${pageUrl(p.id)}">${p.image?`<div class="card-image"><img src="${esc(safe(p.image))}" alt="" loading="lazy"></div>`:''}<div><h3>${esc(pageText(p,'title'))}</h3>${publicationTime(p)}<p>${esc(keywordSummary(p))}</p></div></a>`).join('')}</div>`;}
+  const emptyPosts={en:'No posts yet.',ko:'아직 게시물이 없습니다.',ja:'投稿はまだありません。','zh-Hans':'暂无文章。'};
   function listing(pages,parent){
     const topics=sort(pages.filter(page=>!isPost(page)));
     const posts=pages.filter(isPost);
@@ -92,7 +93,9 @@ import {LANGS, aboutLabels, localized} from './languages.js';
     const topicLinks=topics.map(page=>'<a class="cms-button" href="'+pageUrl(page.id)+'">'+esc(pageText(page,'title'))+'</a>').join('');
     const topicClass=parent?.id==='investing-coming-soon-2'?'cards topic-cards crypto-topics':'cards topic-cards';
     const topicSection=!topics.length?'':parent?'<div class="'+topicClass+'" aria-label="'+esc(labels[lang].children)+'">'+topicLinks+'</div>':cards(topics);
-    if(!posts.length)return topicSection;
+    if(!posts.length){
+      return topicSection+(parent?.parent==='investing-coming-soon-2'?'<p class="body-copy">'+emptyPosts[lang]+'</p>':'');
+    }
     const rows=posts.map(page=>'<a class="cms-button post-row" href="'+pageUrl(page.id)+'"><span>'+esc(pageText(page,'title'))+'</span>'+publicationTime(page)+'</a>');
     return topicSection+'<div class="cards post-list">'+rows.join('')+'</div>';
   }
@@ -113,7 +116,7 @@ import {LANGS, aboutLabels, localized} from './languages.js';
     document.getElementById('navigation').innerHTML=`<a href="${url('about')}" class="${page?.id==='about'?'active':''}">${esc(value(site.ui,'about','ui')||l.about)}</a>`+cats.filter(c=>c.nav).map(c=>`<a href="${url(c.id)}" class="${active===c.id?'active':''}">${esc(categoryText(c,'title'))}</a>`).join('');
     let html='',title=l.missing;
     if(category){title=categoryText(category,'title');html=`${category.parent?`<a class="back-link" href="${url(category.parent)}">${l.back}</a>`:''}<h1>${esc(title)}</h1><p class="body-copy">${esc(categoryText(category,'description'))}</p>${listing(published.filter(p=>p.category===category.id&&!p.parent))}`;const children=cats.filter(c=>c.parent===category.id);if(children.length)html+=`<div class="category-cards">${children.map(c=>`<a class="cms-button" href="${url(c.id)}">${esc(categoryText(c,'title'))}</a>`).join('')}</div>`;
-    }else if(page){title=pageText(page,'title');const parent=page.parent?site.pages.find(p=>p.id===page.parent):null;html=page.id==='about'?'':`<a class="back-link" href="${parent?pageUrl(parent.id):url(page.category||'about')}">${esc(parent?pageText(parent,'title'):categoryText(cats.find(c=>c.id===page.category),'title')||l.back)}</a><h1>${esc(title)}</h1>${publicationTime(page)}`;if(page.published===false)html+=`<p role="status">${l.preview}</p>`;let content=pageText(page,'blocks')||[];if(keywordChildren(page).length){let replaced=false;content=content.map(block=>{if(block.type==='intro'&&!replaced){replaced=true;return {...block,text:keywordSummary(page)};}return block;});}html+=`<article class="cms-blocks">${blocks(content)}</article>`;const children=sort(published.filter(p=>p.parent===page.id));if(children.length){const buttons=listing(children,page);const start=html.indexOf('<article class="cms-blocks">');html=html.slice(0,start)+buttons+html.slice(start);}
+    }else if(page){title=pageText(page,'title');const parent=page.parent?site.pages.find(p=>p.id===page.parent):null;html=page.id==='about'?'':`<a class="back-link" href="${parent?pageUrl(parent.id):url(page.category||'about')}">${esc(parent?pageText(parent,'title'):categoryText(cats.find(c=>c.id===page.category),'title')||l.back)}</a><h1>${esc(title)}</h1>${publicationTime(page)}`;if(page.published===false)html+=`<p role="status">${l.preview}</p>`;let content=pageText(page,'blocks')||[];if(keywordChildren(page).length){let replaced=false;content=content.map(block=>{if(block.type==='intro'&&!replaced){replaced=true;return {...block,text:keywordSummary(page)};}return block;});}html+=`<article class="cms-blocks">${blocks(content)}</article>`;const children=sort(published.filter(p=>p.parent===page.id));if(children.length||parent?.id==='investing-coming-soon-2'){const buttons=listing(children,page);const start=html.indexOf('<article class="cms-blocks">');html=html.slice(0,start)+buttons+html.slice(start);}
     }else html=`<h1>${l.missing}</h1><a href="${url('about')}">${l.about}</a>`;
     document.title=`${profile('name')} — ${title} · justdobruce`;document.getElementById('main').innerHTML=html;document.getElementById('footer').innerHTML='<span>justdobruce</span><span>justdobruce@gmail.com</span>';document.dispatchEvent(new CustomEvent('bruce:render'));
   }

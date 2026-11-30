@@ -1025,7 +1025,10 @@
     {
       "id": "crypto-bitcoin",
       "title": {
-        "en": "Bitcoin"
+        "en": "Bitcoin",
+        "ko": "비트코인",
+        "ja": "ビットコイン",
+        "zh-Hans": "比特币"
       },
       "category": "hobbies",
       "parent": "investing-coming-soon-2",
@@ -1038,7 +1041,10 @@
     {
       "id": "crypto-ethereum",
       "title": {
-        "en": "Ethereum"
+        "en": "Ethereum",
+        "ko": "이더리움",
+        "ja": "イーサリアム",
+        "zh-Hans": "以太坊"
       },
       "category": "hobbies",
       "parent": "investing-coming-soon-2",
@@ -1051,7 +1057,10 @@
     {
       "id": "crypto-solana",
       "title": {
-        "en": "Solana"
+        "en": "Solana",
+        "ko": "솔라나",
+        "ja": "ソラナ",
+        "zh-Hans": "索拉纳"
       },
       "category": "hobbies",
       "parent": "investing-coming-soon-2",
@@ -1064,7 +1073,10 @@
     {
       "id": "crypto-xrp",
       "title": {
-        "en": "XRP"
+        "en": "XRP",
+        "ko": "XRP",
+        "ja": "XRP",
+        "zh-Hans": "XRP"
       },
       "category": "hobbies",
       "parent": "investing-coming-soon-2",
@@ -1077,7 +1089,10 @@
     {
       "id": "crypto-ada",
       "title": {
-        "en": "ADA"
+        "en": "ADA",
+        "ko": "에이다",
+        "ja": "エイダ",
+        "zh-Hans": "艾达"
       },
       "category": "hobbies",
       "parent": "investing-coming-soon-2",
@@ -1090,7 +1105,10 @@
     {
       "id": "crypto-chainlink",
       "title": {
-        "en": "Chainlink"
+        "en": "Chainlink",
+        "ko": "체인링크",
+        "ja": "チェーンリンク",
+        "zh-Hans": "链环"
       },
       "category": "hobbies",
       "parent": "investing-coming-soon-2",
