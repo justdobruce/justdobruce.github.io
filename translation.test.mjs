@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {JSDOM} from 'jsdom';
 import {TranslationSync} from './translation.js';
-import {localized, fingerprint} from './languages.js';
+import {localized, fingerprint, localizeName} from './languages.js';
 import {addPage} from './editor-core.js';
 
 const zh = 'zh-Hans';
@@ -48,7 +48,7 @@ test('new English rich text translates into all targets without changing media, 
   page.blocks.en = [{type:'richtext',html:'<p>See Bruce: https://example.com/MixedCase</p><img src="/uploads/test.png" alt="Photo"><pre><code>Foo()</code></pre><span data-latex="x+y">x+y</span>'}];
   assert.equal((await sync.sync(site)).complete,6);
   assert.equal(page.title[zh],zh+' New article');
-  assert.equal(page.blocks[zh][0].html,'<p>zh-Hans See Brucezh-Hans : https://example.com/MixedCase</p><img src="/uploads/test.png" alt="zh-Hans Photo"><pre><code>Foo()</code></pre><span data-latex="x+y">x+y</span>');
+  assert.equal(page.blocks[zh][0].html,'<p>zh-Hans See 布鲁斯zh-Hans : https://example.com/MixedCase</p><img src="/uploads/test.png" alt="zh-Hans Photo"><pre><code>Foo()</code></pre><span data-latex="x+y">x+y</span>');
 });
 
 test('manual translation edits never become source and locks survive an English update',async()=>{
@@ -104,4 +104,19 @@ test('publish fallback reuses repeated segments and preserves line breaks and in
     assert.equal(page.blocks[lang][0].text,`${lang} Example\r\n\n  ${lang} Example \\(x^2\\) ${lang} and $y=2$`);
   }
   assert.deepEqual(await sync.sync(site,{useFallback:true}),{complete:0,failed:0,updated:false});
+});
+
+test('Simplified Chinese localizes the display name without changing identifiers',async()=>{
+  const text = '我是Bruce。@Bruce Bruce_Dev Bruce@example.com Bruce.com https://example.com/?name=Bruce';
+  const expected = text.replace('我是Bruce','我是布鲁斯');
+  assert.equal(localizeName(text,zh),expected);
+  for (const lang of ['en','ko','ja']) assert.equal(localizeName(text,lang),text);
+
+  const {site} = fixture();
+  const page = addPage(site,{id:'post-bruce',title:'Bruce'});
+  page.blocks.en = [{type:'paragraph',text:'Bruce @Bruce Bruce_Dev Bruce@example.com Bruce.com https://example.com/?name=Bruce'}];
+  const sync = new TranslationSync({translate:async()=>{throw Error('The name and identifiers do not need inference');}});
+  assert.equal((await sync.sync(site,{terms:[],onlyTarget:zh})).complete,2);
+  assert.equal(page.title[zh],'布鲁斯');
+  assert.equal(page.blocks[zh][0].text,page.blocks.en[0].text.replace('Bruce','布鲁斯'));
 });

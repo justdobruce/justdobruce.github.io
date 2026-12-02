@@ -1,4 +1,4 @@
-import {LANGS, aboutLabels, localized} from './languages.js';
+import {LANGS, aboutLabels, localized, localizeName} from './languages.js?v=chinese-name-1';
 (async()=>{
   'use strict';
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -13,7 +13,7 @@ import {LANGS, aboutLabels, localized} from './languages.js';
     en:{home:'Home',skip:'Skip to content',profile:'Profile',nav:'Main navigation',youtube:'YouTube',linkedin:'LinkedIn',email:'Email',cv:'CV',video:'Video',error:'Content could not be loaded. Please refresh.',description:'Bruceniverse — Bruce’s personal universe of investing, reading, and technology.'},
     ko:{home:'홈',skip:'본문으로 건너뛰기',profile:'프로필',nav:'주 메뉴',youtube:'유튜브',linkedin:'링크드인',email:'이메일',cv:'이력서',video:'동영상',error:'콘텐츠를 불러올 수 없습니다. 새로고침해 주세요.',description:'Bruceniverse — 투자, 독서, 기술에 대한 브루스의 개인 홈페이지입니다.'},
     ja:{home:'ホーム',skip:'本文へ移動',profile:'プロフィール',nav:'メインナビゲーション',youtube:'ユーチューブ',linkedin:'リンクトイン',email:'メール',cv:'履歴書',video:'動画',error:'コンテンツを読み込めませんでした。再読み込みしてください。',description:'Bruceniverse — 投資、読書、テクノロジーを紹介するBruceの個人サイトです。'},
-    'zh-Hans':{home:'首页',skip:'跳到正文',profile:'个人简介',nav:'主导航',youtube:'YouTube（优兔）',linkedin:'领英',email:'电子邮件',cv:'个人简历',video:'视频',error:'无法加载内容，请刷新页面。',description:'Bruceniverse — Bruce 分享投资、阅读与科技兴趣的个人网站。'}
+    'zh-Hans':{home:'首页',skip:'跳到正文',profile:'个人简介',nav:'主导航',youtube:'YouTube（优兔）',linkedin:'领英',email:'电子邮件',cv:'个人简历',video:'视频',error:'无法加载内容，请刷新页面。',description:'Bruceniverse — 布鲁斯分享投资、阅读与科技兴趣的个人网站。'}
   };
   function localizeShell(lang){
     const copy=ui[lang];
@@ -27,7 +27,16 @@ import {LANGS, aboutLabels, localized} from './languages.js';
   let site;
   try{const res=await fetch('site.json',{cache:'no-store'});if(!res.ok)throw Error();site=await res.json();}catch{const lang=routeLanguage();localizeShell(lang);document.getElementById('main').textContent=ui[lang].error;return;}
   let lang='en',mode='light';try{mode=localStorage.getItem('view-mode')==='dark'?'dark':'light';}catch{}
-  const value=(object,key,prefix)=>localized(object?.[key],lang,site.translationState?.[prefix+'/'+key]);
+  const display=value=>localizeName(value,lang);
+  const value=(object,key,prefix)=>display(localized(object?.[key],lang,site.translationState?.[prefix+'/'+key]));
+  function localizeRichName(node){
+    if(node.nodeType===3){node.textContent=display(node.textContent);return;}
+    if(node.nodeType!==1||node.matches('pre,code,math,[data-latex],[translate="no"]'))return;
+    for(const attr of ['alt','title','aria-label']){
+      if(node.hasAttribute(attr))node.setAttribute(attr,display(node.getAttribute(attr)));
+    }
+    for(const child of node.childNodes)localizeRichName(child);
+  }
   const profile=(key)=>value(site.profile,key,'profile')??'';
   const categoryText=(category,key)=>value(category,key,'categories/'+category?.id)??'';
   const pageText=(page,key)=>value(page,key,'pages/'+page?.id)??'';
@@ -49,19 +58,19 @@ import {LANGS, aboutLabels, localized} from './languages.js';
       const id=parsed.hostname==='youtu.be'?parsed.pathname.slice(1):parsed.searchParams.get('v')||parsed.pathname.split('/').pop();
       if(/^[\w-]{11}$/.test(id||''))embed='https://www.youtube-nocookie.com/embed/'+id;
     }else if(['vimeo.com','www.vimeo.com'].includes(parsed.hostname)&&/^\/\d+$/.test(parsed.pathname))embed='https://player.vimeo.com/video'+parsed.pathname;
-    const media=embed?`<iframe class="cms-video" src="${embed}" title="${esc(block.caption||ui[lang].video)}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:`<video controls preload="metadata" src="${esc(safe(source))}"></video>`;
-    return media+(block.caption?`<p class="caption">${esc(block.caption)}</p>`:'');
+    const media=embed?`<iframe class="cms-video" src="${embed}" title="${esc(display(block.caption)||ui[lang].video)}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:`<video controls preload="metadata" src="${esc(safe(source))}"></video>`;
+    return media+(block.caption?`<p class="caption">${esc(display(block.caption))}</p>`:'');
   }
   function blocks(items=[]){return items.map((b,index)=>{const html=(()=>{
     switch(b.type){
       case 'richtext':return '<div class="rich-content">'+window.BruceRich.renderRich(b.html||'')+'</div>';
-      case 'heading':{const tag=['h2','h3','h4'].includes(b.level)?b.level:'h2';return `<${tag}>${esc(b.text)}</${tag}>`;}
-      case 'intro':return `<p class="intro">${esc(b.text)}</p>`;
-      case 'eyebrow':return `<p class="eyebrow">${esc(b.text)}</p>`;
-      case 'paragraph':return `<p class="body-copy cms-paragraph">${esc(b.text)}</p>`;
-      case 'image':return b.src?`<figure class="cms-image cms-align-${['left','right'].includes(b.align)?b.align:'center'}"><img src="${esc(safe(b.src))}" alt="${esc(b.alt||b.caption||'')}" loading="lazy">${b.caption?`<figcaption class="caption">${esc(b.caption)}</figcaption>`:''}</figure>`:'';
+      case 'heading':{const tag=['h2','h3','h4'].includes(b.level)?b.level:'h2';return `<${tag}>${esc(display(b.text))}</${tag}>`;}
+      case 'intro':return `<p class="intro">${esc(display(b.text))}</p>`;
+      case 'eyebrow':return `<p class="eyebrow">${esc(display(b.text))}</p>`;
+      case 'paragraph':return `<p class="body-copy cms-paragraph">${esc(display(b.text))}</p>`;
+      case 'image':return b.src?`<figure class="cms-image cms-align-${['left','right'].includes(b.align)?b.align:'center'}"><img src="${esc(safe(b.src))}" alt="${esc(display(b.alt||b.caption||''))}" loading="lazy">${b.caption?`<figcaption class="caption">${esc(display(b.caption))}</figcaption>`:''}</figure>`:'';
       case 'video':return video(b);
-      case 'button':return `<p><a class="cms-button" href="${esc(b.page?pageUrl(b.page):(b.url?.startsWith('#/')?internalUrl(b.url):safe(b.url||'#')))}"${b.newTab?' target="_blank" rel="noopener noreferrer"':''}>${esc(b.text)}</a></p>`;
+      case 'button':return `<p><a class="cms-button" href="${esc(b.page?pageUrl(b.page):(b.url?.startsWith('#/')?internalUrl(b.url):safe(b.url||'#')))}"${b.newTab?' target="_blank" rel="noopener noreferrer"':''}>${esc(display(b.text))}</a></p>`;
       case 'divider':return '<hr class="cms-divider">';default:return '';
     }
   })();return `<section data-block-index="${index}">${html}</section>`;}).join('');}
@@ -118,7 +127,9 @@ import {LANGS, aboutLabels, localized} from './languages.js';
     if(category){title=categoryText(category,'title');html=`${category.parent?`<a class="back-link" href="${url(category.parent)}">${l.back}</a>`:''}<h1>${esc(title)}</h1><p class="body-copy">${esc(categoryText(category,'description'))}</p>${listing(published.filter(p=>p.category===category.id&&!p.parent))}`;const children=cats.filter(c=>c.parent===category.id);if(children.length)html+=`<div class="category-cards">${children.map(c=>`<a class="cms-button" href="${url(c.id)}">${esc(categoryText(c,'title'))}</a>`).join('')}</div>`;
     }else if(page){title=pageText(page,'title');const parent=page.parent?site.pages.find(p=>p.id===page.parent):null;html=page.id==='about'?'':`<a class="back-link" href="${parent?pageUrl(parent.id):url(page.category||'about')}">${esc(parent?pageText(parent,'title'):categoryText(cats.find(c=>c.id===page.category),'title')||l.back)}</a><h1>${esc(title)}</h1>${publicationTime(page)}`;if(page.published===false)html+=`<p role="status">${l.preview}</p>`;let content=pageText(page,'blocks')||[];if(keywordChildren(page).length){let replaced=false;content=content.map(block=>{if(block.type==='intro'&&!replaced){replaced=true;return {...block,text:keywordSummary(page)};}return block;});}html+=`<article class="cms-blocks">${blocks(content)}</article>`;const children=sort(published.filter(p=>p.parent===page.id));if(children.length||parent?.id==='investing-coming-soon-2'){const buttons=listing(children,page);const start=html.indexOf('<article class="cms-blocks">');html=html.slice(0,start)+buttons+html.slice(start);}
     }else html=`<h1>${l.missing}</h1><a href="${url('about')}">${l.about}</a>`;
-    document.title=`${profile('name')} — ${title} · justdobruce`;document.getElementById('main').innerHTML=html;document.getElementById('footer').innerHTML='<span>justdobruce</span><span>justdobruce@gmail.com</span>';document.dispatchEvent(new CustomEvent('bruce:render'));
+    document.title=`${profile('name')} — ${title} · justdobruce`;const main=document.getElementById('main');main.innerHTML=html;
+    if(lang==='zh-Hans'&&html.includes('Bruce'))main.querySelectorAll('.rich-content').forEach(localizeRichName);
+    document.getElementById('footer').innerHTML='<span>justdobruce</span><span>justdobruce@gmail.com</span>';document.dispatchEvent(new CustomEvent('bruce:render'));
   }
   document.querySelector('.skip-link').addEventListener('click',event=>{
     event.preventDefault();
