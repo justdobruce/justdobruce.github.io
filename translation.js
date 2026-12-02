@@ -1,4 +1,4 @@
-// Runs on the owner's device. No translation server, API key, or billing.
+// Translation runs on the owner's device.
 import {TARGET_LANGS, fingerprint, hasTranslation, translationFields, translationIsCurrent} from './languages.js';
 
 const chromeLanguage = lang => lang === 'zh-Hans' ? 'zh' : lang;
@@ -14,6 +14,7 @@ export class TranslationSync {
     this.document = document;
     this.snapshot = new Map();
     this.translators = new Map();
+    this.segments = new Map();
   }
 
   reset(site) {
@@ -43,6 +44,31 @@ export class TranslationSync {
     return this.translators.get(target);
   }
 
+  fallback(target) {
+    const worker = new Worker(new URL('./translation-worker.js', import.meta.url), {type:'module'});
+    let failure;
+    return {
+      close: () => worker.terminate(),
+      translate: text => {
+        if (failure) throw failure;
+        return new Promise((resolve,reject) => {
+          const finish = (error,value) => {
+            clearTimeout(timer);
+            if (error) {
+              failure = error;
+              worker.terminate();
+              reject(error);
+            } else resolve(value);
+          };
+          const timer = setTimeout(() => finish(Error('On-device translation timed out')), 120000);
+          worker.onmessage = ({data}) => finish(data.error ? Error(data.error) : null,data.text);
+          worker.onerror = () => finish(Error('Could not load the on-device translation model'));
+          worker.postMessage({target,text});
+        });
+      }
+    };
+  }
+
   recordManualEdit(site, lang, protect) {
     if (!TARGET_LANGS.includes(lang)) return;
     for (const {object,key,path} of translationFields(site)) {
@@ -68,7 +94,8 @@ export class TranslationSync {
     if (!text.trim()) return text;
     const escaped = [...new Set(terms.filter(Boolean))].sort((a,b)=>b.length-a.length)
       .map(term => term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
-    const chunks = text.split(new RegExp('(https?://[^\\s<>]+'+(escaped.length?'|'+escaped.join('|'):'')+')','g'));
+    const protectedText = /(?:\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\$[^$\s\r\n][^$\r\n]*?\$|\r\n|[\r\n])/u;
+    const chunks = text.split(new RegExp('('+protectedText.source+'|https?://[^\\s<>]+'+(escaped.length?'|'+escaped.join('|'):'')+')','g'));
     let result = '';
     for (const [index,chunk] of chunks.entries()) {
       if (index%2 || !chunk.trim()) {
@@ -126,55 +153,73 @@ export class TranslationSync {
     });
   }
 
-  async sync(site,{terms=site.translationGlossary||defaultTerms,pageId,onlyTarget}={}) {
+  async sync(site,{terms=site.translationGlossary||defaultTerms,pageId,onlyTarget,useFallback=false}={}) {
     let complete=0, failed=0, updated=false;
-    const models = new Map();
-    for (const {object,key,path} of translationFields(site)) {
-      if (pageId && !path.startsWith('pages/'+pageId+'/')) continue;
-      const values = object[key], source = values.en;
-      if (typeof source !== 'string' && !Array.isArray(source)) continue;
-      const prior = this.snapshot.get(path);
-      const hash = fingerprint(source);
-      const existing = site.translationState?.[path];
-      const sourceChanged = prior && fingerprint(prior.en) !== hash;
-      for (const target of onlyTarget ? [onlyTarget] : TARGET_LANGS) {
-        const previous = site.translationState?.[path]?.targets?.[target];
-        if (existing?.locked?.[target]) continue;
-        if (previous?.status === 'complete' && previous.hash === hash && hasTranslation(values[target]) === hasTranslation(source)) continue;
-        if (!sourceChanged && translationIsCurrent(values,target,existing)) continue;
-        if (!hasTranslation(source) && !hasTranslation(values[target])) continue;
-        const state = this.state(site,path);
-        const before = fingerprint(values[target]);
-        const unchanged = () => object[key] === values && fingerprint(values.en) === hash &&
-          fingerprint(values[target]) === before && state.targets[target] === previous && !state.locked[target];
-        let next;
-        try {
-          if (!hasTranslation(source)) {
-            values[target] = typeof source === 'string' ? '' : [];
-          } else {
-            this.onStatus(path,target,'translating');
-            if (!this.translate && !models.has(target)) models.set(target, this.model(target));
-            const translate = this.translate
-              ? text => this.translate(text,'en',target)
-              : text => models.get(target).then(model => model.translate(text));
-            if (!this.translate) await models.get(target);
+    const fields = translationFields(site)
+      .filter(({path}) => !pageId || path.startsWith('pages/'+pageId+'/'))
+      .map(field => ({...field, hash:fingerprint(field.object[field.key].en)}));
+
+    for (const target of onlyTarget ? [onlyTarget] : TARGET_LANGS) {
+      let model, worker;
+      const translate = async text => {
+        const cacheKey = JSON.stringify([target,text]);
+        if (this.segments.has(cacheKey)) return this.segments.get(cacheKey);
+        model ??= this.translate ? Promise.resolve({translate: text => this.translate(text,'en',target)})
+          : this.model(target).catch(error => {
+            if (!useFallback) throw error;
+            worker = this.fallback(target);
+            return worker;
+          });
+        const result = await (await model).translate(text);
+        if (typeof result === 'string' && result.trim()) {
+          if (this.segments.size >= 500) this.segments.delete(this.segments.keys().next().value);
+          this.segments.set(cacheKey,result);
+        }
+        return result;
+      };
+      try {
+        for (const {object,key,path,hash} of fields) {
+          const values = object[key], source = values.en;
+          if (typeof source !== 'string' && !Array.isArray(source)) continue;
+          if (fingerprint(source) !== hash) continue;
+          const prior = this.snapshot.get(path);
+          const existing = site.translationState?.[path];
+          const previous = existing?.targets?.[target];
+          const sourceChanged = prior && fingerprint(prior.en) !== hash;
+          if (existing?.locked?.[target]) continue;
+          if (previous?.status === 'complete' && previous.hash === hash && hasTranslation(values[target]) === hasTranslation(source)) continue;
+          if (!sourceChanged && translationIsCurrent(values,target,existing)) continue;
+          if (!hasTranslation(source) && !hasTranslation(values[target])) continue;
+
+          const state = this.state(site,path);
+          const before = fingerprint(values[target]);
+          const unchanged = () => object[key] === values && fingerprint(values.en) === hash &&
+            fingerprint(values[target]) === before && state.targets[target] === previous && !state.locked[target];
+          let next;
+          try {
+            if (hasTranslation(source)) this.onStatus(path,target,'translating');
             const result = await this.value(source,translate,terms);
             if (!unchanged()) continue;
             values[target] = result;
+            next = {status:'complete',hash};
+            if (onlyTarget && prior) prior[target] = clone(result);
+            complete++;
+          } catch (error) {
+            if (!unchanged()) continue;
+            next = {status:'failed',hash,error:error.message};
+            failed++;
           }
-          next = {status:'complete',hash};
-          if (onlyTarget && prior) prior[target] = clone(values[target]);
-          complete++;
-        } catch (error) {
-          if (!unchanged()) continue;
-          next = {status:'failed',hash,error:error.message};
-          failed++;
+          if (JSON.stringify(previous) !== JSON.stringify(next)) updated = true;
+          state.targets[target] = next;
         }
-        if (JSON.stringify(previous) !== JSON.stringify(next)) updated = true;
-        state.targets[target] = next;
+      } finally {
+        worker?.close();
       }
-      // Keep a changed English baseline until every target has been considered.
-      if (!onlyTarget && fingerprint(values.en) === hash) this.snapshot.set(path,clone(values));
+    }
+    if (!onlyTarget) {
+      for (const {object,key,path,hash} of fields) {
+        if (fingerprint(object[key].en) === hash) this.snapshot.set(path,clone(object[key]));
+      }
     }
     return {complete,failed,updated};
   }

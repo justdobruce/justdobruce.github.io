@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import {addPage, deletePage} from './editor-core.js';
-import {LANGS, aboutLabels, localized, translationFields, translationIsCurrent, hasTranslation} from './languages.js';
+import {LANGS, TARGET_LANGS, aboutLabels, localized, translationFields, translationIsCurrent, hasTranslation} from './languages.js';
 
 const read = path => fs.readFileSync(new URL(path,import.meta.url),'utf8');
 const data = JSON.parse(read('site.json'));
@@ -17,7 +17,9 @@ for (const page of data.pages) {
   if (page.category) assert.ok(data.categories.some(c=>c.id===page.category),page.category);
 }
 for (const {object,key,path} of translationFields(data)) {
-  if (hasTranslation(object[key].en)) assert.ok(translationIsCurrent(object[key],'zh-Hans',data.translationState?.[path]),path);
+  if (hasTranslation(object[key].en)) for (const lang of TARGET_LANGS) {
+    assert.ok(translationIsCurrent(object[key],lang,data.translationState?.[path]),path+' '+lang);
+  }
 }
 
 const source = read('cms.js').replace(/^import .*\n/,'');
@@ -56,6 +58,8 @@ const html = await render('page/study','zh-Hans',draft);
 for (const pattern of [/New heading/,/&lt;script&gt;/,/#\/page\/reading\?lang=zh-Hans/,/youtube-nocookie/,/<hr/]) assert.match(html,pattern);
 assert.match(await render('page/artificial-intelligence','zh-Hans',draft),/What I Want to Study/);
 const cryptoId = 'investing-coming-soon-2';
+// Give the post-list scenario empty topics independently of published content.
+draft.pages = draft.pages.filter(page => !page.parent?.startsWith('crypto-'));
 const coinIds = ['bitcoin','ethereum','solana','xrp','ada','chainlink'].map(id=>'crypto-'+id);
 const coins = data.pages.filter(page=>page.parent===cryptoId);
 assert.deepEqual(coins.map(page=>page.id),coinIds);
@@ -65,7 +69,7 @@ for (const lang of LANGS) {
   assert.equal((crypto.match(/class="cms-button"/g)||[]).length,6);
   for (const coin of coins) {
     assert.ok(crypto.includes('href="#/page/'+coin.id+'?lang='+lang+'">'+coin.title[lang]+'</a>'));
-    const empty = await render('page/'+coin.id,lang);
+    const empty = await render('page/'+coin.id,lang,draft);
     assert.ok(empty.includes('<h1>'+coin.title[lang]+'</h1>'));
     assert.ok(empty.includes('href="#/page/'+cryptoId+'?lang='+lang+'"'));
     assert.doesNotMatch(empty,/post-row/);

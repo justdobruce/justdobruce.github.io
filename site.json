@@ -1462,9 +1462,9 @@
       "id": "post-fa051cef-fd18-4a2e-a705-7cd353738c1d",
       "title": {
         "en": "‘Legendary Investor’ Warren Buffett Passes Away at Age 96",
-        "ko": "",
-        "ja": "",
-        "zh-Hans": ""
+        "ko": "‘전설적인 투자자’ 워런 버핏, 96세로 별세",
+        "ja": "「伝説の投資家」ウォーレン・バフェット氏、96歳で死去",
+        "zh-Hans": "“传奇投资者”沃伦·巴菲特逝世，享年96岁"
       },
       "summary": {
         "en": "",
@@ -1483,9 +1483,24 @@
             "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>Warren Buffett taught me the importance of risk management. Thank you for your wisdom. May you rest in peace.</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
           }
         ],
-        "ko": [],
-        "ja": [],
-        "zh-Hans": []
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>워런 버핏은 제게 리스크 관리의 중요성을 가르쳐 주셨습니다. 지혜를 나눠 주셔서 감사합니다. 삼가 고인의 명복을 빕니다.</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>ウォーレン・バフェット氏は、リスク管理の大切さを私に教えてくれました。知恵を授けてくださり、ありがとうございました。ご冥福をお祈りします。</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>沃伦·巴菲特让我懂得了风险管理的重要性。感谢您分享的智慧。愿您安息。</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+          }
+        ]
       },
       "createdAt": "2026-12-02T01:51:42.844Z",
       "draftState": "published",
@@ -1913,19 +1928,16 @@
     "pages/post-fa051cef-fd18-4a2e-a705-7cd353738c1d/title": {
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "5a6f42d8",
-          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+          "status": "complete",
+          "hash": "5a6f42d8"
         },
         "ja": {
-          "status": "failed",
-          "hash": "5a6f42d8",
-          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+          "status": "complete",
+          "hash": "5a6f42d8"
         },
         "zh-Hans": {
-          "status": "failed",
-          "hash": "5a6f42d8",
-          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+          "status": "complete",
+          "hash": "5a6f42d8"
         }
       },
       "locked": {}
@@ -1933,19 +1945,16 @@
     "pages/post-fa051cef-fd18-4a2e-a705-7cd353738c1d/blocks": {
       "targets": {
         "ko": {
-          "status": "failed",
-          "hash": "6e045230",
-          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+          "status": "complete",
+          "hash": "6e045230"
         },
         "ja": {
-          "status": "failed",
-          "hash": "6e045230",
-          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+          "status": "complete",
+          "hash": "6e045230"
         },
         "zh-Hans": {
-          "status": "failed",
-          "hash": "6e045230",
-          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+          "status": "complete",
+          "hash": "6e045230"
         }
       },
       "locked": {}

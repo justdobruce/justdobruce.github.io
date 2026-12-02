@@ -1,4 +1,4 @@
-import {TranslationSync} from './translation.js?v=zh-hans-1';
+import {TranslationSync} from './translation.js?v=post-translation-1';
 import {LANGS,TARGET_LANGS,languageNames} from './languages.js';
 import {addPage,clone} from './editor-core.js?v=zh-hans-1';
 const languageOptions=Object.entries(languageNames);
@@ -23,10 +23,10 @@ export function createStudio(bridge){
   clearTimeout(syncTimer);
   syncTimer=setTimeout(()=>{if(active())void act(()=>translate())();},1500);
  }
- async function translate({pageId,onlyTarget,markDirty=true}={}){
+ async function translate({pageId,onlyTarget,markDirty=true,useFallback=false}={}){
   while(translationJob)await translationJob;
   const site=getSite();
-  translationJob=sync.sync(site,{pageId,onlyTarget});
+  translationJob=sync.sync(site,{pageId,onlyTarget,useFallback});
   try{
    const result=await translationJob;
    if(getSite()===site&&(result.complete||result.failed)){
@@ -47,7 +47,7 @@ export function createStudio(bridge){
  function translationPanel(){
  const d=dialog(W().audit),controls=document.createElement('div');controls.className='studio-controls';
  const source=document.createElement('span');source.textContent=W().source+' · English';
- controls.append(source,...enableButtons(),btn(W().retry,async()=>{await translate();draw();}));d.append(controls);
+ controls.append(source,...enableButtons(),btn(W().retry,async()=>{await translate({useFallback:true});draw();}));d.append(controls);
  const glossary=document.createElement('textarea');glossary.value=(getSite().translationGlossary||['Bruce','justdobruce','GitHub','SKKU','KAI','AI','AGI']).join('\n');glossary.setAttribute('aria-label',W().terms);const gl=document.createElement('label');gl.append(document.createTextNode(W().terms),glossary);d.append(gl,btn(W().apply,()=>{getSite().translationGlossary=glossary.value.split('\n').map(v=>v.trim()).filter(Boolean);changed();}));
  const list=document.createElement('div');list.className='translation-list';d.append(list);function draw(){list.replaceChildren();for(const item of sync.audit(getSite())){const row=document.createElement('p');row.textContent=item.path+(item.stale.length?' ⚠ '+item.stale.join(', '):'')+' · '+LANGS.map(l=>l+': '+(item.locked?.[l]?'🔒':item.targets?.[l]?.status|| (item.missing.includes(l)?'missing':'not checked'))).join(' / ');if(item.targets)for(const [l,state] of Object.entries(item.targets))if(state.error)row.append(document.createTextNode(' · '+l+': '+state.error));for(const l of TARGET_LANGS){row.append(btn((item.locked?.[l]?'Unlock ':'Lock ')+l,()=>{const st=getSite().translationState??={};st[item.path]??={source:'en',targets:{},locked:{}};st[item.path].locked??={};st[item.path].locked[l]=!st[item.path].locked[l];bridge.markDirty();draw();}));}list.append(row);}}draw();d.append(btn(W().close,()=>d.close()));d.addEventListener('close',()=>d.remove());}
  function blocksHTML(page,l){return (page.blocks?.[l]?.length?page.blocks[l]:page.blocks?.en||[]).map(b=>{switch(b.type){case'richtext':return window.BruceRich.cleanHTML(b.html);case'heading':return `<${['h2','h3','h4'].includes(b.level)?b.level:'h2'}>${esc(b.text)}</${['h2','h3','h4'].includes(b.level)?b.level:'h2'}>`;case'paragraph':case'intro':case'eyebrow':return '<p>'+esc(b.text).replace(/\n/g,'<br>')+'</p>';case'image':return `<img src="${esc(b.src)}" alt="${esc(b.alt||'')}"/><p>${esc(b.caption||'')}</p>`;case'video':return `<div data-video="${esc(b.file||b.url)}"></div>`;case'button':return `<p><a href="${esc(b.page?'#/page/'+b.page:b.url)}">${esc(b.text)}</a></p>`;case'divider':return '<hr>';default:return '';}}).join('');}
@@ -64,14 +64,31 @@ export function createStudio(bridge){
   const originalTranslationState=Object.fromEntries(Object.entries(site.translationState||{})
     .filter(([path])=>path.startsWith('pages/'+model.id+'/')).map(([path,state])=>[path,clone(state)]));
   const original=isNew?null:clone(model);
-  composeDialog=dialog(W().edit,'studio-composer');const d=composeDialog;d.querySelector('h2').className='sr-only';
+  composeDialog=dialog(W().edit,'studio-composer');const d=composeDialog;d.addEventListener('cancel',event=>{if(d.inert)event.preventDefault();});d.querySelector('h2').className='sr-only';
   const actions=document.createElement('div');actions.className='studio-top';const status=document.createElement('span');status.className='studio-status';status.setAttribute('role','status');status.textContent=W().autosave;
-  actions.append(btn(W().posts,()=>{listPosts();}),status,btn(W().save,async()=>{await saveDraft();setStatus(W().saved);}),btn(W().preview,()=>{previewArticle();}),btn(W().publish,async()=>{model.published=true;model.draftState='published';await publish();d.close();}),btn(W().close,()=>{d.close();}));d.append(actions);
+  actions.append(btn(W().posts,()=>{listPosts();}),status,btn(W().save,async()=>{await saveDraft();setStatus(W().saved);}),btn(W().preview,()=>{previewArticle();}),btn(W().publish,async()=>{
+   if(!active())return;
+   const article=model;
+   const {published,draftState}=article;
+   if(published===false){
+    article.published=true;
+    article.draftState='published';
+    bridge.markDirty();
+   }
+   d.inert=true;
+   try{await publish();d.close();}
+   catch(error){
+    article.published=published;
+    if(draftState===undefined)delete article.draftState;
+    else article.draftState=draftState;
+    throw error;
+   }finally{d.inert=false;}
+  }),btn(W().close,()=>{d.close();}));d.append(actions);
   const settings=document.createElement('div');settings.className='studio-controls';
   const langs=select(languageOptions,writeLang,()=>{writeLang=langs.value;lock.hidden=writeLang==='en';title.value=model.title[writeLang]||'';editor.commands.setContent(blocksHTML(model,writeLang),{emitUpdate:false});});langs.setAttribute('aria-label',W().language);
   const cats=select(site.categories.map(c=>[c.id,text(c.title)]),model.category,()=>{model.category=cats.value;model.parent='';parent.value='';changed();});cats.setAttribute('aria-label',W().category);
   const parent=select([['','—'],...site.pages.filter(p=>p.id!==model.id&&p.id!=='about').map(p=>[p.id,text(p.title)||p.id])],model.parent||'',()=>{let p=site.pages.find(p=>p.id===parent.value),seen=new Set([model.id]);while(p){if(seen.has(p.id)){parent.value=model.parent||'';throw Error('Circular parent');}seen.add(p.id);p=site.pages.find(x=>x.id===p.parent);}model.parent=parent.value;if(model.parent){model.category=site.pages.find(p=>p.id===model.parent).category;cats.value=model.category;}changed();});parent.setAttribute('aria-label',W().parent);
-  const lock=document.createElement('label'),check=document.createElement('input');check.type='checkbox';check.onchange=()=>{protect=check.checked;};lock.append(check,document.createTextNode(W().manual));lock.hidden=true;settings.append(langs,cats,parent,lock,...enableButtons(),btn(W().retry,async()=>{await translate({pageId:model.id});}));d.append(settings);
+  const lock=document.createElement('label'),check=document.createElement('input');check.type='checkbox';check.onchange=()=>{protect=check.checked;};lock.append(check,document.createTextNode(W().manual));lock.hidden=true;settings.append(langs,cats,parent,lock,...enableButtons(),btn(W().retry,async()=>{await translate({pageId:model.id,useFallback:true});}));d.append(settings);
   const title=document.createElement('input');title.className='studio-title';title.placeholder=W().title;title.setAttribute('aria-label',W().title);title.value=model.title[writeLang]||'';title.oninput=()=>{model.title[writeLang]=title.value;touch();};d.append(title);
   const tools=document.createElement('div');tools.className='rich-toolbar';tools.setAttribute('aria-label','Formatting / 서식 / 書式');d.append(tools);const photoPanel=document.createElement('div');photoPanel.className='photo-size-panel';photoPanel.hidden=true;const canvas=document.createElement('div');canvas.className='rich-canvas';d.append(photoPanel,canvas);
   model.blocks??={};editor=createEditor(canvas,blocksHTML(model,writeLang),html=>{model.blocks[writeLang]=[{type:'richtext',html:window.BruceRich.cleanHTML(html)}];touch();},uploadFile,setStatus);
