@@ -81,3 +81,27 @@ test('a newer English edit cannot be overwritten by an in-flight translation',as
   await sync.sync(site);
   for (const lang of ['ko','ja',zh]) assert.equal(title[lang],lang+' Second edit');
 });
+
+test('publish fallback reuses repeated segments and preserves line breaks and inline math',async()=>{
+  const {site} = fixture();
+  const page = addPage(site,{id:'post-fallback',title:'Example'});
+  page.blocks.en = [{type:'paragraph',text:'Example\r\n\n  Example \\(x^2\\) and $y=2$'}];
+  const sync = new TranslationSync();
+  sync.model = async()=>{throw Error('No native browser translator');};
+  const calls = [], closed = [];
+  sync.fallback = target => ({
+    translate: async text => {
+      calls.push([target,text]);
+      return target+' '+text;
+    },
+    close: () => closed.push(target)
+  });
+  const result = await sync.sync(site,{useFallback:true});
+  assert.equal(result.complete,6);
+  assert.deepEqual(closed,['ko','ja',zh]);
+  for (const lang of closed) {
+    assert.deepEqual(calls.filter(([target])=>target===lang),[[lang,'Example'],[lang,'and']]);
+    assert.equal(page.blocks[lang][0].text,`${lang} Example\r\n\n  ${lang} Example \\(x^2\\) ${lang} and $y=2$`);
+  }
+  assert.deepEqual(await sync.sync(site,{useFallback:true}),{complete:0,failed:0,updated:false});
+});
