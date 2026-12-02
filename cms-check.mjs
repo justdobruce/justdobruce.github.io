@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import assert from 'node:assert/strict';
 import {addPage, deletePage} from './editor-core.js';
-import {LANGS, TARGET_LANGS, aboutLabels, localized, translationFields, translationIsCurrent, hasTranslation} from './languages.js';
+import {LANGS, TARGET_LANGS, aboutLabels, localized, localizeName, translationFields, translationIsCurrent, hasTranslation} from './languages.js';
 
 const read = path => fs.readFileSync(new URL(path,import.meta.url),'utf8');
 const data = JSON.parse(read('site.json'));
@@ -26,11 +26,11 @@ const source = read('cms.js').replace(/^import .*\n/,'');
 async function render(route,lang,site=data) {
   const nodes = new Map();
   function get(id) {
-    if (!nodes.has(id)) nodes.set(id,{innerHTML:'',setAttribute(){},addEventListener(type,listener){this[type]=listener;}});
+    if (!nodes.has(id)) nodes.set(id,{innerHTML:'',querySelectorAll(){return [];},setAttribute(){},addEventListener(type,listener){this[type]=listener;}});
     return nodes.get(id);
   }
   const ctx = {
-    LANGS,aboutLabels,localized,URL,URLSearchParams,CustomEvent:class {},
+    LANGS,aboutLabels,localized,localizeName,URL,URLSearchParams,CustomEvent:class {},
     location:{href:'https://justdobruce.github.io/',hash:'#/'+route+'?lang='+lang},
     document:{documentElement:{setAttribute(){}},getElementById:get,querySelector:get,dispatchEvent(){}},
     fetch:async()=>({ok:true,json:async()=>site}),

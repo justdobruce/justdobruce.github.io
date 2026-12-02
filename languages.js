@@ -4,6 +4,17 @@ export const TARGET_LANGS = LANGS.filter(lang => lang !== 'en');
 export const aboutLabels = {en:'About me', ko:'소개', ja:'私について', 'zh-Hans':'关于我'};
 export const hasTranslation = value => Array.isArray(value) ? value.length > 0 : typeof value === 'string' && Boolean(value.trim());
 
+// Keep names in prose distinct from URLs, email addresses and handles.
+export const displayIdentifiers = /(?:[A-Za-z][A-Za-z0-9+.-]*:\/\/|mailto:|www\.)[^\s<>"，。！？；]+|[\w.!#$%&'*+/=?^`{|}~-]+@[\w.-]+|[@#][\w.-]+/;
+export const bruceName = /(?<![A-Za-z0-9_@#.\/\\%+~-])Bruce(?![A-Za-z0-9_@#\/\\%+~-]|\.[A-Za-z0-9])/;
+const nameOrIdentifier = new RegExp(displayIdentifiers.source+'|'+bruceName.source,'g');
+
+export function localizeName(value, lang) {
+  return lang === 'zh-Hans' && typeof value === 'string'
+    ? value.replace(nameOrIdentifier, match => match === 'Bruce' ? '布鲁斯' : match)
+    : value;
+}
+
 export function translationFields(site) {
   const fields = [];
   const add = (object, keys, prefix) => {

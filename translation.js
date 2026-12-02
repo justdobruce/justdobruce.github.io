@@ -1,5 +1,5 @@
 // Translation runs on the owner's device.
-import {TARGET_LANGS, fingerprint, hasTranslation, translationFields, translationIsCurrent} from './languages.js';
+import {TARGET_LANGS, fingerprint, hasTranslation, translationFields, translationIsCurrent, displayIdentifiers, bruceName, localizeName} from './languages.js?v=chinese-name-1';
 
 const chromeLanguage = lang => lang === 'zh-Hans' ? 'zh' : lang;
 const optionsFor = target => ({sourceLanguage:'en', targetLanguage:chromeLanguage(target)});
@@ -90,16 +90,21 @@ export class TranslationSync {
     return state;
   }
 
-  async text(text, translate, terms) {
+  async text(text, translate, terms, target) {
     if (!text.trim()) return text;
-    const escaped = [...new Set(terms.filter(Boolean))].sort((a,b)=>b.length-a.length)
+    const chinese = target === 'zh-Hans';
+    const escaped = [...new Set(terms.filter(term => term && (!chinese || term !== 'Bruce')))].sort((a,b)=>b.length-a.length)
       .map(term => term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
     const protectedText = /(?:\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\$[^$\s\r\n][^$\r\n]*?\$|\r\n|[\r\n])/u;
-    const chunks = text.split(new RegExp('('+protectedText.source+'|https?://[^\\s<>]+'+(escaped.length?'|'+escaped.join('|'):'')+')','g'));
+    const namedIdentifier = /[\w./\\%+~-]*Bruce[\w./\\%+~-]*/;
+    const identifiers = chinese
+      ? [displayIdentifiers,bruceName,namedIdentifier].map(pattern => pattern.source).join('|')
+      : 'https?://[^\\s<>]+';
+    const chunks = text.split(new RegExp('('+protectedText.source+'|'+identifiers+(escaped.length?'|'+escaped.join('|'):'')+')','g'));
     let result = '';
     for (const [index,chunk] of chunks.entries()) {
       if (index%2 || !chunk.trim()) {
-        result += chunk;
+        result += chunk === 'Bruce' ? localizeName(chunk,target) : chunk;
       } else {
         const [,before,body,after] = chunk.match(/^(\s*)([\s\S]*?)(\s*)$/);
         const translated = await translate(body);
@@ -110,32 +115,32 @@ export class TranslationSync {
     return result;
   }
 
-  async html(html, translate, terms) {
+  async html(html, translate, terms, target) {
     const doc = this.document.implementation.createHTMLDocument('');
     doc.body.innerHTML = html;
     const visit = async node => {
       if (node.nodeType === 3) {
-        node.textContent = await this.text(node.textContent,translate,terms);
+        node.textContent = await this.text(node.textContent,translate,terms,target);
         return;
       }
       if (node.nodeType !== 1 || node.matches('pre,code,[data-latex],[data-type="inline-math"],[data-type="block-math"],[translate="no"]')) return;
       for (const child of [...node.childNodes]) await visit(child);
       for (const attr of ['alt','title','aria-label']) {
-        if (node.hasAttribute(attr)) node.setAttribute(attr, await this.text(node.getAttribute(attr),translate,terms));
+        if (node.hasAttribute(attr)) node.setAttribute(attr, await this.text(node.getAttribute(attr),translate,terms,target));
       }
     };
     await visit(doc.body);
     return doc.body.innerHTML;
   }
 
-  async value(source, translate, terms) {
-    if (typeof source === 'string') return this.text(source,translate,terms);
+  async value(source, translate, terms, target) {
+    if (typeof source === 'string') return this.text(source,translate,terms,target);
     const blocks = clone(source);
     for (const block of blocks) {
-      if (block.type === 'richtext') block.html = await this.html(block.html||'',translate,terms);
+      if (block.type === 'richtext') block.html = await this.html(block.html||'',translate,terms,target);
       else if (!['code','math','divider'].includes(block.type)) {
         for (const key of ['text','caption','alt']) {
-          if (typeof block[key] === 'string') block[key] = await this.text(block[key],translate,terms);
+          if (typeof block[key] === 'string') block[key] = await this.text(block[key],translate,terms,target);
         }
       }
     }
@@ -198,7 +203,7 @@ export class TranslationSync {
           let next;
           try {
             if (hasTranslation(source)) this.onStatus(path,target,'translating');
-            const result = await this.value(source,translate,terms);
+            const result = await this.value(source,translate,terms,target);
             if (!unchanged()) continue;
             values[target] = result;
             next = {status:'complete',hash};
