@@ -1457,6 +1457,40 @@
       "draftState": "published",
       "updatedAt": "2026-11-30T13:42:32.845Z",
       "publishedAt": "2026-11-30T13:28:33.819Z"
+    },
+    {
+      "id": "post-fa051cef-fd18-4a2e-a705-7cd353738c1d",
+      "title": {
+        "en": "‘Legendary Investor’ Warren Buffett Passes Away at Age 96",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-1",
+      "order": 4,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>Warren Buffett taught me the importance of risk management. Thank you for your wisdom. May you rest in peace.</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+          }
+        ],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      },
+      "createdAt": "2026-12-02T01:51:42.844Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-02T02:04:26.281Z",
+      "publishedAt": "2026-12-02T02:05:24.301Z"
     }
   ],
   "ui": {
@@ -1872,6 +1906,46 @@
         "zh-Hans": {
           "status": "complete",
           "hash": "69d1805f"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-fa051cef-fd18-4a2e-a705-7cd353738c1d/title": {
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "5a6f42d8",
+          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "5a6f42d8",
+          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+        },
+        "zh-Hans": {
+          "status": "failed",
+          "hash": "5a6f42d8",
+          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-fa051cef-fd18-4a2e-a705-7cd353738c1d/blocks": {
+      "targets": {
+        "ko": {
+          "status": "failed",
+          "hash": "6e045230",
+          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "6e045230",
+          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
+        },
+        "zh-Hans": {
+          "status": "failed",
+          "hash": "6e045230",
+          "error": "Enable the on-device language pack in desktop Chrome. / 데스크톱 Chrome에서 언어팩을 활성화하세요. / 请在桌面版 Chrome 中启用语言包。"
         }
       },
       "locked": {}
