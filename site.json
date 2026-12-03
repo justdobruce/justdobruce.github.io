@@ -1506,6 +1506,63 @@
       "draftState": "published",
       "updatedAt": "2026-12-02T02:33:16.394Z",
       "publishedAt": "2026-12-02T02:05:24.301Z"
+    },
+    {
+      "id": "soft-robotics-study",
+      "title": {
+        "en": "Study",
+        "ko": "학습",
+        "ja": "学習",
+        "zh-Hans": "学习"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering-coming-soon-1",
+      "order": 0,
+      "published": true,
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      }
+    },
+    {
+      "id": "soft-robotics-papers",
+      "title": {
+        "en": "Papers",
+        "ko": "논문",
+        "ja": "論文",
+        "zh-Hans": "论文"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering-coming-soon-1",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      }
+    },
+    {
+      "id": "soft-robotics-news",
+      "title": {
+        "en": "News",
+        "ko": "뉴스",
+        "ja": "ニュース",
+        "zh-Hans": "新闻"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering-coming-soon-1",
+      "order": 2,
+      "published": true,
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      }
     }
   ],
   "ui": {
@@ -1958,6 +2015,54 @@
         }
       },
       "locked": {}
+    },
+    "pages/soft-robotics-study/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "952ca164"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "952ca164"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "952ca164"
+        }
+      }
+    },
+    "pages/soft-robotics-papers/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "5a8a6014"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "5a8a6014"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "5a8a6014"
+        }
+      }
+    },
+    "pages/soft-robotics-news/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "9443beac"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "9443beac"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "9443beac"
+        }
+      }
     }
   }
 }
