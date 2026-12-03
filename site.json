@@ -1375,7 +1375,7 @@
         "zh-Hans": "灵巧操作"
       },
       "category": "explorations",
-      "parent": "bio-engineering-coming-soon-1",
+      "parent": "soft-robotics-news",
       "order": 1,
       "published": true,
       "blocks": {
@@ -1407,7 +1407,11 @@
       "publishedAt": "2026-11-29T15:27:44.993Z",
       "createdAt": "2026-11-30",
       "updatedAt": "2026-11-30T12:23:07.436Z",
-      "draftState": "published"
+      "draftState": "published",
+      "summary": {
+        "en": ""
+      },
+      "image": ""
     },
     {
       "id": "post-6109a612-e6a8-457d-a9f3-eb33c9904460",
