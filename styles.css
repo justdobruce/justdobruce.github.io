@@ -30,3 +30,7 @@
 .cards.crypto-topics{display:flex;flex-wrap:wrap;gap:8px}
 .crypto-topics .cms-button{white-space:nowrap}
 .crypto-topics .editor-card-wrap>.cms-button{padding-right:52px}
+
+.soft-robotics-nav{display:flex;gap:8px;margin:16px 0 24px}
+.soft-robotics-nav .cms-button{min-height:44px;padding:10px 12px;text-align:center}
+.soft-robotics-nav [aria-current="page"]{border-color:var(--green);color:var(--green)}

@@ -99,4 +99,36 @@ for (const coin of coins) {
   assert.ok(!draft.pages.some(page=>page.id===post.id));
 }
 console.log('Crypto topic links, isolated post lists, localized article bodies, draft visibility and Stocks article passed.');
+const softRobotics = 'bio-engineering-coming-soon-1';
+const sectionIds = ['study','papers','news'].map(name=>'soft-robotics-'+name);
+const sections = sectionIds.map(id=>data.pages.find(page=>page.id===id));
+const originalPost = data.pages.find(page=>page.id==='post-125a00aa-1cf6-4531-9c8a-7d9782a57b2c');
+const sectionDraft = structuredClone(data);
+sectionDraft.pages = sectionDraft.pages.filter(page=>!sectionIds.includes(page.parent));
+const posts = sections.map(section=>addPage(sectionDraft,{
+  id:'post-test-'+section.id,category:section.category,parent:section.id,title:'Test '+section.title.en
+}));
+for (const lang of LANGS) {
+  const home = await render('page/'+softRobotics,lang,sectionDraft);
+  assert.match(home,/class="soft-robotics-nav"/);
+  assert.ok(home.includes('/'+originalPost.id+'?lang='+lang));
+  for (const [index,section] of sections.entries()) {
+    assert.ok(home.includes('/'+section.id+'?lang='+lang+'">'+section.title[lang]+'</a>'));
+    const list = await render('page/'+section.id,lang,sectionDraft);
+    assert.ok(list.includes('/'+section.id+'?lang='+lang+'" aria-current="page"'));
+    for (const post of [originalPost,...posts]) {
+      assert.equal(list.includes('/'+post.id+'?lang='+lang),post===posts[index]);
+    }
+    assert.doesNotMatch(await render('page/'+section.id,lang,{...sectionDraft,pages:sectionDraft.pages.filter(page=>!posts.includes(page))}),/post-row/);
+  }
+}
+posts[0].title.en = 'Edited Study post';
+assert.match(await render('page/'+sectionIds[0],'en',sectionDraft),/Edited Study post/);
+posts[0].published = false;
+assert.doesNotMatch(await render('page/'+sectionIds[0],'en',sectionDraft),/post-row/);
+deletePage(sectionDraft,posts[0].id);
+assert.doesNotMatch(await render('page/'+sectionIds[0],'en',sectionDraft),/post-row/);
+assert.match(await render('page/'+sectionIds[1],'en',sectionDraft),/Test Papers/);
+assert.match(await render('page/'+sectionIds[2],'en',sectionDraft),/Test News/);
+console.log('Soft Robotics navigation, original post, and independent post lists passed in all four languages.');
 console.log(LANGS.length*routes.length+' route/language checks passed, plus English fallback and block rendering.');
