@@ -4,7 +4,7 @@
       "en": "Bruce",
       "ko": "브루스",
       "ja": "ブルース",
-      "zh-Hans": "Bruce"
+      "zh-Hans": "布鲁斯"
     },
     "description": {
       "en": "Cool head, Warm Heart",
@@ -22,7 +22,7 @@
       "en": "Portrait of Bruce",
       "ko": "브루스의 프로필 사진",
       "ja": "ブルースのプロフィール写真",
-      "zh-Hans": "Bruce 的个人照片"
+      "zh-Hans": "布鲁斯的个人照片"
     },
     "image": "/uploads/IMG_6513.jpg",
     "links": {
@@ -119,7 +119,7 @@
           },
           {
             "type": "intro",
-            "text": "你好，我是 Bruce。欢迎来到我的网站！\n我于 2024 年毕业于成均馆大学（SKKU），获得机械工程理学学士学位。\n毕业后，我一直在韩国航空宇宙产业（KAI）担任工程师。\n工作之余，我对许多不同的领域都很好奇。\n我创建这个网站，希望和大家分享我的兴趣。\n欢迎随意浏览，祝你逛得愉快！"
+            "text": "你好，我是布鲁斯。欢迎来到我的网站！\n我于 2024 年毕业于成均馆大学（SKKU），获得机械工程理学学士学位。\n毕业后，我一直在韩国航空宇宙产业（KAI）担任工程师。\n工作之余，我对许多不同的领域都很好奇。\n我创建这个网站，希望和大家分享我的兴趣。\n欢迎随意浏览，祝你逛得愉快！"
           }
         ]
       },
@@ -1375,7 +1375,7 @@
         "zh-Hans": "灵巧操作"
       },
       "category": "explorations",
-      "parent": "bio-engineering-coming-soon-1",
+      "parent": "soft-robotics-news",
       "order": 1,
       "published": true,
       "blocks": {
@@ -1407,7 +1407,11 @@
       "publishedAt": "2026-11-29T15:27:44.993Z",
       "createdAt": "2026-11-30",
       "updatedAt": "2026-11-30T12:23:07.436Z",
-      "draftState": "published"
+      "draftState": "published",
+      "summary": {
+        "en": ""
+      },
+      "image": ""
     },
     {
       "id": "post-6109a612-e6a8-457d-a9f3-eb33c9904460",
@@ -1461,6 +1465,112 @@
     {
       "id": "post-fa051cef-fd18-4a2e-a705-7cd353738c1d",
       "title": {
+        "en": "‘Legendary Investor’ Warren Buffett Passes Away at Age 96",
+        "ko": "‘전설적인 투자자’ 워런 버핏, 96세로 별세",
+        "ja": "「伝説の投資家」ウォーレン・バフェット氏、96歳で死去",
+        "zh-Hans": "“传奇投资者”沃伦·巴菲特逝世，享年96岁"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "hobbies",
+      "parent": "investing-coming-soon-1",
+      "order": 4,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>Warren Buffett taught me the importance of risk management. Thank you for your wisdom. May you rest in peace!</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>&lt;unk&gt; 워렌 버핏은 나에게 위험 관리의 중요성을 가르쳤다. 당신의 지혜에 감사드립니다. 당신은 평화에서 휴식 할 수 있습니다!</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>(これ は ベネスナ を も っ て わたし を 教え, クレス の 脱ご を も っ て わたし に 教え て くださ い. また あなた の 知恵 を 得 る が よ い.) そう すれ ば, あなた は 平安 に 過ご す こと が でき る で しょ う.</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>沃伦·巴菲特教会了我风险管理的重要性。谢谢您的智慧。愿你们安息!</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+          }
+        ]
+      },
+      "createdAt": "2026-12-02T01:51:42.844Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-02T02:33:16.394Z",
+      "publishedAt": "2026-12-02T02:05:24.301Z"
+    },
+    {
+      "id": "soft-robotics-study",
+      "title": {
+        "en": "Study",
+        "ko": "학습",
+        "ja": "学習",
+        "zh-Hans": "学习"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering-coming-soon-1",
+      "order": 0,
+      "published": true,
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      }
+    },
+    {
+      "id": "soft-robotics-papers",
+      "title": {
+        "en": "Papers",
+        "ko": "논문",
+        "ja": "論文",
+        "zh-Hans": "论文"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering-coming-soon-1",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      }
+    },
+    {
+      "id": "soft-robotics-news",
+      "title": {
+        "en": "News",
+        "ko": "뉴스",
+        "ja": "ニュース",
+        "zh-Hans": "新闻"
+      },
+      "category": "explorations",
+      "parent": "bio-engineering-coming-soon-1",
+      "order": 2,
+      "published": true,
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      }
+    },
+    {
+      "id": "post-f0fe672c-e84d-4abb-8761-d890644cfcfe",
+      "title": {
         "en": "",
         "ko": "",
         "ja": "",
@@ -1472,9 +1582,9 @@
         "ja": "",
         "zh-Hans": ""
       },
-      "category": "hobbies",
-      "parent": "investing-coming-soon-1",
-      "order": 4,
+      "category": "explorations",
+      "parent": "soft-robotics-study",
+      "order": 1,
       "published": false,
       "blocks": {
         "en": [],
@@ -1482,9 +1592,9 @@
         "ja": [],
         "zh-Hans": []
       },
-      "createdAt": "2026-12-02T01:51:42.844Z",
+      "createdAt": "2026-12-04T14:55:22.172Z",
       "draftState": "draft",
-      "updatedAt": "2026-12-02T01:51:42.862Z"
+      "updatedAt": "2026-12-04T14:55:22.234Z"
     }
   ],
   "ui": {
@@ -1903,8 +2013,90 @@
         }
       },
       "locked": {}
+    },
+    "pages/post-fa051cef-fd18-4a2e-a705-7cd353738c1d/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "5a6f42d8"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "5a6f42d8"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "5a6f42d8"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-fa051cef-fd18-4a2e-a705-7cd353738c1d/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "31a3e80b"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "31a3e80b"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "31a3e80b"
+        }
+      },
+      "locked": {}
+    },
+    "pages/soft-robotics-study/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "952ca164"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "952ca164"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "952ca164"
+        }
+      }
+    },
+    "pages/soft-robotics-papers/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "5a8a6014"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "5a8a6014"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "5a8a6014"
+        }
+      }
+    },
+    "pages/soft-robotics-news/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "9443beac"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "9443beac"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "9443beac"
+        }
+      }
     }
   },
-  "_draftBase": "7aafd9b90c1fa836178d3e58d80a4a686f454868",
-  "_draftSavedAt": "2026-12-02T01:52:15.368Z"
+  "_draftBase": "2f6e29c08cca9366995519beb727cf2745547ae6",
+  "_draftSavedAt": "2026-12-04T14:55:55.184Z"
 }
