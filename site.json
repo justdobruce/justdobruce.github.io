@@ -1567,6 +1567,55 @@
         "ja": [],
         "zh-Hans": []
       }
+    },
+    {
+      "id": "post-f0fe672c-e84d-4abb-8761-d890644cfcfe",
+      "title": {
+        "en": "Study Website",
+        "ko": "<unk> 웹사이트",
+        "ja": "われわれ は ネコ に 当 る.",
+        "zh-Hans": "学习网站"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "explorations",
+      "parent": "soft-robotics-study",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://justdobruce.github.io/Soft-Robotics-Exploration/\">https://justdobruce.github.io/Soft-Robotics-Exploration/</a></p><p></p><p data-indent=\"5\" style=\"text-align: left; margin-left: 10em\">or</p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://soft-robotics-exploration.firebaseapp.com/\">https://soft-robotics-exploration.firebaseapp.com/</a></p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://justdobruce.github.io/Soft-Robotics-Exploration/\">https://justdobruce.github.io/Soft-Robotics-Exploration/</a></p><p></p><p data-indent=\"5\" style=\"text-align: left; margin-left: 10em\">&lt;unk&gt; 또는</p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://soft-robotics-exploration.firebaseapp.com/\">https://soft-robotics-exploration.firebaseapp.com/</a></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://justdobruce.github.io/Soft-Robotics-Exploration/\">https://justdobruce.github.io/Soft-Robotics-Exploration/</a></p><p></p><p data-indent=\"5\" style=\"text-align: left; margin-left: 10em\">あるいは,か,あるいはそのことがらよか.</p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://soft-robotics-exploration.firebaseapp.com/\">https://soft-robotics-exploration.firebaseapp.com/</a></p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://justdobruce.github.io/Soft-Robotics-Exploration/\">https://justdobruce.github.io/Soft-Robotics-Exploration/</a></p><p></p><p data-indent=\"5\" style=\"text-align: left; margin-left: 10em\">或 将</p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://soft-robotics-exploration.firebaseapp.com/\">https://soft-robotics-exploration.firebaseapp.com/</a></p>"
+          }
+        ]
+      },
+      "createdAt": "2026-12-04T14:55:22.172Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-04T15:01:49.056Z",
+      "publishedAt": "2026-12-04T15:02:14.014Z"
     }
   ],
   "ui": {
@@ -2067,6 +2116,40 @@
           "hash": "9443beac"
         }
       }
+    },
+    "pages/post-f0fe672c-e84d-4abb-8761-d890644cfcfe/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "8667c0f"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "8667c0f"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "8667c0f"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-f0fe672c-e84d-4abb-8761-d890644cfcfe/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "bc873742"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "bc873742"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "bc873742"
+        }
+      },
+      "locked": {}
     }
   }
 }
