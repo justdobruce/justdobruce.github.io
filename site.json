@@ -1571,10 +1571,10 @@
     {
       "id": "post-f0fe672c-e84d-4abb-8761-d890644cfcfe",
       "title": {
-        "en": "Study Website",
-        "ko": "<unk> 웹사이트",
-        "ja": "われわれ は ネコ に 当 る.",
-        "zh-Hans": "学习网站"
+        "en": "Study Website URL",
+        "ko": "<unk> 웹사이트 URL을 공부하세요",
+        "ja": "(われわれはハロクテ・ハレフルで人を倒す.)",
+        "zh-Hans": "学习网站 URL"
       },
       "summary": {
         "en": "",
@@ -1614,7 +1614,7 @@
       },
       "createdAt": "2026-12-04T14:55:22.172Z",
       "draftState": "published",
-      "updatedAt": "2026-12-04T15:01:49.056Z",
+      "updatedAt": "2026-12-04T15:08:25.485Z",
       "publishedAt": "2026-12-04T15:02:14.014Z"
     }
   ],
@@ -2121,15 +2121,15 @@
       "targets": {
         "ko": {
           "status": "complete",
-          "hash": "8667c0f"
+          "hash": "29f80204"
         },
         "ja": {
           "status": "complete",
-          "hash": "8667c0f"
+          "hash": "29f80204"
         },
         "zh-Hans": {
           "status": "complete",
-          "hash": "8667c0f"
+          "hash": "29f80204"
         }
       },
       "locked": {}
