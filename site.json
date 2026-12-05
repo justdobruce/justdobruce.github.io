@@ -1296,13 +1296,13 @@
         "en": [
           {
             "type": "richtext",
-            "html": "<p>Rebalancing it until you could handle risk!</p>"
+            "html": "<p>Rebalance your portfolio until the risk is manageable.</p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>위험을 처리할 수 있을 때까지 균형을 조정하십시오!</p>"
+            "html": "<p>위험이 관리될 때까지 지갑을 다시 정리하십시오.</p>"
           }
         ],
         "ja": [
@@ -1320,7 +1320,7 @@
       },
       "publishedAt": "2026-11-29T14:48:31.442Z",
       "createdAt": "2026-11-30",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-05T08:37:17.318Z",
       "draftState": "published"
     },
     {
@@ -1955,7 +1955,24 @@
     },
     "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/blocks": {
       "source": "en",
-      "hash": "a6cf2cc1"
+      "hash": "a6cf2cc1",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "63d7aec5"
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "63d7aec5",
+          "error": "The translation contained unknown tokens"
+        },
+        "zh-Hans": {
+          "status": "failed",
+          "hash": "63d7aec5",
+          "error": "The translation contained unknown tokens"
+        }
+      },
+      "locked": {}
     },
     "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/title": {
       "source": "en",
