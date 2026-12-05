@@ -145,30 +145,10 @@
       "order": 0,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "intro",
-            "text": "Physical AI, Agentic AI, Artificial General Intelligence (AGI)"
-          }
-        ],
-        "ko": [
-          {
-            "type": "intro",
-            "text": "피지컬 AI, 에이전틱 AI, 범용 인공지능"
-          }
-        ],
-        "ja": [
-          {
-            "type": "intro",
-            "text": "フィジカルAI, エージェンティックAI, 汎用人工知能（AGI)"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "intro",
-            "text": "物理人工智能、智能体式人工智能、通用人工智能（AGI）"
-          }
-        ]
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
@@ -192,30 +172,10 @@
       "order": 1,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "intro",
-            "text": "Soft Robotics, Brain-Computer Interface (BCI), Organoid Computing"
-          }
-        ],
-        "ko": [
-          {
-            "type": "intro",
-            "text": "소프트 로보틱스, 뇌-컴퓨터 인터페이스 (BCI), 오가노이드 컴퓨팅"
-          }
-        ],
-        "ja": [
-          {
-            "type": "intro",
-            "text": "ソフトロボティクス, ブレイン・コンピュータ・インタフェース (BCI), オルガノイド・コンピューティング"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "intro",
-            "text": "软体机器人、脑机接口（BCI）、类器官计算"
-          }
-        ]
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
@@ -239,30 +199,10 @@
       "order": 2,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "intro",
-            "text": "Quantum Algorithms, Quantum Hardware, Quantum Simulation"
-          }
-        ],
-        "ko": [
-          {
-            "type": "intro",
-            "text": "양자 알고리즘, 양자 하드웨어, 양자 시뮬레이"
-          }
-        ],
-        "ja": [
-          {
-            "type": "intro",
-            "text": "量子アルゴリズム, 量子ハードウェア, 量子シミュレーション"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "intro",
-            "text": "量子算法、量子硬件、量子模拟"
-          }
-        ]
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
@@ -286,30 +226,10 @@
       "order": 1,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "intro",
-            "text": "Football, F1, Golf"
-          }
-        ],
-        "ko": [
-          {
-            "type": "intro",
-            "text": "축구, F1, 골프"
-          }
-        ],
-        "ja": [
-          {
-            "type": "intro",
-            "text": "サッカー、F1、ゴルフ"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "intro",
-            "text": "足球、F1、高尔夫"
-          }
-        ]
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
@@ -333,30 +253,10 @@
       "order": 4,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "richtext",
-            "html": "<p>Stocks, Crypto</p>"
-          }
-        ],
-        "ko": [
-          {
-            "type": "richtext",
-            "html": "<p>주식, 가상자산</p>"
-          }
-        ],
-        "ja": [
-          {
-            "type": "richtext",
-            "html": "<p>株式、仮想資産</p>"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "richtext",
-            "html": "<p>股票、加密资产</p>"
-          }
-        ]
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29",
@@ -381,30 +281,10 @@
       "order": 5,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "intro",
-            "text": "Engineering"
-          }
-        ],
-        "ko": [
-          {
-            "type": "intro",
-            "text": "경영·금융, 인문학·교양, 과학·공학"
-          }
-        ],
-        "ja": [
-          {
-            "type": "intro",
-            "text": "ビジネス・金融、人文・教養、科学・工学"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "intro",
-            "text": "工程"
-          }
-        ]
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
@@ -1677,7 +1557,22 @@
     },
     "pages/artificial-intelligence/blocks": {
       "source": "en",
-      "hash": "d33ecefb"
+      "hash": "d33ecefb",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {}
     },
     "pages/bio-engineering/title": {
       "source": "en",
@@ -1689,7 +1584,22 @@
     },
     "pages/bio-engineering/blocks": {
       "source": "en",
-      "hash": "e756d81c"
+      "hash": "e756d81c",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {}
     },
     "pages/quantum-computing/title": {
       "source": "en",
@@ -1701,7 +1611,22 @@
     },
     "pages/quantum-computing/blocks": {
       "source": "en",
-      "hash": "264db816"
+      "hash": "264db816",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {}
     },
     "pages/sports/title": {
       "source": "en",
@@ -1713,7 +1638,22 @@
     },
     "pages/sports/blocks": {
       "source": "en",
-      "hash": "8f8fd724"
+      "hash": "8f8fd724",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {}
     },
     "pages/investing/title": {
       "source": "en",
@@ -1725,7 +1665,22 @@
     },
     "pages/investing/blocks": {
       "source": "en",
-      "hash": "1a244efe"
+      "hash": "1a244efe",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {}
     },
     "pages/reading/title": {
       "source": "en",
@@ -1737,7 +1692,22 @@
     },
     "pages/reading/blocks": {
       "source": "en",
-      "hash": "ff6c6e09"
+      "hash": "ff6c6e09",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {}
     },
     "pages/physical-ai/title": {
       "source": "en",
