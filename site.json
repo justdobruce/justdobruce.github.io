@@ -286,30 +286,10 @@
       "order": 1,
       "published": true,
       "blocks": {
-        "en": [
-          {
-            "type": "intro",
-            "text": "Football, F1, Golf"
-          }
-        ],
-        "ko": [
-          {
-            "type": "intro",
-            "text": "축구, F1, 골프"
-          }
-        ],
-        "ja": [
-          {
-            "type": "intro",
-            "text": "サッカー、F1、ゴルフ"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "intro",
-            "text": "足球、F1、高尔夫"
-          }
-        ]
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
@@ -1271,7 +1251,7 @@
         "zh-Hans": [
           {
             "type": "paragraph",
-            "text": "内容尚未添加。"
+            "text": "我觉得是时候买入股票了。"
           }
         ]
       },
@@ -1296,13 +1276,13 @@
         "en": [
           {
             "type": "richtext",
-            "html": "<p>Rebalancing it until you could handle risk!</p>"
+            "html": "<p>Rebalance your portfolio until the risk is manageable.</p>"
           }
         ],
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>위험을 처리할 수 있을 때까지 균형을 조정하십시오!</p>"
+            "html": "<p>위험이 관리될 때까지 지갑을 다시 정리하십시오.</p>"
           }
         ],
         "ja": [
@@ -1320,7 +1300,7 @@
       },
       "publishedAt": "2026-11-29T14:48:31.442Z",
       "createdAt": "2026-11-30",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-05T08:37:17.318Z",
       "draftState": "published"
     },
     {
@@ -1345,7 +1325,7 @@
         "ko": [
           {
             "type": "richtext",
-            "html": "<p>NVIDIA는 2026년 12월에 꽤 흥미로운 주식이 될 것입니다.</p>"
+            "html": "<p>엔비디아는 2026년 12월에 꽤 주목할 만한 종목이 될 수도 있습니다.</p>"
           }
         ],
         "ja": [
@@ -1447,7 +1427,7 @@
         "ja": [
           {
             "type": "richtext",
-            "html": "<p><span style=\"font-size: 24px\">ビットコインは、ピアツーピアの電子キャッシュ システムです。</span></p><p></p><p>元のビットコインのホワイト ペーパーでは、中本智が電子コインを次のように定義しています。</p><p style=\"text-align: center\"></p><p data-indent=\"3\" style=\"text-align: left; margin-left: 6em\">電子コインをデジタル署名の連鎖と定義しています。</p><p></p><p>参考: 中本聡 (2008)。 ビットコイン: ピアツーピアの電子キャッシュ システム。</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">ビットコイン.pdf</a></p>"
+            "html": "<p><span style=\"font-size: 24px\">ビットコインは、ピアツーピアの電子キャッシュ システムです。</span></p><p></p><p>元のビットコインのホワイト ペーパーでは、サトシ・ナカモトが電子コインを次のように定義しています。</p><p style=\"text-align: center\"></p><p data-indent=\"3\" style=\"text-align: left; margin-left: 6em\">電子コインをデジタル署名の連鎖と定義しています。</p><p></p><p>参考: サトシ・ナカモト (2008)。 ビットコイン: ピアツーピアの電子キャッシュ システム。</p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"uploads/inline-d1c9e135-f874-4fee-bef2-ce88644d4573.pdf\">ビットコイン.pdf</a></p>"
           }
         ],
         "zh-Hans": [
@@ -1490,19 +1470,19 @@
         "ko": [
           {
             "type": "richtext",
-            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>&lt;unk&gt; 워렌 버핏은 나에게 위험 관리의 중요성을 가르쳤다. 당신의 지혜에 감사드립니다. 당신은 평화에서 휴식 할 수 있습니다!</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>워런 버핏은 제게 리스크 관리의 중요성을 가르쳐 주셨습니다. 지혜를 나눠 주셔서 감사합니다. 삼가 고인의 명복을 빕니다.</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
           }
         ],
         "ja": [
           {
             "type": "richtext",
-            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>(これ は ベネスナ を も っ て わたし を 教え, クレス の 脱ご を も っ て わたし に 教え て くださ い. また あなた の 知恵 を 得 る が よ い.) そう すれ ば, あなた は 平安 に 過ご す こと が でき る で しょ う.</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>ウォーレン・バフェット氏は、私にリスク管理の大切さを教えてくださいました。その知恵に感謝します。どうか安らかにお眠りください。</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
           }
         ],
         "zh-Hans": [
           {
             "type": "richtext",
-            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>沃伦·巴菲特教会了我风险管理的重要性。谢谢您的智慧。愿你们安息!</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
+            "html": "<p><span style=\"font-family: TimesNewRomanPS-BoldMT; font-size: 17px\"><strong>沃伦·巴菲特教会了我风险管理的重要性。感谢您分享的智慧。愿您安息！</strong></span></p><p></p><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/\">https://www.chosun.com/english/market-money-en/2026/12/02/BGUESXEQFFCF5D7USMBHCJ2XOY/</a></p>"
           }
         ]
       },
@@ -1571,10 +1551,10 @@
     {
       "id": "post-f0fe672c-e84d-4abb-8761-d890644cfcfe",
       "title": {
-        "en": "",
-        "ko": "",
-        "ja": "",
-        "zh-Hans": ""
+        "en": "Study Website URL",
+        "ko": "학습 웹사이트 URL",
+        "ja": "学習サイト URL",
+        "zh-Hans": "学习网站 URL"
       },
       "summary": {
         "en": "",
@@ -1585,16 +1565,37 @@
       "category": "explorations",
       "parent": "soft-robotics-study",
       "order": 1,
-      "published": false,
+      "published": true,
       "blocks": {
-        "en": [],
-        "ko": [],
-        "ja": [],
-        "zh-Hans": []
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://soft-robotics-exploration.firebaseapp.com/\">https://soft-robotics-exploration.firebaseapp.com/</a></p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://soft-robotics-exploration.firebaseapp.com/\">https://soft-robotics-exploration.firebaseapp.com/</a></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://soft-robotics-exploration.firebaseapp.com/\">https://soft-robotics-exploration.firebaseapp.com/</a></p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://soft-robotics-exploration.firebaseapp.com/\">https://soft-robotics-exploration.firebaseapp.com/</a></p>"
+          }
+        ]
       },
       "createdAt": "2026-12-04T14:55:22.172Z",
-      "draftState": "draft",
-      "updatedAt": "2026-12-04T14:55:22.234Z"
+      "draftState": "published",
+      "updatedAt": "2026-12-05T08:27:48.979Z",
+      "publishedAt": "2026-12-04T15:02:14.014Z"
     }
   ],
   "ui": {
@@ -1692,7 +1693,22 @@
     },
     "pages/sports/blocks": {
       "source": "en",
-      "hash": "8f8fd724"
+      "hash": "8f8fd724",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "741638a5"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "741638a5"
+        }
+      },
+      "locked": {}
     },
     "pages/investing/title": {
       "source": "en",
@@ -1920,7 +1936,13 @@
     },
     "pages/post-2e83e1a6-fb51-4835-a881-464d1ecd3af6/blocks": {
       "source": "en",
-      "hash": "c03ff085"
+      "hash": "c03ff085",
+      "targets": {
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "c03ff085"
+        }
+      }
     },
     "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/title": {
       "source": "en",
@@ -1928,7 +1950,24 @@
     },
     "pages/post-99e815e6-4544-4486-b75c-94caf2c31290/blocks": {
       "source": "en",
-      "hash": "a6cf2cc1"
+      "hash": "a6cf2cc1",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "63d7aec5"
+        },
+        "ja": {
+          "status": "failed",
+          "hash": "63d7aec5",
+          "error": "The translation contained unknown tokens"
+        },
+        "zh-Hans": {
+          "status": "failed",
+          "hash": "63d7aec5",
+          "error": "The translation contained unknown tokens"
+        }
+      },
+      "locked": {}
     },
     "pages/post-32f54f3e-c1b3-4124-b6fc-b4b68e0073a5/title": {
       "source": "en",
@@ -2095,8 +2134,42 @@
           "hash": "9443beac"
         }
       }
+    },
+    "pages/post-f0fe672c-e84d-4abb-8761-d890644cfcfe/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "29f80204"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "29f80204"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "29f80204"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-f0fe672c-e84d-4abb-8761-d890644cfcfe/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "d26c48a4"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "d26c48a4"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "d26c48a4"
+        }
+      },
+      "locked": {}
     }
   },
-  "_draftBase": "2f6e29c08cca9366995519beb727cf2745547ae6",
-  "_draftSavedAt": "2026-12-04T14:55:55.184Z"
+  "_draftBase": "76b5424e15c965fa2d6bbc1636ea60c751d178de",
+  "_draftSavedAt": "2026-12-05T08:40:32.933Z"
 }
