@@ -1,4 +1,4 @@
-import {TranslationSync} from './translation.js?v=chinese-name-1';
+import {TranslationSync} from './translation.js?v=translation-quality-1';
 import {LANGS,TARGET_LANGS,languageNames} from './languages.js';
 import {addPage,clone} from './editor-core.js?v=zh-hans-1';
 const languageOptions=Object.entries(languageNames);
@@ -23,7 +23,7 @@ export function createStudio(bridge){
   clearTimeout(syncTimer);
   syncTimer=setTimeout(()=>{if(active())void act(()=>translate())();},1500);
  }
- async function translate({pageId,onlyTarget,markDirty=true,useFallback=false}={}){
+ async function translate({pageId,onlyTarget,markDirty=true,useFallback=true}={}){
   while(translationJob)await translationJob;
   const site=getSite();
   translationJob=sync.sync(site,{pageId,onlyTarget,useFallback});

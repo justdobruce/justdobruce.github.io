@@ -1,5 +1,5 @@
 // Translation runs on the owner's device.
-import {TARGET_LANGS, fingerprint, hasTranslation, translationFields, translationIsCurrent, displayIdentifiers, bruceName, localizeName} from './languages.js?v=chinese-name-1';
+import {TARGET_LANGS, fingerprint, hasTranslation, translationFields, translationIsCurrent, displayIdentifiers, bruceName, localizeName, translatedLabel, alternativeConnector, validTranslation} from './languages.js?v=translation-quality-1';
 
 const chromeLanguage = lang => lang === 'zh-Hans' ? 'zh' : lang;
 const optionsFor = target => ({sourceLanguage:'en', targetLanguage:chromeLanguage(target)});
@@ -45,25 +45,27 @@ export class TranslationSync {
   }
 
   fallback(target) {
-    const worker = new Worker(new URL('./translation-worker.js', import.meta.url), {type:'module'});
+    const worker = new Worker(new URL('./translation-worker.js?v=translation-quality-1', import.meta.url), {type:'module'});
     let failure;
     return {
       close: () => worker.terminate(),
-      translate: text => {
+      translate: (text, retry=false) => {
         if (failure) throw failure;
         return new Promise((resolve,reject) => {
-          const finish = (error,value) => {
+          const finish = (error,value,fatal=false) => {
             clearTimeout(timer);
             if (error) {
-              failure = error;
-              worker.terminate();
+              if (fatal) {
+                failure = error;
+                worker.terminate();
+              }
               reject(error);
             } else resolve(value);
           };
-          const timer = setTimeout(() => finish(Error('On-device translation timed out')), 120000);
+          const timer = setTimeout(() => finish(Error('On-device translation timed out'),null,true), 120000);
           worker.onmessage = ({data}) => finish(data.error ? Error(data.error) : null,data.text);
-          worker.onerror = () => finish(Error('Could not load the on-device translation model'));
-          worker.postMessage({target,text});
+          worker.onerror = () => finish(Error('Could not load the on-device translation model'),null,true);
+          worker.postMessage({target,text,retry});
         });
       }
     };
@@ -93,26 +95,51 @@ export class TranslationSync {
   async text(text, translate, terms, target) {
     if (!text.trim()) return text;
     const chinese = target === 'zh-Hans';
+    const label = translatedLabel(text.trim(),target);
+    if (label) return text.replace(text.trim(),label);
     const escaped = [...new Set(terms.filter(term => term && (!chinese || term !== 'Bruce')))].sort((a,b)=>b.length-a.length)
       .map(term => term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
-    const protectedText = /(?:\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\$[^$\s\r\n][^$\r\n]*?\$|\r\n|[\r\n])/u;
+    const math = /\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\$[^$\s\r\n][^$\r\n]*?\$/;
     const namedIdentifier = /[\w./\\%+~-]*Bruce[\w./\\%+~-]*/;
-    const identifiers = chinese
-      ? [displayIdentifiers,bruceName,namedIdentifier].map(pattern => pattern.source).join('|')
-      : 'https?://[^\\s<>]+';
-    const chunks = text.split(new RegExp('('+protectedText.source+'|'+identifiers+(escaped.length?'|'+escaped.join('|'):'')+')','g'));
-    let result = '';
-    for (const [index,chunk] of chunks.entries()) {
-      if (index%2 || !chunk.trim()) {
-        result += chunk === 'Bruce' ? localizeName(chunk,target) : chunk;
-      } else {
-        const [,before,body,after] = chunk.match(/^(\s*)([\s\S]*?)(\s*)$/);
-        const translated = await translate(body);
-        if (typeof translated !== 'string' || !translated.trim()) throw Error('Empty translation / 번역 결과가 비어 있습니다 / 译文为空');
-        result += before+translated.trim()+after;
+    const protectedPatterns = [math.source,displayIdentifiers.source];
+    if (chinese) protectedPatterns.push(bruceName.source,namedIdentifier.source);
+    if (escaped.length) protectedPatterns.push('(?<![\\p{L}\\p{N}_])(?:'+escaped.join('|')+')(?![\\p{L}\\p{N}_])');
+    const protectedText = new RegExp(protectedPatterns.join('|'),'gu');
+    const localizeLiteral = literal => literal === 'Bruce' ? localizeName(literal,target) : literal;
+    const normalize = result => result.replace(protectedText,localizeLiteral);
+    const parts = text.match(new RegExp('(?:'+math.source+'|[^\\r\\n])+|\\r\\n|[\\r\\n]','g'));
+    for (const [index,part] of parts.entries()) {
+      if (!part.trim()) continue;
+      const [,before,body,after] = part.match(/^(\s*)([\s\S]*?)(\s*)$/);
+      const literals = [...body.matchAll(protectedText)].map(match => match[0]);
+      const prose = body.replace(protectedText,'');
+      if (!/\p{L}/u.test(prose)) {
+        parts[index] = normalize(part);
+        continue;
       }
+      const expected = literals.map(localizeLiteral);
+      const accept = result => {
+        let remaining = result;
+        for (const literal of expected) {
+          if (!remaining.includes(literal)) return false;
+          remaining = remaining.replace(literal,'');
+        }
+        return validTranslation(result,body,target) && validTranslation(remaining,prose,target,{generated:true});
+      };
+      const markers = literals.map((_,i) => '[['+(i+1)+']]');
+      let markerIndex = 0;
+      const masked = literals.length && !body.includes('[[') ? body.replace(protectedText,() => markers[markerIndex++]) : '';
+      const restore = candidate => {
+        for (const [index,marker] of markers.entries()) {
+          if (candidate.split(marker).length !== 2) return '';
+          candidate = candidate.replace(marker,expected[index]);
+        }
+        return candidate;
+      };
+      const result = await translate(body,{accept,masked,restore,normalize});
+      parts[index] = before+result+after;
     }
-    return result;
+    return parts.join('');
   }
 
   async html(html, translate, terms, target) {
@@ -120,6 +147,17 @@ export class TranslationSync {
     doc.body.innerHTML = html;
     const visit = async node => {
       if (node.nodeType === 3) {
+        const paragraph = node.parentElement;
+        const adjacentLink = direction => {
+          let sibling = paragraph[direction];
+          while (sibling && !sibling.textContent.trim() && !sibling.querySelector('a[href]')) sibling = sibling[direction];
+          return sibling?.querySelector('a[href]');
+        };
+        if (/^or$/i.test(node.textContent.trim()) && paragraph.matches('p') &&
+            paragraph.childNodes.length === 1 && adjacentLink('previousElementSibling') && adjacentLink('nextElementSibling')) {
+          node.textContent = node.textContent.replace(/or/i,alternativeConnector[target]);
+          return;
+        }
         node.textContent = await this.text(node.textContent,translate,terms,target);
         return;
       }
@@ -158,7 +196,7 @@ export class TranslationSync {
     });
   }
 
-  async sync(site,{terms=site.translationGlossary||defaultTerms,pageId,onlyTarget,useFallback=false}={}) {
+  async sync(site,{terms=site.translationGlossary||defaultTerms,pageId,onlyTarget,useFallback=true}={}) {
     let complete=0, failed=0, updated=false;
     const fields = translationFields(site)
       .filter(({path}) => !pageId || path.startsWith('pages/'+pageId+'/'))
@@ -166,21 +204,36 @@ export class TranslationSync {
 
     for (const target of onlyTarget ? [onlyTarget] : TARGET_LANGS) {
       let model, worker;
-      const translate = async text => {
+      const translate = async (text,{accept,masked,restore,normalize}) => {
         const cacheKey = JSON.stringify([target,text]);
-        if (this.segments.has(cacheKey)) return this.segments.get(cacheKey);
-        model ??= this.translate ? Promise.resolve({translate: text => this.translate(text,'en',target)})
-          : this.model(target).catch(error => {
-            if (!useFallback) throw error;
-            worker = this.fallback(target);
-            return worker;
-          });
-        const result = await (await model).translate(text);
-        if (typeof result === 'string' && result.trim()) {
-          if (this.segments.size >= 500) this.segments.delete(this.segments.keys().next().value);
-          this.segments.set(cacheKey,result);
+        const cached = this.segments.get(cacheKey);
+        if (cached && accept(cached)) return cached;
+        const attempts = [
+          async () => this.translate ? this.translate(text,'en',target) : (await (model ??= this.model(target))).translate(text)
+        ];
+        if (useFallback) {
+          attempts.push(
+            () => (worker ??= this.fallback(target)).translate(text),
+            async () => {
+              const candidate = await (worker ??= this.fallback(target)).translate(masked||text,true);
+              return masked && typeof candidate === 'string' ? restore(candidate) : candidate;
+            }
+          );
         }
-        return result;
+        let error;
+        for (const attempt of attempts) {
+          try {
+            const candidate = await attempt();
+            const result = typeof candidate === 'string' ? normalize(candidate.trim()) : '';
+            if (!accept(result)) throw Error('The translation failed validation');
+            if (this.segments.size >= 500) this.segments.delete(this.segments.keys().next().value);
+            this.segments.set(cacheKey,result);
+            return result;
+          } catch (failure) {
+            error = failure;
+          }
+        }
+        throw error;
       };
       try {
         for (const {object,key,path,hash} of fields) {
@@ -190,9 +243,9 @@ export class TranslationSync {
           const prior = this.snapshot.get(path);
           const existing = site.translationState?.[path];
           const previous = existing?.targets?.[target];
+          if (!hasTranslation(source) && previous?.status === 'complete' && previous.hash === hash && !hasTranslation(values[target])) continue;
           const sourceChanged = prior && fingerprint(prior.en) !== hash;
           if (existing?.locked?.[target]) continue;
-          if (previous?.status === 'complete' && previous.hash === hash && hasTranslation(values[target]) === hasTranslation(source)) continue;
           if (!sourceChanged && translationIsCurrent(values,target,existing)) continue;
           if (!hasTranslation(source) && !hasTranslation(values[target])) continue;
 
