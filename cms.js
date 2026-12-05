@@ -1,4 +1,4 @@
-import {LANGS, aboutLabels, localized, localizeName} from './languages.js?v=chinese-name-1';
+import {LANGS, aboutLabels, localized, localizeName} from './languages.js?v=translation-quality-1';
 (async()=>{
   'use strict';
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
