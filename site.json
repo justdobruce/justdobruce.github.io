@@ -1985,6 +1985,23 @@
         }
       },
       "locked": {}
+    },
+    "pages/post-7f082e75-69ff-457b-a4d2-e13cbf281ee4/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "d6936602"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "d6936602"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "d6936602"
+        }
+      },
+      "locked": {}
     }
   }
 }
