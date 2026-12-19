@@ -1188,6 +1188,55 @@
       "draftState": "published",
       "updatedAt": "2026-12-19T01:27:14.575Z",
       "publishedAt": "2026-12-19T01:27:23.283Z"
+    },
+    {
+      "id": "post-b9535159-d3f5-423c-8136-3405f6978b04",
+      "title": {
+        "en": "Key Reading Interests",
+        "ko": "주요 읽기 관심사",
+        "ja": "主な読書の興味",
+        "zh-Hans": "关键阅读兴趣"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "hobbies",
+      "parent": "reading",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>Business &amp; Finance, Humanities &amp; Liberal Arts, Science &amp; Engineering</p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>비즈니스 및 금융, 인문학 및 교양, 과학 및 공학</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>ビジネス &amp; ファイナンス、人文科学、リベラル アーツ、科学、工学</p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p>商业与金融，人文与文科，科学与工程</p>"
+          }
+        ]
+      },
+      "createdAt": "2026-12-19T01:27:46.644Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-19T01:29:05.223Z",
+      "publishedAt": "2026-12-19T01:29:13.674Z"
     }
   ],
   "ui": {
@@ -1899,6 +1948,40 @@
         "zh-Hans": {
           "status": "complete",
           "hash": "13e5029e"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-b9535159-d3f5-423c-8136-3405f6978b04/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "ebb5397b"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "ebb5397b"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "ebb5397b"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-b9535159-d3f5-423c-8136-3405f6978b04/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "f08e541c"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "f08e541c"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "f08e541c"
         }
       },
       "locked": {}
