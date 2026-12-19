@@ -1099,6 +1099,99 @@
     {
       "id": "post-3b0f5e62-00de-4585-8a04-daf82eac6515",
       "title": {
+        "en": "Key AI Interests",
+        "ko": "주요 AI 관심사",
+        "ja": "AI の重要な関心事",
+        "zh-Hans": "AI 关键利益"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "explorations",
+      "parent": "artificial-intelligence",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>Physical AI, Agentic AI, Artificial General Intelligence (AGI)</p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>물리적 AI, 에이전트 AI, 인공 지능(AGI)</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>物理 AI、エージェント AI、人工一般情報 (AGI)</p>"
+          }
+        ],
+        "zh-Hans": []
+      },
+      "createdAt": "2026-12-19T01:25:15.041Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-19T01:26:08.107Z",
+      "publishedAt": "2026-12-19T01:26:19.129Z"
+    },
+    {
+      "id": "post-40c501ff-1b51-4b4b-a5a3-f943c2d5ddb8",
+      "title": {
+        "en": "Key Quantum Computing Interests",
+        "ko": "주요 양자 컴퓨팅 관심사",
+        "ja": "主要な量子コンピューティングの関心事",
+        "zh-Hans": "关键量子计算兴趣"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "explorations",
+      "parent": "quantum-computing",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p style=\"text-align: left\">Quantum Algorithms, Quantum Hardware, Quantum Simulation</p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p style=\"text-align: left\">양자 알고리즘, 양자 하드웨어, 양자 시뮬레이션</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p style=\"text-align: left\">量子アルゴリズム、量子ハードウェア、量子シミュレーション</p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p style=\"text-align: left\">量子算法、量子硬件、量子仿真</p>"
+          }
+        ]
+      },
+      "createdAt": "2026-12-19T01:26:44.696Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-19T01:27:14.575Z",
+      "publishedAt": "2026-12-19T01:27:23.283Z"
+    },
+    {
+      "id": "post-b9535159-d3f5-423c-8136-3405f6978b04",
+      "title": {
         "en": "",
         "ko": "",
         "ja": "",
@@ -1110,8 +1203,8 @@
         "ja": "",
         "zh-Hans": ""
       },
-      "category": "explorations",
-      "parent": "artificial-intelligence",
+      "category": "hobbies",
+      "parent": "reading",
       "order": 1,
       "published": false,
       "blocks": {
@@ -1120,9 +1213,9 @@
         "ja": [],
         "zh-Hans": []
       },
-      "createdAt": "2026-12-19T01:25:15.041Z",
+      "createdAt": "2026-12-19T01:27:46.644Z",
       "draftState": "draft",
-      "updatedAt": "2026-12-19T01:25:15.068Z"
+      "updatedAt": "2026-12-19T01:27:46.653Z"
     }
   ],
   "ui": {
@@ -1768,8 +1861,77 @@
         }
       },
       "locked": {}
+    },
+    "pages/post-3b0f5e62-00de-4585-8a04-daf82eac6515/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "69b8f0d5"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "69b8f0d5"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "69b8f0d5"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-3b0f5e62-00de-4585-8a04-daf82eac6515/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "67a083b"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "67a083b"
+        },
+        "zh-Hans": {
+          "status": "failed",
+          "hash": "67a083b",
+          "error": "The translation failed validation"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-40c501ff-1b51-4b4b-a5a3-f943c2d5ddb8/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "6346d474"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "6346d474"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "6346d474"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-40c501ff-1b51-4b4b-a5a3-f943c2d5ddb8/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "13e5029e"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "13e5029e"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "13e5029e"
+        }
+      },
+      "locked": {}
     }
   },
-  "_draftBase": "3a0244980a79cce24497f3cc9acbd9cb683d92e6",
-  "_draftSavedAt": "2026-12-19T01:25:48.038Z"
+  "_draftBase": "be177ef1971512d470f9d8f68b538a0ba2aa8617",
+  "_draftSavedAt": "2026-12-19T01:28:22.343Z"
 }
