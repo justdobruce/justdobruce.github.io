@@ -1237,34 +1237,6 @@
       "draftState": "published",
       "updatedAt": "2026-12-19T01:29:05.223Z",
       "publishedAt": "2026-12-19T01:29:13.674Z"
-    },
-    {
-      "id": "post-e83f2802-9103-4295-9114-4e90e90c85dd",
-      "title": {
-        "en": "",
-        "ko": "",
-        "ja": "",
-        "zh-Hans": ""
-      },
-      "summary": {
-        "en": "",
-        "ko": "",
-        "ja": "",
-        "zh-Hans": ""
-      },
-      "category": "hobbies",
-      "parent": "",
-      "order": 1,
-      "published": false,
-      "blocks": {
-        "en": [],
-        "ko": [],
-        "ja": [],
-        "zh-Hans": []
-      },
-      "createdAt": "2026-12-19T01:32:24.057Z",
-      "draftState": "draft",
-      "updatedAt": "2026-12-19T01:32:24.066Z"
     }
   ],
   "ui": {
@@ -2016,5 +1988,5 @@
     }
   },
   "_draftBase": "1b69f8575203d85b27bc8d6a9d486240fc200eb0",
-  "_draftSavedAt": "2026-12-19T01:32:59.686Z"
+  "_draftSavedAt": "2026-12-19T01:34:02.690Z"
 }
