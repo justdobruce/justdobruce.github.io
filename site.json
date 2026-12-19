@@ -290,100 +290,6 @@
       "updatedAt": "2026-11-29"
     },
     {
-      "id": "agentic-ai",
-      "title": {
-        "en": "Agentic AI",
-        "ko": "에이전틱 AI",
-        "ja": "エージェンティックAI",
-        "zh-Hans": "智能体式人工智能"
-      },
-      "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。",
-        "zh-Hans": "内容将在之后更新。"
-      },
-      "category": "explorations",
-      "parent": "artificial-intelligence",
-      "order": 1,
-      "published": true,
-      "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
-          }
-        ],
-        "ko": [
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
-          }
-        ],
-        "ja": [
-          {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "paragraph",
-            "text": "内容尚未添加。"
-          }
-        ]
-      },
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
-    },
-    {
-      "id": "artificial-general-intelligence",
-      "title": {
-        "en": "Artificial General Intelligence (AGI)",
-        "ko": "범용 인공지능 (AGI)",
-        "ja": "汎用人工知能（AGI）",
-        "zh-Hans": "通用人工智能（AGI）"
-      },
-      "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。",
-        "zh-Hans": "内容将在之后更新。"
-      },
-      "category": "explorations",
-      "parent": "artificial-intelligence",
-      "order": 2,
-      "published": true,
-      "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
-          }
-        ],
-        "ko": [
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
-          }
-        ],
-        "ja": [
-          {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "paragraph",
-            "text": "内容尚未添加。"
-          }
-        ]
-      },
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
-    },
-    {
       "id": "bio-engineering-coming-soon-1",
       "title": {
         "en": "Soft Robotics",
@@ -494,100 +400,6 @@
       "category": "explorations",
       "parent": "bio-engineering",
       "order": 1,
-      "published": true,
-      "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
-          }
-        ],
-        "ko": [
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
-          }
-        ],
-        "ja": [
-          {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "paragraph",
-            "text": "内容尚未添加。"
-          }
-        ]
-      },
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
-    },
-    {
-      "id": "quantum-computing-coming-soon-2",
-      "title": {
-        "en": "Quantum Hardware",
-        "ko": "양자 하드웨어",
-        "ja": "量子ハードウェア",
-        "zh-Hans": "量子硬件"
-      },
-      "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。",
-        "zh-Hans": "内容将在之后更新。"
-      },
-      "category": "explorations",
-      "parent": "quantum-computing",
-      "order": 1,
-      "published": true,
-      "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
-          }
-        ],
-        "ko": [
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
-          }
-        ],
-        "ja": [
-          {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "paragraph",
-            "text": "内容尚未添加。"
-          }
-        ]
-      },
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
-    },
-    {
-      "id": "quantum-computing-coming-soon-3",
-      "title": {
-        "en": "Quantum Simulation",
-        "ko": "양자 시뮬레이션",
-        "ja": "量子シミュレーション",
-        "zh-Hans": "量子模拟"
-      },
-      "summary": {
-        "en": "Quantum Simulation",
-        "ko": "양자 시뮬레이션",
-        "ja": "量子シミュレーション",
-        "zh-Hans": "量子模拟"
-      },
-      "category": "explorations",
-      "parent": "quantum-computing",
-      "order": 2,
       "published": true,
       "blocks": {
         "en": [
@@ -903,125 +715,6 @@
       "blocks": {
         "en": []
       }
-    },
-    {
-      "id": "reading-coming-soon-1",
-      "title": {
-        "en": "Business & Finance",
-        "ko": "경영·금융",
-        "ja": "ビジネス・金融",
-        "zh-Hans": "商业与金融"
-      },
-      "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。",
-        "zh-Hans": "内容将在之后更新。"
-      },
-      "category": "hobbies",
-      "parent": "reading",
-      "order": 0,
-      "published": true,
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29",
-      "blocks": {
-        "en": [],
-        "zh-Hans": []
-      }
-    },
-    {
-      "id": "reading-coming-soon-2",
-      "title": {
-        "en": "Humanities & Liberal Arts",
-        "ko": "인문학·교양",
-        "ja": "人文・教養",
-        "zh-Hans": "人文与通识"
-      },
-      "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。",
-        "zh-Hans": "内容将在之后更新。"
-      },
-      "category": "hobbies",
-      "parent": "reading",
-      "order": 1,
-      "published": true,
-      "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
-          }
-        ],
-        "ko": [
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
-          }
-        ],
-        "ja": [
-          {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "paragraph",
-            "text": "内容尚未添加。"
-          }
-        ]
-      },
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
-    },
-    {
-      "id": "reading-coming-soon-3",
-      "title": {
-        "en": "Science & Engineering",
-        "ko": "과학·공학",
-        "ja": "科学・工学",
-        "zh-Hans": "科学与工程"
-      },
-      "summary": {
-        "en": "Content coming soon.",
-        "ko": "내용을 준비 중입니다.",
-        "ja": "内容は準備中です。",
-        "zh-Hans": "内容将在之后更新。"
-      },
-      "category": "hobbies",
-      "parent": "reading",
-      "order": 2,
-      "published": true,
-      "blocks": {
-        "en": [
-          {
-            "type": "paragraph",
-            "text": "Placeholder: content has not been added yet."
-          }
-        ],
-        "ko": [
-          {
-            "type": "paragraph",
-            "text": "작성 예정: 아직 내용이 추가되지 않았습니다."
-          }
-        ],
-        "ja": [
-          {
-            "type": "paragraph",
-            "text": "仮の内容：まだ内容は追加されていません。"
-          }
-        ],
-        "zh-Hans": [
-          {
-            "type": "paragraph",
-            "text": "内容尚未添加。"
-          }
-        ]
-      },
-      "createdAt": "2026-11-29",
-      "updatedAt": "2026-11-29"
     },
     {
       "id": "post-2e83e1a6-fb51-4835-a881-464d1ecd3af6",
@@ -1402,6 +1095,34 @@
       "draftState": "published",
       "updatedAt": "2026-12-05T08:27:48.979Z",
       "publishedAt": "2026-12-04T15:02:14.014Z"
+    },
+    {
+      "id": "post-3b0f5e62-00de-4585-8a04-daf82eac6515",
+      "title": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "explorations",
+      "parent": "artificial-intelligence",
+      "order": 1,
+      "published": false,
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      },
+      "createdAt": "2026-12-19T01:25:15.041Z",
+      "draftState": "draft",
+      "updatedAt": "2026-12-19T01:25:15.068Z"
     }
   ],
   "ui": {
@@ -2049,6 +1770,6 @@
       "locked": {}
     }
   },
-  "_draftBase": "da5c7113937b9f8252241970cd74b546f8919bd7",
-  "_draftSavedAt": "2026-12-19T01:22:13.779Z"
+  "_draftBase": "3a0244980a79cce24497f3cc9acbd9cb683d92e6",
+  "_draftSavedAt": "2026-12-19T01:25:48.038Z"
 }
