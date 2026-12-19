@@ -1985,8 +1985,25 @@
         }
       },
       "locked": {}
+    },
+    "pages/post-7f082e75-69ff-457b-a4d2-e13cbf281ee4/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "d6936602"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "d6936602"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "d6936602"
+        }
+      },
+      "locked": {}
     }
   },
-  "_draftBase": "1b69f8575203d85b27bc8d6a9d486240fc200eb0",
-  "_draftSavedAt": "2026-12-19T01:34:02.690Z"
+  "_draftBase": "45aa13d77f11d9b5e89011ac270ecf38dd682ae1",
+  "_draftSavedAt": "2026-12-19T01:43:17.763Z"
 }
