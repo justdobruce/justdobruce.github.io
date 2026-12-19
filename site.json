@@ -1139,6 +1139,55 @@
       "draftState": "published",
       "updatedAt": "2026-12-19T01:26:08.107Z",
       "publishedAt": "2026-12-19T01:26:19.129Z"
+    },
+    {
+      "id": "post-40c501ff-1b51-4b4b-a5a3-f943c2d5ddb8",
+      "title": {
+        "en": "Key Quantum Computing Interests",
+        "ko": "주요 양자 컴퓨팅 관심사",
+        "ja": "主要な量子コンピューティングの関心事",
+        "zh-Hans": "关键量子计算兴趣"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "explorations",
+      "parent": "quantum-computing",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p style=\"text-align: left\">Quantum Algorithms, Quantum Hardware, Quantum Simulation</p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p style=\"text-align: left\">양자 알고리즘, 양자 하드웨어, 양자 시뮬레이션</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p style=\"text-align: left\">量子アルゴリズム、量子ハードウェア、量子シミュレーション</p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p style=\"text-align: left\">量子算法、量子硬件、量子仿真</p>"
+          }
+        ]
+      },
+      "createdAt": "2026-12-19T01:26:44.696Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-19T01:27:14.575Z",
+      "publishedAt": "2026-12-19T01:27:23.283Z"
     }
   ],
   "ui": {
@@ -1816,6 +1865,40 @@
           "status": "failed",
           "hash": "67a083b",
           "error": "The translation failed validation"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-40c501ff-1b51-4b4b-a5a3-f943c2d5ddb8/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "6346d474"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "6346d474"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "6346d474"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-40c501ff-1b51-4b4b-a5a3-f943c2d5ddb8/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "13e5029e"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "13e5029e"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "13e5029e"
         }
       },
       "locked": {}
