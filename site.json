@@ -1262,6 +1262,55 @@
       "draftState": "published",
       "updatedAt": "2026-12-19T01:29:05.223Z",
       "publishedAt": "2026-12-19T01:29:13.674Z"
+    },
+    {
+      "id": "post-14320253-2483-4710-a56d-e52ef862b0d1",
+      "title": {
+        "en": "Key Mobility interests",
+        "ko": "주요 이동성 관심사",
+        "ja": "主要なモビリティの関心事",
+        "zh-Hans": "关键流动性兴趣"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "hobbies",
+      "parent": "mobility",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>Automobiles, UAM, Helicopters, Fighter Jets, UAVs, Rockets, etc.</p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>자동차, UAM, 헬리콥터, 전투기, UAV, 로켓 등</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>自動車、UAM、ヘリコプター、戦闘機、UAV、ロケットなど</p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p>汽车、UAM、直升机、战斗机、无人机、火箭等。</p>"
+          }
+        ]
+      },
+      "createdAt": "2026-12-19T01:58:12.691Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-19T01:58:49.188Z",
+      "publishedAt": "2026-12-19T01:58:57.500Z"
     }
   ],
   "ui": {
@@ -2059,6 +2108,40 @@
           "status": "complete"
         }
       }
+    },
+    "pages/post-14320253-2483-4710-a56d-e52ef862b0d1/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "719bf0aa"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "719bf0aa"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "719bf0aa"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-14320253-2483-4710-a56d-e52ef862b0d1/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "4cb20828"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "4cb20828"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "4cb20828"
+        }
+      },
+      "locked": {}
     }
   }
 }
