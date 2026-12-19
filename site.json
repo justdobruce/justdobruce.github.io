@@ -290,6 +290,31 @@
       "updatedAt": "2026-11-29"
     },
     {
+      "id": "mobility",
+      "title": {
+        "en": "Mobility",
+        "ko": "모빌리티",
+        "ja": "モビリティ",
+        "zh-Hans": "移动出行"
+      },
+      "summary": {
+        "en": "Automobiles, UAM, Helicopters, Fighter Jets, UAVs, Rockets, etc.",
+        "ko": "자동차, 도심항공교통(UAM), 헬리콥터, 전투기, 무인기, 로켓 등",
+        "ja": "自動車、都市航空交通（UAM）、ヘリコプター、戦闘機、無人航空機、ロケットなど",
+        "zh-Hans": "汽车、城市空中交通（UAM）、直升机、战斗机、无人机、火箭等"
+      },
+      "image": "/uploads/Mobility.webp",
+      "category": "hobbies",
+      "order": 6,
+      "published": true,
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      }
+    },
+    {
       "id": "bio-engineering-coming-soon-1",
       "title": {
         "en": "Soft Robotics",
@@ -2002,6 +2027,38 @@
         }
       },
       "locked": {}
+    },
+    "pages/mobility/title": {
+      "targets": {
+        "ko": {
+          "hash": "d6936602",
+          "status": "complete"
+        },
+        "ja": {
+          "hash": "d6936602",
+          "status": "complete"
+        },
+        "zh-Hans": {
+          "hash": "d6936602",
+          "status": "complete"
+        }
+      }
+    },
+    "pages/mobility/summary": {
+      "targets": {
+        "ko": {
+          "hash": "8d05b057",
+          "status": "complete"
+        },
+        "ja": {
+          "hash": "8d05b057",
+          "status": "complete"
+        },
+        "zh-Hans": {
+          "hash": "8d05b057",
+          "status": "complete"
+        }
+      }
     }
   }
 }
