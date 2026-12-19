@@ -1311,6 +1311,50 @@
       "draftState": "published",
       "updatedAt": "2026-12-19T01:58:49.188Z",
       "publishedAt": "2026-12-19T01:58:57.500Z"
+    },
+    {
+      "id": "post-7b3645cb-1cd6-4e6a-9cdd-08cae0899237",
+      "title": {
+        "en": "OpenAI Launches Skydive: Real-Time AI-Powered Computer Control",
+        "ko": "OpenAI는 Skydive: Real-Time AI 기반 컴퓨터 제어를 시작합니다",
+        "ja": "OpenAI が Skydive: AI を利用したリアルタイムのコンピュータ制御を開始します",
+        "zh-Hans": "OpenAI 推出 Skydive：实时 AI 驱动的计算机控制"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "explorations",
+      "parent": "artificial-intelligence",
+      "order": 2,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<ul><li><p><strong>Release Date:</strong> December 14, 2026.</p></li><li><p><strong>Function:</strong> Enables AI to control computers, navigate applications, and execute tasks through voice or text commands.</p></li><li><p><strong>Innovation:</strong> Powered by GPT-6.1 Terra, Skydive responds up to 26× faster than previous computer-use capabilities, enabling real-time human–AI collaboration.</p></li><li><p><strong>How to Use:</strong> Open the ChatGPT desktop app on Windows or macOS, select Skydive, and provide instructions. Regular access requires ChatGPT Pro or Business Premium.</p></li><li><p><strong>Plus Availability:</strong> Starting December 18, 2026, Plus users can try Skydive for one free hour per week until January 2, 2027. Permanent availability for Plus users has not yet been announced.</p></li></ul><p><strong>Sources:</strong></p><ul><li><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://openai.com/index/meet-skydive/\">OpenAI – Meet Skydive</a></p></li><li><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows\">OpenAI – Using Skydive on Mac and Windows</a></p></li><li><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://help.openai.com/en/articles/20001753-skydive-holiday-promo\">OpenAI – Skydive Holiday Promo</a></p></li></ul><p></p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<ul><li><p><strong>출시일:</strong> 2026년 12월 14일.</p></li><li><p><strong>기능:</strong> AI를 사용하여 컴퓨터를 제어하고, 응용 프로그램을 탐색하고, 음성 또는 텍스트 명령을 통해 작업을 실행할 수 있습니다.</p></li><li><p><strong>혁신:</strong> GPT-6.1 Terra로 구동되는 Skydive는 이전의 컴퓨터 사용 기능보다 최대 26배 더 빠르게 응답하여 실시간 인간-AI 협업을 가능하게 합니다.</p></li><li><p><strong>사용 방법:</strong> Windows 또는 macOS에서 ChatGPT 데스크톱 앱을 열고 Skydive를 선택하고 지침을 제공합니다. 정기적으로 액세스하려면 ChatGPT Pro 또는 Business Premium이 필요합니다.</p></li><li><p><strong>플러스 이용 가능:</strong> 2026년 12월 18일부터 사용자는 2027년 1월 2일까지 주당 1시간 무료로 스카이다이빙을 시도할 수 있습니다. 플러스 사용자의 영구 출시는 아직 발표되지 않았습니다.</p></li></ul><p><strong>출처:</strong></p><ul><li><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://openai.com/index/meet-skydive/\">Openai – 스카이다이빙을 만나보세요</a></p></li><li><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows\">OpenAI – Mac 및 Windows에서 Skydive 사용</a></p></li><li><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://help.openai.com/en/articles/20001753-skydive-holiday-promo\">Openai – 스카이다이빙 휴가 프로모션</a></p></li></ul><p></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<ul><li><p><strong>リリース日:</strong> 2026 年 12 月 14 日。</p></li><li><p><strong>機能:</strong> AI がコンピュータを制御し、アプリケーションをナビゲートし、音声またはテキスト コマンドを使用してタスクを実行できるようにします。</p></li><li><p><strong>革新:</strong> GPT-6.1 Terra を搭載した SkyDive は、以前のコンピューター使用機能よりも最大 26 倍速く応答し、リアルタイムの人と AI のコラボレーションを実現します。</p></li><li><p><strong>使い方:</strong> Windows または macOS で ChatGPT デスクトップ アプリを開き、Skydive を選択して手順を示します。 Regular access requires ChatGPT Pro or Business Premium.</p></li><li><p><strong>さらに、空室状況:</strong> 2026 年 12 月 18 日から、さらにユーザーは 2027 年 1 月 2 日まで、スカイダイビングを週に 1 時間無料で試すことができます。PLUS ユーザーの恒久的な可用性はまだ発表されていません。</p></li></ul><p><strong>ソース:</strong></p><ul><li><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://openai.com/index/meet-skydive/\">OpenAI – スカイダイブに会いましょう</a></p></li><li><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows\">OpenAI – Mac と Windows での Skydive の使用</a></p></li><li><p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://help.openai.com/en/articles/20001753-skydive-holiday-promo\">OpenAI – Skydive Holiday プロモーション</a></p></li></ul><p></p>"
+          }
+        ],
+        "zh-Hans": []
+      },
+      "createdAt": "2026-12-19T02:07:10.657Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-19T02:07:23.544Z",
+      "publishedAt": "2026-12-19T02:07:54.388Z"
     }
   ],
   "ui": {
@@ -2139,6 +2183,41 @@
         "zh-Hans": {
           "status": "complete",
           "hash": "4cb20828"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-7b3645cb-1cd6-4e6a-9cdd-08cae0899237/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "db0d9110"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "db0d9110"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "db0d9110"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-7b3645cb-1cd6-4e6a-9cdd-08cae0899237/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "fc058949"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "fc058949"
+        },
+        "zh-Hans": {
+          "status": "failed",
+          "hash": "fc058949",
+          "error": "The translation contained unknown tokens"
         }
       },
       "locked": {}
