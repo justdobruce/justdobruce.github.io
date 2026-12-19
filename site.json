@@ -1355,6 +1355,55 @@
       "draftState": "published",
       "updatedAt": "2026-12-19T02:07:23.544Z",
       "publishedAt": "2026-12-19T02:07:54.388Z"
+    },
+    {
+      "id": "post-533ed6ff-20ea-4e6c-b924-f0bab740d2bb",
+      "title": {
+        "en": "What Is a Brain-Computer Interface (BCI)?",
+        "ko": "뇌-컴퓨터 인터페이스(BCI)란 무엇입니까?",
+        "ja": "ブレイン コンピュータ インターフェイス (BCI) とは何ですか?",
+        "zh-Hans": "什么是脑机接口（BCI）？"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "explorations",
+      "parent": "bio-engineering-coming-soon-2",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<ul><li><p><strong>Definition:</strong> A Brain-Computer Interface (BCI) enables direct communication between the brain and external devices.</p></li><li><p><strong>Working Principle:</strong> It acquires, processes, and decodes neural signals into commands that control computers or robotic systems.</p></li><li><p><strong>Applications:</strong> Neuroprosthetics, rehabilitation, assistive robotics, and human-machine interaction.</p></li></ul><p></p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<ul><li><p><strong>정의:</strong> 뇌-컴퓨터 인터페이스(BCI)는 뇌와 외부 장치 간의 직접적인 통신을 가능하게 합니다.</p></li><li><p><strong>작동 원리:</strong> 컴퓨터나 로봇 시스템을 제어하는 명령으로 신경 신호를 획득, 처리 및 디코딩합니다.</p></li><li><p><strong>신청:</strong> 신경 보철, 재활, 보조 로봇 및 인간-기계 상호 작용.</p></li></ul><p></p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<ul><li><p><strong>定義:</strong> ブレイン コンピュータ インターフェイス (BCI) により、脳と外部デバイス間の直接通信が可能になります。</p></li><li><p><strong>動作原理:</strong> 神経信号を取得、処理、およびデコードして、コンピューターまたはロボット システムを制御するコマンドにします。</p></li><li><p><strong>アプリケーション:</strong> 神経人工装具、リハビリテーション、補助ロボット、人間と機械の相互作用。</p></li></ul><p></p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<ul><li><p><strong>定义：</strong> 脑机接口 (BCI) 支持大脑和外部设备之间的直接通信。</p></li><li><p><strong>工作原理：</strong> 它将神经信号采集、处理和解码为控制计算机或机器人系统的命令。</p></li><li><p><strong>应用：</strong> 神经假体、康复、辅助机器人和人机交互。</p></li></ul><p></p>"
+          }
+        ]
+      },
+      "createdAt": "2026-12-19T02:13:22.747Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-19T02:13:32.988Z",
+      "publishedAt": "2026-12-19T02:13:47.749Z"
     }
   ],
   "ui": {
@@ -2218,6 +2267,40 @@
           "status": "failed",
           "hash": "fc058949",
           "error": "The translation contained unknown tokens"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-533ed6ff-20ea-4e6c-b924-f0bab740d2bb/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "48a0a3cb"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "48a0a3cb"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "48a0a3cb"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-533ed6ff-20ea-4e6c-b924-f0bab740d2bb/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "cc7e180f"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "cc7e180f"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "cc7e180f"
         }
       },
       "locked": {}
