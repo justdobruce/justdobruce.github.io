@@ -1192,6 +1192,55 @@
     {
       "id": "post-b9535159-d3f5-423c-8136-3405f6978b04",
       "title": {
+        "en": "Key Reading Interests",
+        "ko": "주요 읽기 관심사",
+        "ja": "主な読書の興味",
+        "zh-Hans": "关键阅读兴趣"
+      },
+      "summary": {
+        "en": "",
+        "ko": "",
+        "ja": "",
+        "zh-Hans": ""
+      },
+      "category": "hobbies",
+      "parent": "reading",
+      "order": 1,
+      "published": true,
+      "blocks": {
+        "en": [
+          {
+            "type": "richtext",
+            "html": "<p>Business &amp; Finance, Humanities &amp; Liberal Arts, Science &amp; Engineering</p>"
+          }
+        ],
+        "ko": [
+          {
+            "type": "richtext",
+            "html": "<p>비즈니스 및 금융, 인문학 및 교양, 과학 및 공학</p>"
+          }
+        ],
+        "ja": [
+          {
+            "type": "richtext",
+            "html": "<p>ビジネス &amp; ファイナンス、人文科学、リベラル アーツ、科学、工学</p>"
+          }
+        ],
+        "zh-Hans": [
+          {
+            "type": "richtext",
+            "html": "<p>商业与金融，人文与文科，科学与工程</p>"
+          }
+        ]
+      },
+      "createdAt": "2026-12-19T01:27:46.644Z",
+      "draftState": "published",
+      "updatedAt": "2026-12-19T01:29:05.223Z",
+      "publishedAt": "2026-12-19T01:29:13.674Z"
+    },
+    {
+      "id": "post-e83f2802-9103-4295-9114-4e90e90c85dd",
+      "title": {
         "en": "",
         "ko": "",
         "ja": "",
@@ -1204,7 +1253,7 @@
         "zh-Hans": ""
       },
       "category": "hobbies",
-      "parent": "reading",
+      "parent": "",
       "order": 1,
       "published": false,
       "blocks": {
@@ -1213,9 +1262,9 @@
         "ja": [],
         "zh-Hans": []
       },
-      "createdAt": "2026-12-19T01:27:46.644Z",
+      "createdAt": "2026-12-19T01:32:24.057Z",
       "draftState": "draft",
-      "updatedAt": "2026-12-19T01:27:46.653Z"
+      "updatedAt": "2026-12-19T01:32:24.066Z"
     }
   ],
   "ui": {
@@ -1930,8 +1979,42 @@
         }
       },
       "locked": {}
+    },
+    "pages/post-b9535159-d3f5-423c-8136-3405f6978b04/title": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "ebb5397b"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "ebb5397b"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "ebb5397b"
+        }
+      },
+      "locked": {}
+    },
+    "pages/post-b9535159-d3f5-423c-8136-3405f6978b04/blocks": {
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "f08e541c"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "f08e541c"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "f08e541c"
+        }
+      },
+      "locked": {}
     }
   },
-  "_draftBase": "be177ef1971512d470f9d8f68b538a0ba2aa8617",
-  "_draftSavedAt": "2026-12-19T01:28:22.343Z"
+  "_draftBase": "1b69f8575203d85b27bc8d6a9d486240fc200eb0",
+  "_draftSavedAt": "2026-12-19T01:32:59.686Z"
 }
