@@ -216,10 +216,10 @@
         "zh-Hans": "体育运动"
       },
       "summary": {
-        "en": "Football, F1, Golf",
-        "ko": "축구, F1, 골프",
-        "ja": "サッカー、F1、ゴルフ",
-        "zh-Hans": "足球、F1、高尔夫"
+        "en": "Football, F1, Golf, Go",
+        "ko": "축구, F1, 골프, 바둑",
+        "ja": "サッカー、F1、ゴルフ、囲碁",
+        "zh-Hans": "足球、F1、高尔夫、围棋"
       },
       "image": "/uploads/Sports.jpg",
       "category": "hobbies",
@@ -595,6 +595,25 @@
       },
       "createdAt": "2026-11-29",
       "updatedAt": "2026-11-29"
+    },
+    {
+      "id": "go",
+      "title": {
+        "en": "Go",
+        "ko": "바둑",
+        "ja": "囲碁",
+        "zh-Hans": "围棋"
+      },
+      "category": "hobbies",
+      "parent": "sports",
+      "order": 3,
+      "published": true,
+      "blocks": {
+        "en": [],
+        "ko": [],
+        "ja": [],
+        "zh-Hans": []
+      }
     },
     {
       "id": "investing-coming-soon-1",
@@ -1542,7 +1561,21 @@
     },
     "pages/sports/summary": {
       "source": "en",
-      "hash": "432f3bc5"
+      "hash": "a6d6994f",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "a6d6994f"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "a6d6994f"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "a6d6994f"
+        }
+      }
     },
     "pages/sports/blocks": {
       "source": "en",
@@ -1760,6 +1793,24 @@
     "pages/sports-coming-soon-3/blocks": {
       "source": "en",
       "hash": "fa587fd7"
+    },
+    "pages/go/title": {
+      "source": "en",
+      "hash": "be275f8b",
+      "targets": {
+        "ko": {
+          "status": "complete",
+          "hash": "be275f8b"
+        },
+        "ja": {
+          "status": "complete",
+          "hash": "be275f8b"
+        },
+        "zh-Hans": {
+          "status": "complete",
+          "hash": "be275f8b"
+        }
+      }
     },
     "pages/investing-coming-soon-1/title": {
       "source": "en",
